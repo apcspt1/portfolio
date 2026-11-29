@@ -127,7 +127,6 @@ minima:
     - { platform: youtube, user_url: "https://www.youtube.com/@OpenCodingSociety" } 
   nav_pages:
     - index.md
-    - navigation/projects/topics/topics.md
     - navigation/about.md
     - navigation/community.md
     - navigation/resources.md 

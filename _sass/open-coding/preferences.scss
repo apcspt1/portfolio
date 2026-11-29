@@ -178,29 +178,10 @@ $prefs-gap: 0.75rem;
 
 .ocs__dashboard-page {
     container-type: inline-size;
-    --pref-bg-color: #fcfaff;
-    --pref-text-color: #382e47;
-    --pref-accent-color: #7653b3;
-    --text-muted: #70677c;
-    --panel: #ffffff;
-    --panel-mid: #f4effa;
-    --ui-bg: #f8f5fc;
-    --ui-border: #e6deef;
     padding: clamp(1rem, 3vw, 2rem);
     border-radius: 1rem;
     background: var(--pref-bg-color);
     color: var(--pref-text-color);
-}
-
-html.user-theme-active .ocs__dashboard-page {
-    --pref-bg-color: #fcfaff;
-    --pref-text-color: #382e47;
-    --pref-accent-color: #7653b3;
-    --text-muted: #70677c;
-    --panel: #ffffff;
-    --panel-mid: #f4effa;
-    --ui-bg: #f8f5fc;
-    --ui-border: #e6deef;
 }
 
 body.page-dashboard .theme-inner,

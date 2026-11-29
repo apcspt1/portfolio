@@ -121,6 +121,11 @@ export class PreferencesAPI {
 
     /** Check login by hitting the person endpoint */
     static async checkLogin() {
+        if (!PreferencesAPI.javaURI || !PreferencesAPI.fetchOptions) {
+            PreferencesAPI.isLoggedIn = false;
+            return false;
+        }
+
         try {
             const res = await fetch(`${PreferencesAPI.javaURI}/api/person/get`, PreferencesAPI.fetchOptions);
             PreferencesAPI.isLoggedIn = res.ok;
@@ -134,6 +139,11 @@ export class PreferencesAPI {
 
     /** Fetch preferences from backend (returns frontend-format or null) */
     static async get() {
+        if (!PreferencesAPI.javaURI || !PreferencesAPI.fetchOptions) {
+            PreferencesAPI.isLoggedIn = false;
+            return null;
+        }
+
         try {
             const res = await fetch(`${PreferencesAPI.javaURI}/api/user/preferences`, PreferencesAPI.fetchOptions);
 
@@ -161,6 +171,8 @@ export class PreferencesAPI {
 
     /** Save (POST or PUT) preferences to backend */
     static async set(prefs) {
+        if (!PreferencesAPI.javaURI || !PreferencesAPI.fetchOptions) return false;
+
         try {
             const method = PreferencesAPI.backendPrefsExist ? 'PUT' : 'POST';
             const res = await fetch(`${PreferencesAPI.javaURI}/api/user/preferences`, {
@@ -178,6 +190,8 @@ export class PreferencesAPI {
 
     /** Delete preferences from backend */
     static async delete() {
+        if (!PreferencesAPI.javaURI || !PreferencesAPI.fetchOptions) return false;
+
         try {
             const res = await fetch(`${PreferencesAPI.javaURI}/api/user/preferences`, {
                 ...PreferencesAPI.fetchOptions,
@@ -252,13 +266,15 @@ export class PreferencesStore {
             localStorage.removeItem('preferencesReset');
             localStorage.setItem(PreferencesConfig.LOCAL_STORAGE_KEY, JSON.stringify(prefs));
 
+            let accountSynced = null;
             if (PreferencesAPI.isLoggedIn) {
-                const ok = await PreferencesAPI.set(prefs);
-                if (!ok) StatusDisplay.set('Saved locally (backend unavailable)');
+                accountSynced = await PreferencesAPI.set(prefs);
             }
+            return { localSaved: true, accountSynced };
         } catch (e) {
             console.error('savePreferences error', e);
-            localStorage.setItem(PreferencesConfig.LOCAL_STORAGE_KEY, JSON.stringify(prefs));
+            StatusDisplay.set('Could not save preferences in this browser. Check storage permissions and try again.');
+            return { localSaved: false, accountSynced: false };
         }
     }
 
@@ -1380,8 +1396,14 @@ export class SectionSaver {
         }
 
         current.customThemes = PreferencesStore.getThemes();
-        await PreferencesStore.set(current);
-        StatusDisplay.set('Saved ' + section);
+        const result = await PreferencesStore.set(current);
+        if (!result.localSaved) return result;
+
+        const syncStatus = result.accountSynced === true
+            ? ' and synced to your account'
+            : result.accountSynced === false ? '; account sync failed' : ' on this device';
+        StatusDisplay.set(`Saved ${section}${syncStatus}`);
+        return result;
     }
 }
 
@@ -1450,17 +1472,24 @@ export class PreferencesController {
         // Section save buttons
         document.querySelectorAll('.save-section-btn').forEach(btn => {
             btn.addEventListener('click', async function () {
-                await SectionSaver.set(this.dataset.section);
-                StatusDisplay.set('Saved! Reloading...');
-                setTimeout(() => TranslationHelper.cleanReload(), 200);
+                const result = await SectionSaver.set(this.dataset.section);
+                if (!result?.localSaved) return;
+                setTimeout(() => TranslationHelper.cleanReload(), 900);
             });
         });
 
         // Save All
         document.getElementById('save-preferences').addEventListener('click', async () => {
-            await PreferencesStore.set(FormManager.get());
-            StatusDisplay.set('Preferences saved! Reloading...');
-            setTimeout(() => TranslationHelper.cleanReload(), 200);
+            const result = await PreferencesStore.set(FormManager.get());
+            if (!result.localSaved) return;
+
+            const message = result.accountSynced === true
+                ? 'Preferences saved and synced to your account.'
+                : result.accountSynced === false
+                    ? 'Preferences saved on this device, but account sync failed.'
+                    : 'Preferences saved on this device.';
+            StatusDisplay.set(`${message} Reloading...`);
+            setTimeout(() => TranslationHelper.cleanReload(), 900);
         });
 
         // Reset

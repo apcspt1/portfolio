@@ -248,7 +248,7 @@
      * theme classes when the user theme is active.
      */
     static inject(opts) {
-      const { bg, text, font, size, accent, panel, uiBorder, textMuted,
+      const { bg, text, font, size, accent, panel, uiBorder, textMuted, fieldBorder,
               selectionColor, buttonStyle, typographyOnly = false } = opts;
 
       let style = document.getElementById(TailwindOverrideStyleSheetInjector.STYLE_ID);
@@ -261,6 +261,13 @@
       let btnRadius = '0.375rem';
       if (buttonStyle === 'square') btnRadius = '0';
       else if (buttonStyle === 'pill') btnRadius = '9999px';
+      const shaped = [
+        'html.user-theme-active button',
+        'html.user-theme-active .btn',
+        'html.user-theme-active [role="button"]',
+        'html.user-theme-active input[type="submit"]',
+        'html.user-theme-active input[type="button"]',
+      ].join(',\n');
 
       if (typographyOnly) {
         style.textContent = `
