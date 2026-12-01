@@ -14,6 +14,7 @@ export function startLoginPage({
 
     let signupFormData = {};
     let validationTimeout = null;
+    const backendStatuses = { flask: 'pending', spring: 'pending' };
 
     // Password validation with debouncing (1.5 second delay)
     function validatePasswordsDebounced() {
@@ -84,43 +85,18 @@ export function startLoginPage({
         return true;
     }
 
-    // Backend status management
+    // Keep backend status for the final signup message without showing implementation details.
     function updateBackendStatus(backend, status) {
-        const element = document.getElementById(`${backend}Status`);
-        const icon = element.querySelector('.status-icon');
-        const text = element.querySelector('.status-text');
-
-        // Remove existing status classes
-        element.classList.remove('pending', 'success', 'error');
-
-        switch(status) {
-            case 'pending':
-                element.classList.add('pending');
-                icon.textContent = '⏳';
-                text.textContent = backend.charAt(0).toUpperCase() + backend.slice(1);
-                break;
-            case 'success':
-                element.classList.add('success');
-                icon.textContent = '✅';
-                text.textContent = `${backend.charAt(0).toUpperCase() + backend.slice(1)} ✓`;
-                break;
-            case 'error':
-                element.classList.add('error');
-                icon.textContent = '❌';
-                text.textContent = `${backend.charAt(0).toUpperCase() + backend.slice(1)} ✗`;
-                break;
-        }
+        backendStatuses[backend] = status;
     }
 
     function updateOverallStatus(springErrorMessage = '', flaskErrorMessage = '') {
-        const flaskEl = document.getElementById('flaskStatus');
-        const springEl = document.getElementById('springStatus');
         const overallEl = document.getElementById('overallStatus');
 
-        const flaskSuccess = flaskEl.classList.contains('success');
-        const springSuccess = springEl.classList.contains('success');
-        const flaskError = flaskEl.classList.contains('error');
-        const springError = springEl.classList.contains('error');
+        const flaskSuccess = backendStatuses.flask === 'success';
+        const springSuccess = backendStatuses.spring === 'success';
+        const flaskError = backendStatuses.flask === 'error';
+        const springError = backendStatuses.spring === 'error';
 
         overallEl.classList.remove('hidden', 'success', 'partial', 'error');
 
@@ -158,33 +134,6 @@ export function startLoginPage({
         return session.createsSpringAccount(signupFormData);
     }
 
-    // A Flask-only site has no Spring account, so sign-up shows only Flask's status.
-    if (!session.usesSpring) document.getElementById('springStatus').style.display = 'none';
-
-    // The schools to choose from are Flask's data (GET /api/signup-options). The list in the markup stays
-    // as what is offered when Flask cannot be asked, such as a Flask that has not been updated yet.
-    async function offerSchools() {
-        try {
-            const response = await fetch(`${pythonURI}/api/signup-options`, fetchOptions);
-            const options = response.ok ? await response.json() : null;
-            if (!options || !Array.isArray(options.schools) || options.schools.length === 0) return;
-            const select = document.getElementById('signupSchool');
-            const chosen = select.value;
-            const placeholder = select.querySelector('option[value=""]');
-            select.replaceChildren(placeholder, ...options.schools.map(school => {
-                const option = document.createElement('option');
-                option.value = school.name;
-                option.textContent = school.label;  // text, never markup
-                return option;
-            }));
-            // a school picked before Flask answered stays picked, if Flask still offers it
-            select.value = options.schools.some(school => school.name === chosen) ? chosen : '';
-        } catch (_) {
-            // keep the markup's own list
-        }
-    }
-    offerSchools();
-
     // A guest can sign up only while a Teacher or Admin has the Guest Window open, so the option is
     // offered only then. If Flask cannot be asked, it stays hidden.
     async function offerGuestOption() {
@@ -204,20 +153,12 @@ export function startLoginPage({
     }
     offerGuestOption();
 
-    // A mentor or a guest has no student ID or school, so those fields are hidden and not required.
     // A guest is asked for an email only to keep one account, so it is optional for them.
     document.getElementById('signupRole').addEventListener('change', function () {
-        const noSchool = this.value === 'mentor' || this.value === 'guest';
         const email = document.getElementById('signupEmail');
         email.required = this.value !== 'guest';
-        email.placeholder = this.value === 'guest' ? 'Email (optional, helps you keep one account)' : 'Personal (not school) Email';
+        email.placeholder = this.value === 'guest' ? 'Email (optional, helps you keep one account)' : 'Personal Email';
         document.getElementById('guest-note').hidden = this.value !== 'guest';
-        if (session.usesSpring) document.getElementById('springStatus').style.display = session.createsSpringAccount({ accountType: this.value }) ? '' : 'none';
-        ['signupSid', 'signupSchool'].forEach(id => {
-            const field = document.getElementById(id);
-            field.required = !noSchool;
-            field.closest('.form-group').style.display = noSchool ? 'none' : '';
-        });
     });
 
     window.handleSignupSubmit = function(event) {
@@ -235,16 +176,14 @@ export function startLoginPage({
             return;
         }
 
-        // A mentor or a guest has no student ID or school: do not send what was typed before the role changed.
         const role = document.getElementById("signupRole").value;
-        const hasSchool = role !== 'mentor' && role !== 'guest';
 
         // Store form data
         signupFormData = {
             name: document.getElementById("name").value,
             uid: document.getElementById("signupUid").value,
-            sid: hasSchool ? document.getElementById("signupSid").value : '',
-            school: hasSchool ? document.getElementById("signupSchool").value : '',
+            sid: '',
+            school: '',
             email: document.getElementById("signupEmail").value,
             password: document.getElementById("signupPassword").value,
             accountType: document.getElementById("signupRole").value,
@@ -456,7 +395,7 @@ export function startLoginPage({
         // Disable the button and change its color
         signupButton.disabled = true;
         signupButton.classList.add("disabled");
-        // Reset status indicators
+        // Reset the result state before trying again.
         updateBackendStatus('flask', 'pending');
         if (signupCreatesSpringAccount()) updateBackendStatus('spring', 'pending');
         document.getElementById('overallStatus').classList.add('hidden');
@@ -464,10 +403,11 @@ export function startLoginPage({
         const data = signupFormData && Object.keys(signupFormData).length > 0 ? signupFormData : {
             name: document.getElementById("name").value,
             uid: document.getElementById("signupUid").value,
-            sid: document.getElementById("signupSid").value,
-            school: document.getElementById("signupSchool").value,
+            sid: '',
+            school: '',
             email: document.getElementById("signupEmail").value,
             password: document.getElementById("signupPassword").value,
+            accountType: document.getElementById("signupRole").value,
         };
 
         // Never log `data`: it holds the plaintext password and the Google ID token.

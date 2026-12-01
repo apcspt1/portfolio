@@ -27,6 +27,12 @@ test("login page takes baseurl from config.js, like the header's starter", () =>
   assert.doesNotMatch(call, /baseurl\s*:/);
 });
 
+test('signup no longer asks for student ID or high school, or shows backend labels', () => {
+  const page = read('pages/login.md');
+  assert.doesNotMatch(page, /id="signupSid"|id="signupSchool"/);
+  assert.doesNotMatch(page, /id="flaskStatus"|id="springStatus"|>Flask</);
+});
+
 test('login page module has no Liquid, since published scripts are not rendered', () => {
   assert.doesNotMatch(read('js/login-page.js'), /\{\{|\{%/);
 });

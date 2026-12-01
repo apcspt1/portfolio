@@ -80,6 +80,11 @@ parsed answer.
 | Navbar | `GET /api/id`, then `GET /api/user/class` | `GET /api/person/get` (the sign-in warning) and `GET /api/user/preferences` (the student's theme) |
 | Logout | `DELETE /api/authenticate` | then `POST /api/logout` |
 
+The `/login` form does not collect a student ID or high school. To preserve the
+existing signup request shape, it still sends `sid: ""` and `school: ""` to
+`POST /api/user`. The Flask route must allow these empty values for student accounts;
+the Flask implementation is maintained outside this repository.
+
 `/signup` and `/guestlogin` still keep their scripts inline, and they don't read
 `springEnabled` yet, so they call Spring even on a Flask-only site. `/signup` creates
 the account in Flask (`POST /api/user`), then Spring (`POST /api/person/create`), and

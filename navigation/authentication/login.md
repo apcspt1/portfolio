@@ -97,22 +97,7 @@ show_reading_time: false
                 <input type="text" id="signupUid" placeholder="Username" required>
             </div>
             <div class="form-group">
-                <input type="text" id="signupSid" placeholder="Student ID" required>
-            </div>
-            <div class="form-group">
-                <select id="signupSchool" required>
-                    <option value="" disabled selected>Select Your High School</option>
-                    <option value="Abraxas High School">Abraxas</option>
-                    <option value="Del Norte High School">Del Norte</option>
-                    <option value="Mt Carmel High School">Mt Carmel</option>
-                    <option value="Poway High School">Poway</option>
-                    <option value="Poway to Palomar">Poway to Palomar</option>
-                    <option value="Rancho Bernardo High School">Rancho Bernardo</option>
-                    <option value="Westview High School">Westview</option>
-                </select>
-            </div>
-            <div class="form-group">
-                <input type="email" id="signupEmail" placeholder="Personal (not school) Email" required>
+                <input type="email" id="signupEmail" placeholder="Personal Email" required>
             </div>
             <div class="form-group">
                 <input type="password" id="signupPassword" placeholder="Password" required>
@@ -125,17 +110,6 @@ show_reading_time: false
             <p>
                 <button type="submit" class="large primary submit-button">Sign Up</button>
             </p>
-            <!-- Backend Status Display -->
-            <div class="backend-status">
-                <div id="flaskStatus" class="status-item">
-                    <span class="status-icon">⏳</span>
-                    <span class="status-text">Flask</span>
-                </div>
-                <div id="springStatus" class="status-item">
-                    <span class="status-icon">⏳</span>
-                    <span class="status-text">Spring</span>
-                </div>
-            </div>
             <div id="overallStatus" class="overall-status hidden"></div>
         </form>
     </div>

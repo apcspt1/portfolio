@@ -71,7 +71,7 @@ function startPage({ session, referrer = '' }) {
       await settle();
     },
     async signUp(role) {
-      const fields = { name: 'Ada Lovelace', signupUid: 'adalovelace', signupSid: '1234567', signupSchool: 'Del Norte', signupEmail: 'ada@example.com', signupPassword: 'Secret-Password-1!', confirmPassword: 'Secret-Password-1!', signupRole: role };
+      const fields = { name: 'Ada Lovelace', signupUid: 'adalovelace', signupEmail: 'ada@example.com', signupPassword: 'Secret-Password-1!', confirmPassword: 'Secret-Password-1!', signupRole: role };
       for (const [id, value] of Object.entries(fields)) element(id).value = value;
       element('signupRole').dispatch('change');
       window.handleSignupSubmit({ preventDefault() {} });
@@ -83,16 +83,14 @@ function startPage({ session, referrer = '' }) {
 const signedIn = (answer = { message: 'signed in' }) => fakeBackend({ 'POST /api/authenticate': answer });
 const springAccepts = () => fakeBackend({ 'POST /authenticate': 'Authenticated', 'GET /api/person/get': { id: 42 }, 'POST /api/person/create': { id: 42 } });
 
-test('a Flask-only site hides the Spring status and signs in to /profile', async () => {
+test('a Flask-only site signs in to /profile', async () => {
   const page = startPage({ session: new FlaskSession({ flask: signedIn() }) });
-  assert.equal(page.element('springStatus').style.display, 'none');
   await page.signIn();
   assert.equal(page.window.location.href, '/preview/profile');
 });
 
 test('signing in returns to the page the visitor came from, if it is on this site', async () => {
   const page = startPage({ session: new SpringSession({ flask: signedIn(), spring: springAccepts() }), referrer: 'https://site.test/preview/topics/' });
-  assert.notEqual(page.element('springStatus').style.display, 'none');
   await page.signIn();
   assert.equal(page.window.location.href, '/preview/topics/');
   // A page outside the site's baseurl is no return path, so the visitor goes to /profile.
@@ -183,9 +181,6 @@ test('sign-up on a Flask-only site shows Flask\'s result alone', async () => {
   const page = startPage({ session: new FlaskSession({ flask }) });
   await page.signUp('mentor');
   assert.equal(page.element('overallStatus').textContent, '🎉 Account created! You can now login.');
-  assert.ok(page.element('flaskStatus').classList.contains('success'));
-  // A mentor has no student ID or school, so what was typed there is not sent.
-  // The page builds this object inside the vm, so it is copied out before the comparison.
   assert.deepEqual({ ...flask.bodies['POST /api/user'] }, { name: 'Ada Lovelace', uid: 'adalovelace', sid: '', school: '', email: 'ada@example.com', password: 'Secret-Password-1!', accountType: 'mentor' });
 });
 
@@ -197,7 +192,6 @@ test('sign-up with Spring shows both results, or why Spring failed', async () =>
   const partial = startPage({ session: new SpringSession({ flask: fakeBackend({ 'POST /api/user': { uid: 'adalovelace' } }), spring }) });
   await partial.signUp('mentor');
   assert.equal(partial.element('overallStatus').textContent, '⚠️ Flask account created, but Spring signup failed: uid taken DMs, calendar and announcements need a working Spring account. Ask your teacher to fix it before logging in.');
-  assert.ok(partial.element('springStatus').classList.contains('error'));
 });
 
 test('a refused or failed sign-up says why, and never asks Spring', async () => {
@@ -228,14 +222,13 @@ test('a student signs up only after Google confirms a school email', async () =>
   page.window.handleGoogleSignIn({ credential: token });
   await page.settle();
   assert.equal(page.element('overallStatus').textContent, '🎉 Account created! You can now login.');
-  assert.deepEqual({ ...flask.bodies['POST /api/user'] }, { name: 'Ada Lovelace', uid: 'adalovelace', sid: '1234567', school: 'Del Norte', email: 'ada@example.com', password: 'Secret-Password-1!', accountType: 'student', idToken: token });
+  assert.deepEqual({ ...flask.bodies['POST /api/user'] }, { name: 'Ada Lovelace', uid: 'adalovelace', sid: '', school: '', email: 'ada@example.com', password: 'Secret-Password-1!', accountType: 'student', idToken: token });
 });
 
 test('a guest sign-up on a Spring site creates only the Flask account', async () => {
   const spring = springAccepts();
   const page = startPage({ session: new SpringSession({ flask: fakeBackend({ 'POST /api/user': { uid: 'guest1' } }), spring }) });
   await page.signUp('guest');
-  assert.equal(page.element('springStatus').style.display, 'none');
   assert.equal(page.element('overallStatus').textContent, '🎉 Account created! You can now login.');
   assert.deepEqual(spring.calls, []);
 });
