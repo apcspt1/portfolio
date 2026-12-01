@@ -6,20 +6,6 @@
     <body>
         {%- include themes/minima/header.html -%}
 
-        <!-- Collapsible Page Content Sidebar -->
-        <div id="app-sidebar" class="sidebar-menu">
-          <button id="sidebar-toggle-btn" class="sidebar-toggle" aria-label="Toggle Sidebar">
-            &#9664;
-          </button>
-          <div class="sidebar-content">
-            <div class="sidebar-header">
-              <h3>On this page</h3>
-            </div>
-            <!-- Dynamic page outline contents will be injected here -->
-            <nav id="sidebar-outline-nav" aria-label="Page Outline"></nav>
-          </div>
-        </div>
-
         {% if page.page_viewer %}{% include page-viewer.html viewer=page.page_viewer %}{% endif %}
         {% for viewer in page.page_viewers %}{% include page-viewer.html viewer=viewer %}{% endfor %}
 
@@ -38,7 +24,8 @@
         {% endif %}
 
         <main class="page-content{% if page.url contains '/capstone/' or page.permalink contains '/capstone/' or page.categories contains 'Capstone' or page.full_width %} capstone-page{% endif %}" aria-label="Content">
-            <div class="wrapper">
+            <div class="wrapper{% if page.sidebar %} ocs__page-with-outline{% endif %}">
+                {% if page.sidebar %}{% include ocs-page-sidebar.html %}{% endif %}
                 <div class="opencs_root">
                     {{ content }}
                 </div>
@@ -48,6 +35,8 @@
         {%- include themes/minima/footer.html -%}
 
         {%- include mermaid.html -%}
+        {% if page.sidebar %}
         <script src="{{ '/assets/js/page-outline.js' | relative_url }}" defer></script>
+        {% endif %}
     </body>
 </html>

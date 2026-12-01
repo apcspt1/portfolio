@@ -40,7 +40,7 @@ show_reading_time: false
         <p class="ocs__text">Explore family and caregiver resources alongside My Good Brain programs for children and families.</p>
       </div>
       <div class="ocs__links">
-        <a href="https://www.mygoodbrain.org/military-families" target="_blank" rel="noopener noreferrer" class="ocs__btn accent fill">Visit Program <span aria-hidden="true">&rarr;</span></a>
+        <a href="mgb.opencodingsociety.com/programs/veteran-families/" target="_blank" rel="noopener noreferrer" class="ocs__btn accent fill">Visit Program <span aria-hidden="true">&rarr;</span></a>
       </div>
     </article>
 

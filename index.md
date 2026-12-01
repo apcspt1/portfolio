@@ -38,7 +38,6 @@ permalink: /
         <div class="ocs__mgb-home-program-copy">
           <p class="ocs__mgb-home-label">For homeschool &amp; enrichment families</p>
           <h3>Your enrichment funds can come here.</h3>
-          <p>Explore arts-based enrichment opportunities for homeschool and charter families.</p>
           <a class="ocs__mgb-home-link" href="{{ '/programs/enrichment/' | relative_url }}">Learn more <span aria-hidden="true">&rarr;</span></a>
         </div>
       </article>
@@ -50,7 +49,6 @@ permalink: /
         <div class="ocs__mgb-home-program-copy">
           <p class="ocs__mgb-home-label">For San Diego families</p>
           <h3>Building Resilient Families Through Art</h3>
-          <p>A free resource for San Diego veterans and parents of young children.</p>
           <a class="ocs__mgb-home-link" href="{{ '/programs/veteran-families/' | relative_url }}">Learn more <span aria-hidden="true">&rarr;</span></a>
         </div>
       </article>
@@ -62,11 +60,20 @@ permalink: /
         <div class="ocs__mgb-home-program-copy">
           <p class="ocs__mgb-home-label">Family support</p>
           <h3>Immigration &amp; Family Support Resources</h3>
-          <p>Community guidance for supporting youth and families through isolation, immigration-related challenges, and other uncertain times.</p>
           <a class="ocs__mgb-home-link" href="{{ '/programs/family-support/' | relative_url }}">Read community guidance <span aria-hidden="true">&rarr;</span></a>
         </div>
       </article>
     </div>
+  </section>
+
+  <section class="ocs__mgb-home-section ocs__community-access" aria-labelledby="mgb-community-title">
+    <div class="ocs__mgb-home-section-heading">
+      <div>
+        <p class="ocs__mgb-home-eyebrow">Connect with us</p>
+        <h2 id="mgb-community-title">Find your place in the community</h2>
+      </div>
+    </div>
+    {% include community-access-cards.html show_images=true show_descriptions=false %}
   </section>
 
   <section class="ocs__mgb-home-section" aria-labelledby="mgb-news-title">
@@ -83,7 +90,6 @@ permalink: /
         <figure class="ocs__mgb-home-news-image"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1789183497705-H88YY7UDSZ3JZURSZQ56/unsplash-image-QJ3g4T8Cxu4.jpg?format=750w" alt="Photo accompanying My Good Brain's article about comfort objects" loading="lazy"></figure>
         <time datetime="2026-09-11">September 11, 2026</time>
         <h3>Why Comfort Objects Help Kids Through Transitions</h3>
-        <p>Small objects can help ease children into new experiences by offering a sense of safety and resilience.</p>
         <a class="ocs__mgb-home-link" href="https://www.mygoodbrain.org/blog/why-comfort-objects-help-kids-through-transitions" target="_blank" rel="noopener noreferrer">Read the story <span aria-hidden="true">&rarr;</span></a>
       </article>
 
@@ -98,7 +104,6 @@ permalink: /
         <figure class="ocs__mgb-home-news-image"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1713043146556-X6WIW8W7Z0U976EH9H89/IMG_5733.jpg?format=750w" alt="My Good Brain's Spring 2024 Tool Kit Program" loading="lazy"></figure>
         <time datetime="2026-07-08">July 8, 2026</time>
         <h3>From Burnt Out to Back on Track</h3>
-        <p>Riya shares her experience navigating burnout and getting back on track as a high school student, one small step at a time.</p>
         <a class="ocs__mgb-home-link" href="https://www.mygoodbrain.org/blog/burnt-out-to-back-on-track" target="_blank" rel="noopener noreferrer">Read the story <span aria-hidden="true">&rarr;</span></a>
       </article>
 
@@ -106,7 +111,6 @@ permalink: /
         <figure class="ocs__mgb-home-news-image"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1695191759158-711M6ZJQDBRZN8Y9UTGQ/IMG_2405.jpg?format=750w" alt="My Good Brain's 2023 Fall Tool Kit Program" loading="lazy"></figure>
         <time datetime="2026-04-27">April 27, 2026</time>
         <h3>The “Fitting In” Trap vs. True Belonging</h3>
-        <p>Understanding the difference between fitting in and truly belonging can help us build stronger connections.</p>
         <a class="ocs__mgb-home-link" href="https://www.mygoodbrain.org/blog/teen-blog-fitting-in-true-belonging" target="_blank" rel="noopener noreferrer">Read the story <span aria-hidden="true">&rarr;</span></a>
       </article>
     </div>

@@ -99,6 +99,16 @@
   color: var(--hub-ink);
 }
 
+.ocs__community-access {
+  --hub-ink: #42334f;
+  --hub-muted: #51435f;
+  --hub-lilac: #eee6f6;
+  --hub-pink: #f5e5eb;
+  --hub-yellow: #f5dfa4;
+  --hub-green: #dceee7;
+  color: var(--hub-ink);
+}
+
 .ocs__community-hub-hero {
   position: relative;
   margin-bottom: 2.5rem;
@@ -198,9 +208,10 @@
 }
 
 .ocs__community-hub-card {
-  min-height: 21rem;
+  min-height: 27rem;
   justify-content: space-between;
-  padding: 1.7rem;
+  padding: 0;
+  overflow: hidden;
   border: 1px solid #e8dfec;
   border-top: 4px solid #b78bb0;
   border-radius: 0.75rem;
@@ -268,7 +279,451 @@
 }
 
 .ocs__community-hub-card > .ocs__links {
-  margin-top: 1.4rem;
+  margin: 1.4rem 1.4rem 1.5rem;
+}
+
+.ocs__community-card-image {
+  height: 8.5rem;
+  margin: 0;
+  overflow: hidden;
+}
+
+.ocs__community-card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 220ms ease;
+}
+
+.ocs__community-hub-card:hover .ocs__community-card-image img {
+  transform: scale(1.035);
+}
+
+.ocs__community-hub-card > div:first-of-type {
+  padding: 1.2rem 1.4rem 0;
+}
+
+.ocs__community-access .ocs__community-hub-card {
+  min-height: 0;
+  gap: 0;
+  padding: 0 !important;
+}
+
+.ocs__community-access .ocs__community-card-image {
+  height: 7.5rem;
+}
+
+.ocs__community-access .ocs__community-hub-card > div:first-of-type {
+  padding: 0.75rem 1rem 0;
+}
+
+.ocs__community-access .ocs__community-hub-card > .ocs__links {
+  margin: 0.6rem 1rem 1rem;
+}
+
+.page-content > .wrapper:has(.ocs__military-hub) {
+  width: 100%;
+  max-width: none;
+  padding: 0;
+}
+
+.page-content > .wrapper:has(.ocs__military-hub) > .opencs_root,
+.page-content > .wrapper:has(.ocs__military-hub) > .opencs_root > article {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ocs__military-hub {
+  --military-ink: #42334f;
+  --military-copy: #51435f;
+  --military-purple: #604184;
+  --military-plum: #a75473;
+  --military-border: #e8dfec;
+  display: grid;
+  min-height: calc(100vh - 125px);
+  grid-template-columns: minmax(13rem, 16rem) minmax(0, 1fr);
+  background: #fcf9fd;
+  color: var(--military-ink);
+}
+
+.ocs__military-sidebar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  height: calc(100vh - 125px);
+  min-height: 34rem;
+  flex-direction: column;
+  padding: 1.75rem 1rem;
+  border-right: 1px solid var(--military-border);
+  background: #f7f1f9;
+}
+
+.ocs__military-sidebar-brand {
+  margin: 0 0 2.5rem;
+  color: var(--military-purple) !important;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.ocs__military-sidebar-label,
+.ocs__military-eyebrow {
+  margin: 0 0 0.8rem;
+  color: var(--military-plum) !important;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.ocs__military-tabs {
+  display: grid;
+  align-content: start;
+  gap: 0.35rem;
+}
+
+.ocs__military-tab {
+  width: 100%;
+  padding: 0.75rem 0.8rem;
+  border: 0;
+  border-left: 3px solid transparent;
+  border-radius: 0 0.55rem 0.55rem 0;
+  background: transparent;
+  color: var(--military-copy);
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.35;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+
+.ocs__military-tab:hover,
+.ocs__military-tab:focus-visible {
+  background: #eee6f6;
+  color: var(--military-purple);
+}
+
+.ocs__military-tab[aria-selected="true"] {
+  border-left-color: #7653a2;
+  background: #eee6f6;
+  color: var(--military-purple);
+  font-weight: 700;
+}
+
+.ocs__military-tab:focus-visible {
+  outline: 2px solid #7653a2;
+  outline-offset: 2px;
+}
+
+.ocs__military-content {
+  min-width: 0;
+  padding: clamp(2rem, 6vw, 5.5rem);
+}
+
+.ocs__military-panel {
+  width: min(100%, 58rem);
+  margin: 0 auto;
+  animation: military-panel-in 180ms ease-out;
+}
+
+.ocs__military-panel[hidden] {
+  display: none !important;
+}
+
+@keyframes military-panel-in {
+  from { opacity: 0; transform: translateY(0.35rem); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.ocs__military-panel h1 {
+  display: block;
+  margin: 0 0 1rem;
+  color: var(--military-purple) !important;
+  font-family: 'Lora', Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.12;
+  text-shadow: none;
+}
+
+.ocs__military-panel h2 {
+  color: var(--military-purple) !important;
+  font-family: 'Lora', Georgia, serif;
+  line-height: 1.25;
+}
+
+.ocs__military-lead {
+  max-width: 50rem;
+  margin: 0 0 2rem;
+  color: var(--military-copy) !important;
+  font-size: 1.08rem;
+  line-height: 1.75;
+}
+
+.ocs__military-facts,
+.ocs__military-topic-list,
+.ocs__military-toolkit-grid,
+.ocs__military-audience-list,
+.ocs__military-resource-list,
+.ocs__military-faq {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.ocs__military-facts {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 2rem 0;
+}
+
+.ocs__military-facts article,
+.ocs__military-topic-list article,
+.ocs__military-toolkit-grid article,
+.ocs__military-audience-list article,
+.ocs__military-resource-list a,
+.ocs__military-faq details {
+  padding: 1.1rem;
+  border: 1px solid var(--military-border);
+  border-radius: 0.75rem;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(80, 55, 116, 0.045);
+}
+
+.ocs__military-facts article {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.ocs__military-facts strong {
+  color: var(--military-purple);
+  font-family: 'Lora', Georgia, serif;
+  font-size: 1.2rem;
+}
+
+.ocs__military-facts span,
+.ocs__military-topic-list p,
+.ocs__military-audience-list p,
+.ocs__military-resource-list span,
+.ocs__military-faq p {
+  color: var(--military-copy);
+  line-height: 1.65;
+}
+
+.ocs__military-callout {
+  margin-top: 2.5rem;
+  padding: clamp(1.3rem, 3vw, 2rem);
+  border: 1px solid #e8dfec;
+  border-radius: 0.9rem;
+  background: linear-gradient(125deg, #f8eff7, #fffaf1 82%);
+}
+
+.ocs__military-callout h2 {
+  margin: 0 0 0.7rem;
+  font-size: 1.55rem;
+}
+
+.ocs__military-callout p {
+  margin: 0 0 1rem;
+  color: var(--military-copy);
+  line-height: 1.7;
+}
+
+.ocs__military-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.75rem 1rem;
+  border-radius: 999px;
+  background: var(--military-purple);
+  color: #fff !important;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.ocs__military-cta:hover,
+.ocs__military-cta:focus-visible {
+  background: #7653a2;
+}
+
+.ocs__military-topic-list article {
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr);
+  gap: 0.8rem;
+}
+
+.ocs__military-topic-list article > span,
+.ocs__military-toolkit-grid article > span {
+  color: var(--military-plum);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.ocs__military-topic-list h2,
+.ocs__military-audience-list h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.15rem;
+}
+
+.ocs__military-topic-list p,
+.ocs__military-audience-list p {
+  margin: 0;
+}
+
+.ocs__military-toolkit-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 1.75rem 0;
+}
+
+.ocs__military-toolkit-grid article {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  background: #fff;
+}
+
+.ocs__military-toolkit-grid article:nth-child(3n + 1) {
+  border-top: 3px solid #b78bb0;
+}
+
+.ocs__military-toolkit-grid article:nth-child(3n + 2) {
+  border-top: 3px solid #e5b65d;
+}
+
+.ocs__military-toolkit-grid article:nth-child(3n) {
+  border-top: 3px solid #81b9a7;
+}
+
+.ocs__military-toolkit-grid h2 {
+  margin: 0;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.ocs__military-audience-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.ocs__military-resource-list a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  text-decoration: none;
+}
+
+.ocs__military-resource-list strong {
+  color: var(--military-purple);
+  font-size: 1.05rem;
+}
+
+.ocs__military-resource-list a:hover strong,
+.ocs__military-resource-list a:focus-visible strong {
+  color: var(--military-plum);
+  text-decoration: underline;
+}
+
+.ocs__military-faq details {
+  padding: 0;
+}
+
+.ocs__military-faq summary {
+  padding: 1rem 1.1rem;
+  color: var(--military-purple);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ocs__military-faq details p {
+  margin: 0;
+  padding: 0 1.1rem 1rem;
+}
+
+.ocs__military-contact {
+  margin-top: 1.5rem;
+  color: var(--military-copy);
+}
+
+.ocs__military-contact a {
+  color: var(--military-purple) !important;
+  font-weight: 700;
+}
+
+@media (max-width: 760px) {
+  .ocs__military-hub {
+    min-height: calc(100vh - 125px);
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ocs__military-sidebar {
+    position: sticky;
+    z-index: 5;
+    height: auto;
+    min-height: 0;
+    padding: 0.8rem 1rem;
+    border-right: 0;
+    border-bottom: 1px solid var(--military-border);
+  }
+
+  .ocs__military-sidebar-brand {
+    margin: 0 0 0.5rem;
+    font-size: 1rem;
+  }
+
+  .ocs__military-sidebar-label {
+    margin-bottom: 0.4rem;
+  }
+
+  .ocs__military-tabs {
+    display: flex;
+    overflow-x: auto;
+    gap: 0.3rem;
+    padding: 0.15rem 0 0.35rem;
+    scrollbar-width: thin;
+  }
+
+  .ocs__military-tab {
+    width: auto;
+    min-width: max-content;
+    padding: 0.55rem 0.7rem;
+    border: 0;
+    border-bottom: 3px solid transparent;
+    border-radius: 0.4rem 0.4rem 0 0;
+    font-size: 0.84rem;
+    text-align: center;
+  }
+
+  .ocs__military-tab[aria-selected="true"] {
+    border-bottom-color: #7653a2;
+  }
+
+  .ocs__military-content {
+    padding: 2rem 1rem 3rem;
+  }
+
+  .ocs__military-facts {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .ocs__military-toolkit-grid,
+  .ocs__military-audience-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ocs__military-panel {
+    animation: none;
+  }
+
+  .ocs__military-tab {
+    transition: none;
+  }
 }
 
 .ocs__community-link {
@@ -343,6 +798,10 @@
   .ocs__community-hub-grid,
   .ocs__community-program-grid {
     grid-template-columns: 1fr;
+  }
+
+  .ocs__community-hub-card {
+    min-height: 0;
   }
 
   .ocs__resource-topic-hero--image,

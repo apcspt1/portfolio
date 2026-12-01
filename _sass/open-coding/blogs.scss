@@ -6,35 +6,121 @@
 }
 
 .post-list-heading {
-  /* Leave header size as default or adjust here if needed */
   font-size: 2em;
   font-weight: bold;
   margin-bottom: 0.75em;
+  color: #604184;
 }
 
 .post-list li {
-  background-color: var(--bg-1); 
-  border: 1px solid var(--accent);
-  border-radius: 0.5em;
-  margin-bottom: 1.5em;
-  padding: 1em;
+  margin-bottom: 1rem;
+  border: 1px solid #e8dfec;
+  border-radius: 0.85rem;
+  background: #fff;
+  color: #42334f;
+  overflow: hidden;
+}
+
+.post-list li > .Box {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1rem;
+  border: 0;
+  border-radius: inherit;
+  background: #fff;
+}
+
+.post-list .Box > .col-4 {
+  display: block;
+  flex: 0 0 10rem;
+  width: auto;
+  padding: 0;
+}
+
+.post-list .image-preview {
+  display: block;
+  width: 100%;
+  height: 7rem;
+  border-radius: 0.55rem;
+  object-fit: cover;
+}
+
+.post-list .Box > .col-8 {
+  display: block;
+  flex: 1 1 auto;
+  width: auto;
+  padding: 0;
+}
+
+.post-list h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1.3rem;
+}
+
+.post-list .post-link,
+.post-list .post-link:visited {
+  color: #604184 !important;
+}
+
+.post-list .post-link:hover,
+.post-list .post-link:focus-visible {
+  color: #8d527e !important;
+}
+
+.post-list .post-meta-description {
+  color: #51435f !important;
+}
+
+.post-list .post-meta {
+  color: #765b89 !important;
 }
 
 .post-list li:hover {
-  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  box-shadow: 0 8px 22px rgba(80, 55, 116, 0.1);
   transform: translateY(-2px);
 }
 
 @media only screen and (max-width: 767px) {
   .post-list {
-    padding: 10px;
-    font-size: 0.7125em; // 75% of 0.95em
+    padding: 0;
+    font-size: 0.95em;
   }
+
   .post-list-heading {
-    font-size: 2em; // keep header the same as desktop
+    font-size: 1.7em;
   }
-  .post-list li {
-    padding: 0.75em;
-    margin-bottom: 1em;
+
+  .post-list li > .Box {
+    align-items: flex-start;
+    gap: 0.9rem;
+    padding: 0.85rem;
+  }
+
+  .post-list .Box > .col-4 {
+    flex-basis: 7rem;
+  }
+
+  .post-list .image-preview {
+    height: 5.5rem;
+  }
+
+  .post-list h3 {
+    font-size: 1.1rem;
+  }
+}
+
+@media only screen and (max-width: 420px) {
+  .post-list li > .Box {
+    display: block;
+  }
+
+  .post-list .Box > .col-4 {
+    width: 100%;
+    margin-bottom: 0.8rem;
+  }
+
+  .post-list .image-preview {
+    height: 8rem;
   }
 }
