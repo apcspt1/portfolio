@@ -15,7 +15,7 @@ permalink: /
       <p class="ocs__mgb-home-eyebrow">My Good Brain</p>
       <h1 id="mgb-home-title">Bridging <span>psychology</span> and <span>art</span></h1>
       <p class="ocs__mgb-home-banner-lead">
-        An arts-based nonprofit helping school-aged youth practice healthy coping strategies through art and play
+        We are an arts-based nonprofit helping school-aged youth practice healthy coping strategies through art and play
       </p>
       <a class="ocs__mgb-home-link ocs__mgb-home-link--light" href="#programs">Explore our programs <span aria-hidden="true">&rarr;</span></a>
     </div>

@@ -1,7 +1,7 @@
 <div class="ocs__container">
   <header class="ocs__card ocs__container--center">
     <h1>My Good Brain</h1>
-    <p class="ocs__description">An Arts-Based Nonprofit Organization for Youth Mental Wellness</p>
+    <p class="ocs__description">We are an Arts-Based Nonprofit Organization for Youth Mental Wellness</p>
   </header>
 
   <section class="ocs__card">
