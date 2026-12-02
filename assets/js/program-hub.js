@@ -1,20 +1,20 @@
 (() => {
-    const root = document.querySelector('.ocs__military-hub');
+    const root = document.querySelector('[data-program-hub]');
     if (!root) return;
 
-    const tabs = [...root.querySelectorAll('[data-military-tab]')];
-    const panels = [...root.querySelectorAll('[data-military-panel]')];
+    const tabs = [...root.querySelectorAll('[data-program-tab]')];
+    const panels = [...root.querySelectorAll('[data-program-panel]')];
     if (!tabs.length || tabs.length !== panels.length) return;
 
     const activate = (tab, moveFocus = false) => {
-        const selected = tab.dataset.militaryTab;
+        const selected = tab.dataset.programTab;
         tabs.forEach((item) => {
             const active = item === tab;
             item.setAttribute('aria-selected', String(active));
             item.tabIndex = active ? 0 : -1;
         });
         panels.forEach((panel) => {
-            panel.hidden = panel.dataset.militaryPanel !== selected;
+            panel.hidden = panel.dataset.programPanel !== selected;
         });
         if (moveFocus) tab.focus();
     };
@@ -39,6 +39,5 @@
         });
     });
 
-    const initialTab = tabs.find((tab) => tab.getAttribute('aria-selected') === 'true') || tabs[0];
-    activate(initialTab);
+    activate(tabs.find((tab) => tab.getAttribute('aria-selected') === 'true') || tabs[0]);
 })();

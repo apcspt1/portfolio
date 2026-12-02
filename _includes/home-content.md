@@ -19,19 +19,19 @@
         <img class="ocs__image-frame" src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1695191759158-711M6ZJQDBRZN8Y9UTGQ/IMG_2405.jpg?format=300w" alt="My Good Brain's 2023 Fall Tool Kit Program" loading="lazy">
         <h3>Homeschool &amp; Enrichment Families</h3>
         <p class="ocs__card-description">Your enrichment funds can come here.</p>
-        <a class="ocs__btn accent fill" href="{{ '/community/programs/' | relative_url }}">Learn more →</a>
+        <a class="ocs__btn accent fill" href="{{ '/programs/enrichment/' | relative_url }}">Learn more →</a>
       </article>
       <article class="ocs__grid-cell">
         <img class="ocs__image-frame" src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/ab267415-4074-4f70-9c17-9ff3b8d82f0e/AdobeStock_494897619.jpeg?format=300w" alt="A uniformed service member embracing a child" loading="lazy">
         <h3>Building Resilient Families Through Art</h3>
         <p class="ocs__card-description">A free resource for San Diego veterans and parents of young children.</p>
-        <a class="ocs__btn accent fill" href="{{ '/community/programs/' | relative_url }}">Learn more →</a>
+        <a class="ocs__btn accent fill" href="{{ '/programs/veteran-families/' | relative_url }}">Learn more →</a>
       </article>
       <article class="ocs__grid-cell">
         <img class="ocs__image-frame" src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1687032627212-PZCECY1687ZE2S42M8XJ/IMG_8787.jpg?format=300w" alt="Photo from My Good Brain's Spring Tool Kit delivery" loading="lazy">
         <h3>Immigration &amp; Family Support Resources</h3>
         <p class="ocs__card-description">Resources to help youth, families, and communities better understand and support the mental health impacts of immigration-related experiences.</p>
-        <a class="ocs__btn accent fill" href="{{ '/community/programs/' | relative_url }}">Learn more →</a>
+        <a class="ocs__btn accent fill" href="{{ '/programs/family-support/' | relative_url }}">Learn more →</a>
       </article>
     </div>
   </section>

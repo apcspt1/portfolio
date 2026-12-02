@@ -6,22 +6,23 @@ hide_title: true
 show_reading_time: false
 ---
 
-<div class="ocs__military-hub">
+<div class="ocs__program-hub" data-program-hub>
   <aside class="ocs__military-sidebar" aria-label="Program sections">
     <a class="ocs__military-sidebar-brand" href="{{ '/' | relative_url }}">My Good Brain</a>
     <p class="ocs__military-sidebar-label">San Diego families</p>
+    <a class="ocs__program-hub-back" href="{{ '/community/programs/' | relative_url }}" aria-label="Go back to the Programs page"><span aria-hidden="true">&larr;</span> Go back</a>
     <div class="ocs__military-tabs" role="tablist" aria-label="Workshop information" aria-orientation="vertical">
-      <button id="military-tab-about" class="ocs__military-tab" type="button" role="tab" aria-selected="true" aria-controls="military-panel-about" tabindex="0" data-military-tab="about">About the workshop</button>
-      <button id="military-tab-learn" class="ocs__military-tab" type="button" role="tab" aria-selected="false" aria-controls="military-panel-learn" tabindex="-1" data-military-tab="learn">What you'll learn</button>
-      <button id="military-tab-toolkit" class="ocs__military-tab" type="button" role="tab" aria-selected="false" aria-controls="military-panel-toolkit" tabindex="-1" data-military-tab="toolkit">Take-home art tool kit</button>
-      <button id="military-tab-audience" class="ocs__military-tab" type="button" role="tab" aria-selected="false" aria-controls="military-panel-audience" tabindex="-1" data-military-tab="audience">Who this is for</button>
-      <button id="military-tab-resources" class="ocs__military-tab" type="button" role="tab" aria-selected="false" aria-controls="military-panel-resources" tabindex="-1" data-military-tab="resources">Additional resources</button>
-      <button id="military-tab-questions" class="ocs__military-tab" type="button" role="tab" aria-selected="false" aria-controls="military-panel-questions" tabindex="-1" data-military-tab="questions">Common questions</button>
+      <button id="military-tab-about" class="ocs__military-tab" type="button" role="tab" aria-selected="true" aria-controls="military-panel-about" tabindex="0" data-program-tab="about">About the workshop</button>
+      <button id="military-tab-learn" class="ocs__military-tab" type="button" role="tab" aria-selected="false" aria-controls="military-panel-learn" tabindex="-1" data-program-tab="learn">What you'll learn</button>
+      <button id="military-tab-toolkit" class="ocs__military-tab" type="button" role="tab" aria-selected="false" aria-controls="military-panel-toolkit" tabindex="-1" data-program-tab="toolkit">Take-home art tool kit</button>
+      <button id="military-tab-audience" class="ocs__military-tab" type="button" role="tab" aria-selected="false" aria-controls="military-panel-audience" tabindex="-1" data-program-tab="audience">Who this is for</button>
+      <button id="military-tab-resources" class="ocs__military-tab" type="button" role="tab" aria-selected="false" aria-controls="military-panel-resources" tabindex="-1" data-program-tab="resources">Additional resources</button>
+      <button id="military-tab-questions" class="ocs__military-tab" type="button" role="tab" aria-selected="false" aria-controls="military-panel-questions" tabindex="-1" data-program-tab="questions">Common questions</button>
     </div>
   </aside>
 
-  <div class="ocs__military-content" data-military-panels>
-    <section id="military-panel-about" class="ocs__military-panel" role="tabpanel" aria-labelledby="military-tab-about" tabindex="0" data-military-panel="about">
+  <div class="ocs__military-content" data-program-panels>
+    <section id="military-panel-about" class="ocs__military-panel" role="tabpanel" aria-labelledby="military-tab-about" tabindex="0" data-program-panel="about">
       <p class="ocs__military-eyebrow">Veteran families · Free program</p>
       <h1>Building Resilient Families Through Art</h1>
       <p class="ocs__military-lead">A free, on-demand workshop for military-connected parents of elementary-age children, combining trauma-informed parenting ideas with creative activities families can try together.</p>
@@ -37,7 +38,7 @@ show_reading_time: false
       </div>
     </section>
 
-    <section id="military-panel-learn" class="ocs__military-panel" role="tabpanel" aria-labelledby="military-tab-learn" tabindex="0" data-military-panel="learn" hidden>
+    <section id="military-panel-learn" class="ocs__military-panel" role="tabpanel" aria-labelledby="military-tab-learn" tabindex="0" data-program-panel="learn" hidden>
       <p class="ocs__military-eyebrow">Workshop topics</p>
       <h1>What you'll learn</h1>
       <p class="ocs__military-lead">The workshop introduces family-friendly ideas for navigating stress and strengthening everyday connection.</p>
@@ -51,7 +52,7 @@ show_reading_time: false
       </div>
     </section>
 
-    <section id="military-panel-toolkit" class="ocs__military-panel" role="tabpanel" aria-labelledby="military-tab-toolkit" tabindex="0" data-military-panel="toolkit" hidden>
+    <section id="military-panel-toolkit" class="ocs__military-panel" role="tabpanel" aria-labelledby="military-tab-toolkit" tabindex="0" data-program-panel="toolkit" hidden>
       <p class="ocs__military-eyebrow">A creative start at home</p>
       <h1>Take-home art tool kit</h1>
       <p class="ocs__military-lead">The source program page describes a complimentary kit for the first 100 registered families. Availability can change, so confirm current details on the registration form.</p>
@@ -66,7 +67,7 @@ show_reading_time: false
       <a class="ocs__military-cta" href="https://forms.gle/2bNVPKRt1U5Ucoo7A" target="_blank" rel="noopener noreferrer">Check kit availability <span aria-hidden="true">&rarr;</span></a>
     </section>
 
-    <section id="military-panel-audience" class="ocs__military-panel" role="tabpanel" aria-labelledby="military-tab-audience" tabindex="0" data-military-panel="audience" hidden>
+    <section id="military-panel-audience" class="ocs__military-panel" role="tabpanel" aria-labelledby="military-tab-audience" tabindex="0" data-program-panel="audience" hidden>
       <p class="ocs__military-eyebrow">A welcoming place to begin</p>
       <h1>Who this is for</h1>
       <p class="ocs__military-lead">This workshop is intended for military-connected families raising elementary-age children. You don't need to be an artist or have a particular diagnosis to explore the activities.</p>
@@ -78,7 +79,7 @@ show_reading_time: false
       </div>
     </section>
 
-    <section id="military-panel-resources" class="ocs__military-panel" role="tabpanel" aria-labelledby="military-tab-resources" tabindex="0" data-military-panel="resources" hidden>
+    <section id="military-panel-resources" class="ocs__military-panel" role="tabpanel" aria-labelledby="military-tab-resources" tabindex="0" data-program-panel="resources" hidden>
       <p class="ocs__military-eyebrow">Keep exploring</p>
       <h1>Additional resources</h1>
       <p class="ocs__military-lead">These organizations offer more information and support for military-connected families and caregivers.</p>
@@ -91,7 +92,7 @@ show_reading_time: false
       </div>
     </section>
 
-    <section id="military-panel-questions" class="ocs__military-panel" role="tabpanel" aria-labelledby="military-tab-questions" tabindex="0" data-military-panel="questions" hidden>
+    <section id="military-panel-questions" class="ocs__military-panel" role="tabpanel" aria-labelledby="military-tab-questions" tabindex="0" data-program-panel="questions" hidden>
       <p class="ocs__military-eyebrow">Good to know</p>
       <h1>Common questions</h1>
       <div class="ocs__military-faq">
@@ -107,4 +108,4 @@ show_reading_time: false
   </div>
 </div>
 
-<script src="{{ '/assets/js/military-family-hub.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/program-hub.js' | relative_url }}" defer></script>
