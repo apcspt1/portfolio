@@ -116,9 +116,5 @@ hide_title: true
     </details>
   </section>
 
-  <aside class="ocs__resources-note">
-    <p class="ocs__resources-eyebrow">A note for caregivers</p>
-    <h2>Resources can support a conversation—not replace professional care.</h2>
-    <p>These activities are educational and are not a substitute for diagnosis or treatment. If you have concerns about a young person’s wellbeing, consider reaching out to a qualified health professional or a trusted local support service.</p>
-  </aside>
+  
 </div>

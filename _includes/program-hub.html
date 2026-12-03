@@ -1,0 +1,61 @@
+{% assign hub = page.program_hub %}
+<div class="ocs__program-hub" data-program-hub>
+  <aside class="ocs__military-sidebar" aria-label="Program sections">
+    <a class="ocs__military-sidebar-brand" href="{{ '/' | relative_url }}">My Good Brain</a>
+    <p class="ocs__military-sidebar-label">{{ hub.sidebar_label }}</p>
+    <a class="ocs__program-hub-back" href="{{ hub.back_url | default: '/community/programs/' | relative_url }}" aria-label="{{ hub.back_aria_label | default: 'Go back to the Programs page' }}"><span aria-hidden="true">&larr;</span> {{ hub.back_label | default: 'Go back' }}</a>
+    <div class="ocs__military-tabs" role="tablist" aria-label="{{ hub.aria_label }}" aria-orientation="vertical">
+      {% for section in hub.sections %}
+      <button id="program-tab-{{ hub.slug }}-{{ section.id }}" class="ocs__military-tab" type="button" role="tab" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="program-panel-{{ hub.slug }}-{{ section.id }}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}" data-program-tab="{{ section.id }}">{{ section.nav }}</button>
+      {% endfor %}
+    </div>
+  </aside>
+
+  <div class="ocs__military-content" data-program-panels>
+    {% for section in hub.sections %}
+    <section id="program-panel-{{ hub.slug }}-{{ section.id }}" class="ocs__military-panel" role="tabpanel" aria-labelledby="program-tab-{{ hub.slug }}-{{ section.id }}" tabindex="0" data-program-panel="{{ section.id }}"{% unless forloop.first %} hidden{% endunless %}>
+      {% if section.eyebrow %}<p class="ocs__military-eyebrow">{{ section.eyebrow }}</p>{% endif %}
+      <h1>{{ section.title }}</h1>
+      {% if section.lead %}<p class="ocs__military-lead">{{ section.lead }}</p>{% endif %}
+      {% if section.image %}
+      <figure class="ocs__program-hub-figure">
+        <img src="{{ section.image }}" alt="{{ section.image_alt }}" loading="lazy">
+        {% if section.caption %}<figcaption>{{ section.caption }}</figcaption>{% endif %}
+      </figure>
+      {% endif %}
+      {% for paragraph in section.paragraphs %}<p class="ocs__program-hub-copy">{{ paragraph }}</p>{% endfor %}
+      {% if section.items %}
+      <div class="ocs__military-topic-list">
+        {% for item in section.items %}
+        <article>
+          <span aria-hidden="true">{{ forloop.index | prepend: '0' }}</span>
+          <div><h2>{{ item.title }}</h2><p>{{ item.text }}</p></div>
+        </article>
+        {% endfor %}
+      </div>
+      {% endif %}
+      {% if section.links %}
+      <div class="ocs__military-resource-list">
+        {% for link in section.links %}
+        <a href="{% if link.url contains ':' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}"{% if link.url contains '://' %} target="_blank" rel="noopener noreferrer"{% endif %}>
+          <strong>{{ link.title }}</strong>
+          {% if link.text %}<span>{{ link.text }}</span>{% endif %}
+        </a>
+        {% endfor %}
+      </div>
+      {% endif %}
+      {% if section.gallery %}
+      <div class="ocs__program-hub-gallery{% if section.gallery_carousel %} ocs__program-hub-gallery--carousel{% endif %}"{% if section.gallery_carousel %} aria-label="{{ section.gallery_label | default: 'Program photo gallery' }}"{% endif %}>
+        {% for image in section.gallery %}
+        <figure>
+          <img src="{{ image.src }}" alt="{{ image.alt }}" loading="lazy">
+          {% if image.caption %}<figcaption><strong>{{ image.title }}</strong><span>{{ image.caption }}</span></figcaption>{% endif %}
+        </figure>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </section>
+    {% endfor %}
+  </div>
+</div>
+<script src="{{ '/assets/js/program-hub.js' | relative_url }}" defer></script>
