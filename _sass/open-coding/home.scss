@@ -1120,6 +1120,10 @@ html:not(.user-theme-active) .ocs__mgb-home {
   box-shadow: 0 8px 22px rgba(80, 55, 116, 0.06);
 }
 
+.ocs__mgb-blog-reading[hidden] {
+  display: none;
+}
+
 .ocs__mgb-blog-reading > img {
   display: block;
   width: 100%;
