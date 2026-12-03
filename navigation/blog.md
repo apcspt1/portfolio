@@ -9,16 +9,21 @@ show_reading_time: false
 
 <div class="ocs__container ocs__mgb-blog">
   <header class="ocs__mgb-blog-hero">
-    <p class="ocs__mgb-home-eyebrow">Ideas for everyday wellbeing</p>
-    <h1>Stories, skills, and small ways to grow</h1>
-    <p>Read on this page: thoughtful, teen-friendly guides inspired by My Good Brain articles about transitions, school stress, belonging, and self-compassion.</p>
+    <div class="ocs__mgb-blog-hero-copy">
+      <p class="ocs__mgb-home-eyebrow">Ideas for everyday wellbeing</p>
+      <h1>Stories, skills, and small ways to grow</h1>
+    </div>
+    <img
+      class="ocs__mgb-blog-hero-image"
+      src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1623801144079-HJ8KARHZ4NPZ97EVI4A8/unsplash-image-1HHvdXH6rqY.jpg?format=1000w"
+      alt="Children smiling together during a My Good Brain program"
+      loading="eager">
   </header>
 
   <section class="ocs__mgb-blog-readings" aria-labelledby="blog-readings-title">
     <div class="ocs__mgb-blog-section-heading">
       <p class="ocs__mgb-home-eyebrow">Read and reflect</p>
       <h2 id="blog-readings-title">A little more understanding can go a long way.</h2>
-      <p>Each reading below is a short original summary, so you can explore the ideas here. Visit the source article for the full piece.</p>
     </div>
     <section class="ocs__card" aria-label="Find a blog">
       <div class="ocs__field" role="search">
@@ -33,9 +38,7 @@ show_reading_time: false
         <div class="ocs__mgb-blog-reading-body">
           <time datetime="2026-09-11">September 11, 2026</time>
           <h3>Why Comfort Objects Help Kids Through Transitions</h3>
-          <p>Familiar objects can offer a sense of safety when a child faces a new place, routine, or experience. Notice what already comforts them, and let them bring a small familiar item when it makes sense.</p>
-          <p class="ocs__mgb-blog-prompt"><strong>Try:</strong> Ask, “What could help this new place feel a little more familiar?”</p>
-          <a href="https://www.mygoodbrain.org/blog/why-comfort-objects-help-kids-through-transitions" target="_blank" rel="noopener noreferrer">Read the original article <span aria-hidden="true">&rarr;</span></a>
+          <a href="https://www.mygoodbrain.org/blog/why-comfort-objects-help-kids-through-transitions" target="_blank" rel="noopener noreferrer">Read the article <span aria-hidden="true">&rarr;</span></a>
         </div>
       </article>
 
@@ -44,9 +47,7 @@ show_reading_time: false
         <div class="ocs__mgb-blog-reading-body">
           <time datetime="2026-07-08">July 8, 2026</time>
           <h3>From Burnt Out to Back on Track</h3>
-          <p>In this student perspective, getting unstuck starts with allowing real breaks, making room for things that feel restorative, and shrinking a daunting task to one small first step. Progress does not require doing everything at once.</p>
-          <p class="ocs__mgb-blog-prompt"><strong>Try:</strong> Choose one five-minute step, then pause and notice how it felt to begin.</p>
-          <a href="https://www.mygoodbrain.org/blog/burnt-out-to-back-on-track" target="_blank" rel="noopener noreferrer">Read the original article <span aria-hidden="true">&rarr;</span></a>
+          <a href="https://www.mygoodbrain.org/blog/burnt-out-to-back-on-track" target="_blank" rel="noopener noreferrer">Read the article <span aria-hidden="true">&rarr;</span></a>
         </div>
       </article>
 
@@ -55,9 +56,7 @@ show_reading_time: false
         <div class="ocs__mgb-blog-reading-body">
           <time datetime="2026-04-27">April 27, 2026</time>
           <h3>The “Fitting In” Trap vs. True Belonging</h3>
-          <p>Wanting connection is normal, especially when friendships and social settings are changing. The article distinguishes changing yourself to gain acceptance from finding relationships where you can show up as yourself.</p>
-          <p class="ocs__mgb-blog-prompt"><strong>Reflect:</strong> Which people help you feel comfortable being yourself?</p>
-          <a href="https://www.mygoodbrain.org/blog/teen-blog-fitting-in-true-belonging" target="_blank" rel="noopener noreferrer">Read the original article <span aria-hidden="true">&rarr;</span></a>
+          <a href="https://www.mygoodbrain.org/blog/teen-blog-fitting-in-true-belonging" target="_blank" rel="noopener noreferrer">Read the article <span aria-hidden="true">&rarr;</span></a>
         </div>
       </article>
 
@@ -66,9 +65,7 @@ show_reading_time: false
         <div class="ocs__mgb-blog-reading-body">
           <time datetime="2025-11-12">November 12, 2025</time>
           <h3>How to Speak Kindly to Yourself</h3>
-          <p>Self-kindness can begin by noticing critical self-talk and trying a fairer, more understanding response. A useful starting point is to imagine what you might say to a friend facing the same situation.</p>
-          <p class="ocs__mgb-blog-prompt"><strong>Try:</strong> Write one sentence of encouragement you would offer someone you care about.</p>
-          <a href="https://www.mygoodbrain.org/blog/teen-blog-speak-kindly-to-yourself" target="_blank" rel="noopener noreferrer">Read the original article <span aria-hidden="true">&rarr;</span></a>
+          <a href="https://www.mygoodbrain.org/blog/teen-blog-speak-kindly-to-yourself" target="_blank" rel="noopener noreferrer">Read the article <span aria-hidden="true">&rarr;</span></a>
         </div>
       </article>
     </div>

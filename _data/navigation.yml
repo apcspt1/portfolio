@@ -1,3 +1,14 @@
+about:
+  - title: Our Mission
+    url: /about/our-mission/
+  - title: Our Team
+    url: /about/our-team/
+  - title: Partnerships
+    url: /about/partnerships/
+  - title: Our Impact
+    url: /about/our-impact/
+  - title: MGB Give Back Program
+    url: /about/give-back/
 community:
   - title: Programs
     url: /community/programs/
@@ -6,6 +17,8 @@ community:
   - title: Volunteer
     url: /community/volunteer/
 resources:
+  - title: Infographics
+    url: /resources/infographics/
   - title: Feelings & emotional awareness
     url: /resources/feelings/
   - title: Art, mindfulness & coping
@@ -20,8 +33,6 @@ resources:
     url: /resources/workshops/
 blog:
   - title: General blogs
-    url: https://www.mygoodbrain.org/blog
-    external: true
+    url: /blogs/general/
   - title: Teen blogs
-    url: https://www.mygoodbrain.org/blog/category/teen%20blog%20corner
-    external: true
+    url: /blogs/teens/

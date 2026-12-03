@@ -14,13 +14,12 @@ show_reading_time: false
   </header>
   <figure class="ocs__community-programs-image">
     <img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1721771575709-74GK5689CXHT255B85JK/unsplash-image-tmJ-5p72vaQ.jpg?format=1600w" alt="Photo from My Good Brain's art and mental wellness workshops" loading="lazy">
-    <figcaption>Creative moments can help make room for connection and conversation.</figcaption>
   </figure>
 
   <section class="ocs__card ocs__community-program-controls" aria-label="Find a program">
     <div class="ocs__field">
       <label class="ocs__label" for="mgbSearchInput">Search programs</label>
-      <input type="search" id="mgbSearchInput" class="ocs__input" placeholder="Search programs..." oninput="filterPrograms()">
+      <input type="search" id="mgbSearchInput" class="ocs__input" placeholder="" oninput="filterPrograms()">
     </div>
 
     <div class="ocs__community-filters" role="group" aria-label="Filter programs by category">
@@ -40,7 +39,7 @@ show_reading_time: false
         <p class="ocs__text">Explore family and caregiver resources alongside My Good Brain programs for children and families.</p>
       </div>
       <div class="ocs__links">
-        <a href="https://www.mygoodbrain.org/military-families" target="_blank" rel="noopener noreferrer" class="ocs__btn accent fill">Visit Program <span aria-hidden="true">&rarr;</span></a>
+        <a href="{{ '/programs/veteran-families/' | relative_url }}" class="ocs__btn accent fill">Visit Program <span aria-hidden="true">&rarr;</span></a>
       </div>
     </article>
 
@@ -51,7 +50,7 @@ show_reading_time: false
         <p class="ocs__text">Learn how families and teachers can request My Good Brain enrichment services through charter schools.</p>
       </div>
       <div class="ocs__links">
-        <a href="https://www.mygoodbrain.org/enrichment" target="_blank" rel="noopener noreferrer" class="ocs__btn accent fill">Visit Program <span aria-hidden="true">&rarr;</span></a>
+        <a href="{{ '/programs/enrichment/' | relative_url }}" class="ocs__btn accent fill">Visit Program <span aria-hidden="true">&rarr;</span></a>
       </div>
     </article>
 
@@ -62,7 +61,7 @@ show_reading_time: false
         <p class="ocs__text">A school-based program with art activities that introduce topics such as mindfulness and stress management.</p>
       </div>
       <div class="ocs__links">
-        <a href="https://www.mygoodbrain.org/mgbtoolkit" target="_blank" rel="noopener noreferrer" class="ocs__btn accent fill">Request Kit <span aria-hidden="true">&rarr;</span></a>
+        <a href="{{ '/programs/tool-kit/' | relative_url }}" class="ocs__btn accent fill">Explore the Tool Kit <span aria-hidden="true">&rarr;</span></a>
       </div>
     </article>
 
@@ -73,7 +72,7 @@ show_reading_time: false
         <p class="ocs__text">Free, one-hour community workshops pair mental wellness topics with related arts and crafts activities.</p>
       </div>
       <div class="ocs__links">
-        <a href="https://www.mygoodbrain.org/library-workshops" target="_blank" rel="noopener noreferrer" class="ocs__btn accent fill">View Schedule <span aria-hidden="true">&rarr;</span></a>
+        <a href="{{ '/programs/art-wellness-workshops/' | relative_url }}" class="ocs__btn accent fill">View Program <span aria-hidden="true">&rarr;</span></a>
       </div>
     </article>
 
@@ -84,7 +83,7 @@ show_reading_time: false
         <p class="ocs__text">Discover My Good Brain’s activities and resources for young people and families.</p>
       </div>
       <div class="ocs__links">
-        <a href="https://www.mygoodbrain.org/kidsatheart" target="_blank" rel="noopener noreferrer" class="ocs__btn accent fill">Explore Program <span aria-hidden="true">&rarr;</span></a>
+        <a href="{{ '/programs/kids-at-heart/' | relative_url }}" class="ocs__btn accent fill">Explore Program <span aria-hidden="true">&rarr;</span></a>
       </div>
     </article>
 
@@ -95,7 +94,7 @@ show_reading_time: false
         <p class="ocs__text">Explore early-childhood resources, including caregiver guidance for helping little ones through big feelings.</p>
       </div>
       <div class="ocs__links">
-        <a href="https://www.mygoodbrain.org/little-sound-minds" target="_blank" rel="noopener noreferrer" class="ocs__btn accent fill">Explore Program <span aria-hidden="true">&rarr;</span></a>
+        <a href="{{ '/programs/little-sound-minds/' | relative_url }}" class="ocs__btn accent fill">Explore Program <span aria-hidden="true">&rarr;</span></a>
       </div>
     </article>
 
@@ -106,7 +105,7 @@ show_reading_time: false
         <p class="ocs__text">Find creative ways to make room for exploration, play, and emotional expression.</p>
       </div>
       <div class="ocs__links">
-        <a href="https://www.mygoodbrain.org/little-mess-club" target="_blank" rel="noopener noreferrer" class="ocs__btn accent fill">Explore Program <span aria-hidden="true">&rarr;</span></a>
+        <a href="{{ '/programs/little-mess-club/' | relative_url }}" class="ocs__btn accent fill">Explore Program <span aria-hidden="true">&rarr;</span></a>
       </div>
     </article>
 
@@ -117,7 +116,7 @@ show_reading_time: false
         <p class="ocs__text">Discussions and interviews highlighting youth mental health and art stories.</p>
       </div>
       <div class="ocs__links">
-        <a href="https://www.mygoodbrain.org/podcast" target="_blank" rel="noopener noreferrer" class="ocs__btn accent fill">Listen Now <span aria-hidden="true">&rarr;</span></a>
+        <a href="{{ '/programs/podcast/' | relative_url }}" class="ocs__btn accent fill">Listen Now <span aria-hidden="true">&rarr;</span></a>
       </div>
     </article>
 
@@ -128,7 +127,7 @@ show_reading_time: false
         <p class="ocs__text">Free, on-demand arts and crafts videos that introduce social-emotional learning themes at home.</p>
       </div>
       <div class="ocs__links">
-        <a href="https://www.mygoodbrain.org/sunday-art-club" target="_blank" rel="noopener noreferrer" class="ocs__btn accent fill">Watch activities <span aria-hidden="true">&rarr;</span></a>
+        <a href="{{ '/programs/sunday-art-club/' | relative_url }}" class="ocs__btn accent fill">Watch activities <span aria-hidden="true">&rarr;</span></a>
       </div>
     </article>
 
@@ -139,7 +138,7 @@ show_reading_time: false
         <p class="ocs__text">A dedicated space for adolescents to express self-identity and relieve stress.</p>
       </div>
       <div class="ocs__links">
-        <a href="https://www.mygoodbrain.org/teen-creative-arts" target="_blank" rel="noopener noreferrer" class="ocs__btn accent fill">Explore Program <span aria-hidden="true">&rarr;</span></a>
+        <a href="{{ '/programs/teen-creative-arts/' | relative_url }}" class="ocs__btn accent fill">Explore Program <span aria-hidden="true">&rarr;</span></a>
       </div>
     </article>
   </section>

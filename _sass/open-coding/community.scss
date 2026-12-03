@@ -88,7 +88,7 @@
 
 .ocs__community-hub {
   --hub-ink: #42334f;
-  --hub-muted: #716779;
+  --hub-muted: #51435f;
   --hub-lilac: #eee6f6;
   --hub-pink: #f5e5eb;
   --hub-yellow: #f5dfa4;
@@ -96,6 +96,16 @@
   max-width: 1200px;
   padding-top: 2rem;
   padding-bottom: 4rem;
+  color: var(--hub-ink);
+}
+
+.ocs__community-access {
+  --hub-ink: #42334f;
+  --hub-muted: #51435f;
+  --hub-lilac: #eee6f6;
+  --hub-pink: #f5e5eb;
+  --hub-yellow: #f5dfa4;
+  --hub-green: #dceee7;
   color: var(--hub-ink);
 }
 
@@ -198,9 +208,10 @@
 }
 
 .ocs__community-hub-card {
-  min-height: 21rem;
+  min-height: 27rem;
   justify-content: space-between;
-  padding: 1.7rem;
+  padding: 0;
+  overflow: hidden;
   border: 1px solid #e8dfec;
   border-top: 4px solid #b78bb0;
   border-radius: 0.75rem;
@@ -243,7 +254,7 @@
 
 .ocs__community-hub-card:nth-child(3) .ocs__community-card-number {
   background: var(--hub-green);
-  color: #456f62;
+  color: #604184;
 }
 
 .ocs__community-card-label {
@@ -268,7 +279,637 @@
 }
 
 .ocs__community-hub-card > .ocs__links {
-  margin-top: 1.4rem;
+  margin: 1.4rem 1.4rem 1.5rem;
+}
+
+.ocs__community-card-image {
+  height: 8.5rem;
+  margin: 0;
+  overflow: hidden;
+}
+
+.ocs__community-card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 220ms ease;
+}
+
+.ocs__community-hub-card:hover .ocs__community-card-image img {
+  transform: scale(1.035);
+}
+
+.ocs__community-hub-card > div:first-of-type {
+  padding: 1.2rem 1.4rem 0;
+}
+
+.ocs__community-access .ocs__community-hub-card {
+  min-height: 0;
+  gap: 0;
+  padding: 0 !important;
+}
+
+.ocs__community-access .ocs__community-card-image {
+  height: 7.5rem;
+}
+
+.ocs__community-access .ocs__community-hub-card > div:first-of-type {
+  padding: 0.75rem 1rem 0;
+}
+
+.ocs__community-access .ocs__community-hub-card > .ocs__links {
+  margin: 0.6rem 1rem 1rem;
+}
+
+.page-content > .wrapper:has(.ocs__program-hub) {
+  width: 100%;
+  max-width: none;
+  padding: 0;
+}
+
+.page-content > .wrapper:has(.ocs__program-hub) > .opencs_root,
+.page-content > .wrapper:has(.ocs__program-hub) > .opencs_root > article {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ocs__program-hub {
+  --military-ink: #42334f;
+  --military-copy: #51435f;
+  --military-purple: #604184;
+  --military-plum: #a75473;
+  --military-border: #e8dfec;
+  display: grid;
+  min-height: calc(100vh - 125px);
+  grid-template-columns: minmax(13rem, 16rem) minmax(0, 1fr);
+  background: #fcf9fd;
+  color: var(--military-ink);
+}
+
+.ocs__military-sidebar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  height: calc(100vh - 125px);
+  min-height: 34rem;
+  flex-direction: column;
+  padding: 1.75rem 1rem;
+  border-right: 1px solid var(--military-border);
+  background: #f7f1f9;
+}
+
+.ocs__military-sidebar-brand {
+  margin: 0 0 2.5rem;
+  color: var(--military-purple) !important;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.ocs__military-sidebar-label,
+.ocs__military-eyebrow {
+  margin: 0 0 0.8rem;
+  color: var(--military-plum) !important;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.ocs__program-hub-back {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 1.15rem;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--military-border);
+  border-radius: 0.5rem;
+  background: #fff;
+  color: var(--military-purple) !important;
+  font-size: 0.86rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.ocs__program-hub-back:hover,
+.ocs__program-hub-back:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.ocs__military-tabs {
+  display: grid;
+  align-content: start;
+  gap: 0.35rem;
+}
+
+.ocs__military-tab {
+  width: 100%;
+  padding: 0.75rem 0.8rem;
+  border: 0;
+  border-left: 3px solid transparent;
+  border-radius: 0 0.55rem 0.55rem 0;
+  background: transparent;
+  color: var(--military-copy);
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.35;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+
+.ocs__military-tab:hover,
+.ocs__military-tab:focus-visible {
+  background: #eee6f6;
+  color: var(--military-purple);
+}
+
+.ocs__military-tab[aria-selected="true"] {
+  border-left-color: #7653a2;
+  background: #eee6f6;
+  color: var(--military-purple);
+  font-weight: 700;
+}
+
+.ocs__military-tab:focus-visible {
+  outline: 2px solid #7653a2;
+  outline-offset: 2px;
+}
+
+.ocs__military-content {
+  min-width: 0;
+  padding: clamp(2rem, 6vw, 5.5rem);
+}
+
+.ocs__military-panel {
+  width: min(100%, 58rem);
+  margin: 0 auto;
+  animation: military-panel-in 180ms ease-out;
+}
+
+.ocs__program-hub-figure {
+  width: min(100%, 48rem);
+  margin: 1.5rem 0 2rem;
+}
+
+.ocs__program-hub-figure img {
+  display: block;
+  width: 100%;
+  max-height: 28rem;
+  border-radius: 0.9rem;
+  object-fit: cover;
+}
+
+.ocs__program-hub-figure figcaption {
+  margin-top: 0.5rem;
+  color: var(--military-copy);
+  font-size: 0.9rem;
+}
+
+.ocs__program-hub-copy {
+  max-width: 52rem;
+  color: var(--military-copy);
+  line-height: 1.75;
+}
+
+.ocs__toolkit-feature {
+  display: grid;
+  grid-template-columns: minmax(12rem, 0.9fr) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: center;
+  overflow: hidden;
+  border: 1px solid var(--military-border);
+  border-radius: 0.9rem;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(80, 55, 116, 0.045);
+}
+
+.ocs__toolkit-feature > img {
+  width: 100%;
+  height: 100%;
+  min-height: 16rem;
+  object-fit: cover;
+}
+
+.ocs__toolkit-feature > div {
+  padding: 1.5rem 1.5rem 1.5rem 0;
+}
+
+.ocs__toolkit-feature h2,
+.ocs__toolkit-hub h2 {
+  color: var(--military-purple);
+  font-family: 'Lora', Georgia, serif;
+}
+
+.ocs__toolkit-feature p {
+  color: var(--military-copy);
+  line-height: 1.65;
+}
+
+.ocs__program-hub-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.ocs__program-hub-gallery--carousel {
+  grid-auto-columns: minmax(15rem, 24rem);
+  grid-auto-flow: column;
+  grid-template-columns: none;
+  overflow-x: auto;
+  padding: 0 0 0.75rem;
+  scroll-snap-type: x mandatory;
+  scrollbar-color: #bda5d0 #f7f1f9;
+}
+
+.ocs__program-hub-gallery--carousel figure {
+  scroll-snap-align: start;
+}
+
+.ocs__program-hub-gallery a,
+.ocs__program-hub-gallery figure {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid var(--military-border);
+  border-radius: 0.75rem;
+  background: #fff;
+  color: var(--military-copy);
+  text-decoration: none;
+}
+
+.ocs__program-hub-gallery a:hover,
+.ocs__program-hub-gallery a:focus-visible {
+  border-color: #bda5d0;
+  box-shadow: 0 6px 18px rgba(80, 55, 116, 0.08);
+}
+
+.ocs__program-hub-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.ocs__program-hub-gallery strong,
+.ocs__program-hub-gallery span {
+  padding: 0.75rem 0.85rem 0;
+}
+
+.ocs__program-hub-gallery strong {
+  color: var(--military-purple);
+  line-height: 1.4;
+}
+
+.ocs__program-hub-gallery span {
+  padding-top: 0.35rem;
+  padding-bottom: 0.8rem;
+  font-size: 0.85rem;
+}
+
+.ocs__program-hub-gallery figcaption {
+  display: flex;
+  flex-direction: column;
+}
+
+.ocs__toolkit-school-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem 1.5rem;
+  padding-left: 1.25rem;
+  color: var(--military-copy);
+  line-height: 1.6;
+}
+
+.ocs__program-partner-logo img {
+  display: block;
+  width: min(100%, 12rem);
+  max-height: 12rem;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.ocs__military-panel[hidden] {
+  display: none !important;
+}
+
+@keyframes military-panel-in {
+  from { opacity: 0; transform: translateY(0.35rem); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.ocs__military-panel h1 {
+  display: block;
+  margin: 0 0 1rem;
+  color: var(--military-purple) !important;
+  font-family: 'Lora', Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.12;
+  text-shadow: none;
+}
+
+.ocs__military-panel h2 {
+  color: var(--military-purple) !important;
+  font-family: 'Lora', Georgia, serif;
+  line-height: 1.25;
+}
+
+.ocs__military-lead {
+  max-width: 50rem;
+  margin: 0 0 2rem;
+  color: var(--military-copy) !important;
+  font-size: 1.08rem;
+  line-height: 1.75;
+}
+
+.ocs__military-facts,
+.ocs__military-topic-list,
+.ocs__military-toolkit-grid,
+.ocs__military-audience-list,
+.ocs__military-resource-list,
+.ocs__military-faq {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.ocs__military-facts {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 2rem 0;
+}
+
+.ocs__military-facts article,
+.ocs__military-topic-list article,
+.ocs__military-toolkit-grid article,
+.ocs__military-audience-list article,
+.ocs__military-resource-list a,
+.ocs__military-faq details {
+  padding: 1.1rem;
+  border: 1px solid var(--military-border);
+  border-radius: 0.75rem;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(80, 55, 116, 0.045);
+}
+
+.ocs__military-facts article {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.ocs__military-facts strong {
+  color: var(--military-purple);
+  font-family: 'Lora', Georgia, serif;
+  font-size: 1.2rem;
+}
+
+.ocs__military-facts span,
+.ocs__military-topic-list p,
+.ocs__military-audience-list p,
+.ocs__military-resource-list span,
+.ocs__military-faq p {
+  color: var(--military-copy);
+  line-height: 1.65;
+}
+
+.ocs__military-callout {
+  margin-top: 2.5rem;
+  padding: clamp(1.3rem, 3vw, 2rem);
+  border: 1px solid #e8dfec;
+  border-radius: 0.9rem;
+  background: linear-gradient(125deg, #f8eff7, #fffaf1 82%);
+}
+
+.ocs__military-callout h2 {
+  margin: 0 0 0.7rem;
+  font-size: 1.55rem;
+}
+
+.ocs__military-callout p {
+  margin: 0 0 1rem;
+  color: var(--military-copy);
+  line-height: 1.7;
+}
+
+.ocs__military-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.75rem 1rem;
+  border-radius: 999px;
+  background: var(--military-purple);
+  color: #fff !important;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.ocs__military-cta:hover,
+.ocs__military-cta:focus-visible {
+  background: #7653a2;
+}
+
+.ocs__military-topic-list article {
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr);
+  gap: 0.8rem;
+}
+
+.ocs__military-topic-list article > span,
+.ocs__military-toolkit-grid article > span {
+  color: var(--military-plum);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.ocs__military-topic-list h2,
+.ocs__military-audience-list h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.15rem;
+}
+
+.ocs__military-topic-list p,
+.ocs__military-audience-list p {
+  margin: 0;
+}
+
+.ocs__military-toolkit-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 1.75rem 0;
+}
+
+.ocs__military-toolkit-grid article {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  background: #fff;
+}
+
+.ocs__military-toolkit-grid article:nth-child(3n + 1) {
+  border-top: 3px solid #b78bb0;
+}
+
+.ocs__military-toolkit-grid article:nth-child(3n + 2) {
+  border-top: 3px solid #e5b65d;
+}
+
+.ocs__military-toolkit-grid article:nth-child(3n) {
+  border-top: 3px solid #81b9a7;
+}
+
+.ocs__military-toolkit-grid h2 {
+  margin: 0;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.ocs__military-audience-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.ocs__military-resource-list a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  text-decoration: none;
+}
+
+.ocs__military-resource-list strong {
+  color: var(--military-purple);
+  font-size: 1.05rem;
+}
+
+.ocs__military-resource-list a:hover strong,
+.ocs__military-resource-list a:focus-visible strong {
+  color: var(--military-plum);
+  text-decoration: underline;
+}
+
+.ocs__military-faq details {
+  padding: 0;
+}
+
+.ocs__military-faq summary {
+  padding: 1rem 1.1rem;
+  color: var(--military-purple);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ocs__military-faq details p {
+  margin: 0;
+  padding: 0 1.1rem 1rem;
+}
+
+.ocs__military-contact {
+  margin-top: 1.5rem;
+  color: var(--military-copy);
+}
+
+.ocs__military-contact a {
+  color: var(--military-purple) !important;
+  font-weight: 700;
+}
+
+@media (max-width: 760px) {
+  .ocs__program-hub {
+    min-height: calc(100vh - 125px);
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ocs__military-sidebar {
+    position: sticky;
+    z-index: 5;
+    height: auto;
+    min-height: 0;
+    padding: 0.8rem 1rem;
+    border-right: 0;
+    border-bottom: 1px solid var(--military-border);
+  }
+
+  .ocs__military-sidebar-brand {
+    margin: 0 0 0.5rem;
+    font-size: 1rem;
+  }
+
+  .ocs__military-sidebar-label {
+    margin-bottom: 0.4rem;
+  }
+
+  .ocs__military-tabs {
+    display: flex;
+    overflow-x: auto;
+    gap: 0.3rem;
+    padding: 0.15rem 0 0.35rem;
+    scrollbar-width: thin;
+  }
+
+  .ocs__military-tab {
+    width: auto;
+    min-width: max-content;
+    padding: 0.55rem 0.7rem;
+    border: 0;
+    border-bottom: 3px solid transparent;
+    border-radius: 0.4rem 0.4rem 0 0;
+    font-size: 0.84rem;
+    text-align: center;
+  }
+
+  .ocs__military-tab[aria-selected="true"] {
+    border-bottom-color: #7653a2;
+  }
+
+  .ocs__military-content {
+    padding: 2rem 1rem 3rem;
+  }
+
+  .ocs__military-facts {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .ocs__military-toolkit-grid,
+  .ocs__military-audience-list,
+  .ocs__program-hub-gallery:not(.ocs__program-hub-gallery--carousel),
+  .ocs__toolkit-school-list {
+    grid-template-columns: 1fr;
+  }
+
+  .ocs__program-hub-gallery--carousel {
+    grid-template-columns: none;
+  }
+
+  .ocs__toolkit-feature {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ocs__toolkit-feature > img {
+    min-height: 0;
+    max-height: 18rem;
+  }
+
+  .ocs__toolkit-feature > div {
+    padding: 0 1rem 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ocs__military-panel {
+    animation: none;
+  }
+
+  .ocs__military-tab {
+    transition: none;
+  }
 }
 
 .ocs__community-link {
@@ -345,6 +986,19 @@
     grid-template-columns: 1fr;
   }
 
+  .ocs__community-hub-card {
+    min-height: 0;
+  }
+
+  .ocs__resource-topic-hero--image,
+  .ocs__resource-topic-highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .ocs__resource-topic-highlights article {
+    min-height: 0;
+  }
+
   .ocs__teen-resources-hero {
     grid-template-columns: 1fr;
   }
@@ -374,7 +1028,7 @@
 .ocs__community-volunteer,
 .ocs-community-calendar {
   --mgb-ink: #42334f;
-  --mgb-muted: #716779;
+  --mgb-muted: #51435f;
   --mgb-purple: #7653a2;
   --mgb-border: #e8dfec;
   color: var(--mgb-ink);
@@ -473,6 +1127,21 @@
   border-radius: 0.5rem;
   background: #fff;
   color: var(--mgb-ink);
+}
+
+.ocs__community-volunteer input::placeholder,
+.ocs__community-volunteer textarea::placeholder,
+.ocs__login-page .form-group input::placeholder,
+.ocs__login-page .form-group textarea::placeholder {
+  color: #51435f;
+  opacity: 1;
+}
+
+.ocs__login-page .form-group input:focus-visible,
+.ocs__login-page .form-group select:focus-visible,
+.ocs__login-page .form-group textarea:focus-visible {
+  outline-color: #b6dfff;
+  border-color: #7653a2;
 }
 
 .ocs__community-program-controls .ocs__input {
@@ -593,7 +1262,7 @@
 .ocs__community-volunteer .ocs__callout {
   border-color: #e3d8eb;
   background: #f7f2fa;
-  color: #5f5269;
+  color: #51435f;
 }
 
 .ocs__community-volunteer .ocs__table-wrap {
@@ -611,7 +1280,7 @@
   padding: 1rem;
   border-bottom: 1px solid #eee8f2;
   background: #fff;
-  color: #716779;
+  color: #17131b;
   text-align: left;
   vertical-align: top;
 }
@@ -628,8 +1297,12 @@
 }
 
 .ocs__community-volunteer-role-list {
-  color: var(--mgb-muted);
+  color: #17131b;
   line-height: 1.6;
+}
+
+.ocs__community-volunteer-role-list li {
+  color: #17131b !important;
 }
 
 .ocs__community-volunteer .ocs__volunteer-form {
@@ -810,11 +1483,15 @@
 
 .ocs__login-page {
   --mgb-ink: #42334f;
-  --mgb-muted: #716779;
+  --mgb-muted: #51435f;
   max-width: 1100px;
   padding-top: 1rem;
   padding-bottom: 3rem;
   color: var(--mgb-ink);
+}
+
+.post:has(.ocs__login-page) > .post-title {
+  color: #604184 !important;
 }
 
 .ocs__resource-topic {
@@ -847,9 +1524,97 @@
   > p:last-child {
     max-width: 70ch;
     margin: 0;
-    color: #716779;
+    color: #51435f;
     font-size: 0.98rem;
     line-height: 1.7;
+  }
+}
+
+.ocs__resource-topic-hero--image {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(15rem, 0.9fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3rem);
+
+  .ocs__resources-eyebrow {
+    color: #a75473 !important;
+  }
+
+  > div > p:last-child {
+    max-width: 70ch;
+    margin: 0;
+    color: #42334f !important;
+    font-size: 0.98rem;
+    line-height: 1.7;
+  }
+
+  figure {
+    margin: 0;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    max-height: 21rem;
+    border: 1px solid rgba(80, 55, 116, 0.12);
+    border-radius: 0.75rem 0.75rem 2.5rem 0.75rem;
+    object-fit: cover;
+    box-shadow: 0 12px 26px rgba(80, 55, 116, 0.12);
+  }
+
+  figcaption {
+    margin-top: 0.6rem;
+    color: #604184;
+    font-size: 0.85rem;
+    font-weight: 700;
+  }
+}
+
+.ocs__resource-topic-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin: 0 auto 2.5rem;
+
+  article {
+    min-height: 9rem;
+    padding: 1.1rem 1.2rem;
+    border: 1px solid #e8dfec;
+    border-top: 3px solid #b78bb0;
+    border-radius: 0.7rem;
+    background: #fff;
+    box-shadow: 0 8px 20px rgba(80, 55, 116, 0.05);
+  }
+
+  article:nth-child(2) {
+    border-top-color: #e5b65d;
+    background: #fffdf8;
+  }
+
+  article:nth-child(3) {
+    border-top-color: #a9cfe5;
+    background: #f9fcff;
+  }
+
+  span {
+    color: #7653a2;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+  }
+
+  h2 {
+    margin: 0.4rem 0;
+    color: #42334f;
+    font-family: 'Lora', Georgia, serif;
+    font-size: 1.05rem;
+  }
+
+  p {
+    margin: 0;
+    color: #51435f;
+    font-size: 0.9rem;
+    line-height: 1.5;
   }
 }
 
@@ -867,7 +1632,7 @@
   }
 
   > p {
-    color: #716779;
+    color: #51435f;
     line-height: 1.7;
   }
 }
@@ -906,7 +1671,7 @@
   }
 
   span {
-    color: #716779;
+    color: #51435f;
     font-size: 0.9rem;
     line-height: 1.5;
   }
@@ -961,7 +1726,7 @@
   }
 
   span {
-    color: #716779;
+    color: #51435f;
     font-size: 0.9rem;
     line-height: 1.5;
   }
@@ -1016,8 +1781,8 @@
   box-shadow: 0 12px 30px rgba(80, 55, 116, 0.07);
 }
 
-.ocs__login-page .login-card h2,
-.ocs__login-page .signup-card h2 {
+.ocs__login-page .login-card h1,
+.ocs__login-page .signup-card h1 {
   margin: 0;
   color: var(--mgb-ink);
   font-family: 'Lora', Georgia, serif;
@@ -1035,7 +1800,9 @@
   margin-bottom: 1rem;
 }
 
-.ocs__login-page .form-group input {
+.ocs__login-page .form-group input,
+.ocs__login-page .form-group select,
+.ocs__login-page .form-group textarea {
   box-sizing: border-box;
   width: 100%;
   min-height: 2.8rem;
@@ -1047,7 +1814,9 @@
   font: inherit;
 }
 
-.ocs__login-page .form-group input:focus-visible {
+.ocs__login-page .form-group input:focus-visible,
+.ocs__login-page .form-group select:focus-visible,
+.ocs__login-page .form-group textarea:focus-visible {
   outline: 3px solid #d9c6e8;
   border-color: #7653a2;
 }
@@ -1058,8 +1827,8 @@
   min-height: 2.8rem;
   border: 1px solid #7653a2;
   border-radius: 0.45rem;
-  background: #7653a2;
-  color: #fff;
+  background: #7653a2 !important;
+  color: #fff !important;
   font: inherit;
   font-weight: 700;
   transition: background-color 0.2s ease, border-color 0.2s ease;
@@ -1067,8 +1836,20 @@
 
 .ocs__login-page .submit-button:hover,
 .ocs__login-page .signup-card button[type="submit"]:hover {
-  border-color: #604184;
-  background: #604184;
+  border-color: #604184 !important;
+  background: #604184 !important;
+}
+
+.ocs__login-page #pythonTitle,
+.ocs__login-page #signupTitle,
+.ocs__login-page .success,
+.ocs__login-page .oauth-success,
+.ocs__login-page .status-item.success .status-text {
+  color: #604184 !important;
+}
+
+.ocs__login-page #oauth-verification > p {
+  color: #51435f !important;
 }
 
 .ocs__login-page #message,
