@@ -483,6 +483,32 @@
           border-color: ${accent} !important;
           color: ${text} !important;
         }
+        /* Blog filter states and category badges keep their preference-aware variants. */
+        html.user-theme-active body .ocs__mgb-blog .mgb-blog-filter {
+          background-color: ${panel} !important;
+          background-image: none !important;
+          border-color: ${uiBorder} !important;
+          color: ${accent} !important;
+        }
+        html.user-theme-active body .ocs__mgb-blog .mgb-blog-filter:not(.active):hover,
+        html.user-theme-active body .ocs__mgb-blog .mgb-blog-filter:not(.active):focus-visible {
+          background-color: color-mix(in srgb, ${accent} 12%, ${panel}) !important;
+          border-color: ${accent} !important;
+        }
+        html.user-theme-active body .ocs__mgb-blog .mgb-blog-filter.active,
+        html.user-theme-active body .ocs__mgb-blog .mgb-blog-filter.active:hover,
+        html.user-theme-active body .ocs__mgb-blog .mgb-blog-filter.active:focus-visible {
+          background-color: ${accent} !important;
+          background-image: none !important;
+          border-color: ${accent} !important;
+          color: ${bg} !important;
+        }
+        html.user-theme-active body .ocs__mgb-blog .mgb-blog-category {
+          background-color: color-mix(in srgb, ${accent} 12%, ${panel}) !important;
+          background-image: none !important;
+          border-color: ${accent} !important;
+          color: ${text} !important;
+        }
         html.user-theme-active body svg,
         html.user-theme-active body svg * {
           fill: currentColor !important;

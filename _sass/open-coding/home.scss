@@ -882,8 +882,12 @@ html:not(.user-theme-active) .ocs__mgb-home {
   box-sizing: border-box;
 }
 
-.ocs__mgb-about-layout > .ocs__mgb-about-main {
-  grid-column: 2;
+.ocs__mgb-blog-reading[hidden] {
+  display: none;
+}
+
+.ocs__mgb-blog-reading > img {
+  display: block;
   width: 100%;
   min-width: 0;
   box-sizing: border-box;
