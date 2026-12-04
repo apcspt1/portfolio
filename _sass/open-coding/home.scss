@@ -886,6 +886,12 @@ html:not(.user-theme-active) .ocs__mgb-home {
   display: none;
 }
 
+.ocs__mgb-blog .mgb-blog-category {
+  border-color: #a75473;
+  background: color-mix(in srgb, #a75473 12%, #fff);
+  color: #604184 !important;
+}
+
 .ocs__mgb-blog-reading > img {
   display: block;
   width: 100%;

@@ -25,7 +25,7 @@ show_reading_time: false
       <p class="ocs__mgb-home-eyebrow">Read and reflect</p>
       <h2 id="blog-readings-title">A little more understanding can go a long way.</h2>
     </div>
-    <section class="ocs__card" aria-label="Find a blog">
+    <section class="ocs__mgb-blog-reading" aria-label="Find a blog">
       <div class="ocs__field" role="search">
         <label class="ocs__label" for="mgbBlogSearchInput">Search blogs</label>
         <input type="search" id="mgbBlogSearchInput" class="ocs__input" placeholder="Search blogs..." aria-controls="mgbBlogReadingList">
