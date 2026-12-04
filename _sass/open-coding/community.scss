@@ -144,13 +144,17 @@
 }
 
 .ocs__community-hub-hero h1 {
-  display: block;
-  max-width: 17ch;
-  margin: 0 0 1rem;
-  color: var(--hub-ink) !important;
+  display: block !important;
+  position: absolute;
+  top: 68%;
+  left: clamp(1.25rem, 5vw, 3.5rem);
+  z-index: 10;
+  margin: 0;
+  transform: translateY(-50%);
+  color: #42334f !important;
   font-family: 'Lora', Georgia, serif;
-  font-size: clamp(1.8rem, 3vw, 2.5rem);
-  line-height: 1.08;
+  font-size: clamp(1.9rem, 3.5vw, 2.7rem);
+  line-height: 1.12;
   text-shadow: none;
 }
 
@@ -1022,6 +1026,13 @@
   .ocs__community-highlight {
     min-height: auto;
   }
+
+  .ocs__community-programs-copy {
+    left: 0.75rem;
+    right: 0.75rem;
+    bottom: 0.75rem;
+    max-width: none;
+  }
 }
 
 .ocs__community-programs,
@@ -1875,5 +1886,115 @@
   .ocs__events-note > img {
     width: 100%;
     max-height: 13rem;
+  }
+}
+
+.ocs__community-programs-photo {
+  position: relative;
+}
+
+.ocs__community-programs-copy {
+  position: absolute;
+  left: clamp(1.25rem, 4vw, 3rem);
+  bottom: clamp(1.25rem, 4vw, 2.5rem);
+  z-index: 10;
+  max-width: min(38rem, calc(100% - 2.5rem));
+  transform: none;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.ocs__community-programs-copy h1,
+.ocs__community-programs-copy .ocs__community-eyebrow,
+.ocs__community-programs-copy .ocs__lead {
+  display: block;
+  color: #42334f !important;
+  text-shadow: none;
+}
+
+.ocs__community-programs-copy h1 {
+  margin: 0 0 0.55rem;
+  font-family: 'Lora', Georgia, serif;
+  font-size: clamp(1.9rem, 3.5vw, 2.7rem);
+  line-height: 1.12;
+}
+
+.ocs__community-programs-copy .ocs__community-eyebrow {
+  margin: 0 0 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.ocs__community-programs-copy .ocs__lead {
+  max-width: 36rem;
+  margin: 0;
+  font-size: clamp(0.88rem, 1.5vw, 1rem);
+  line-height: 1.55;
+}
+
+.ocs__military-tab[aria-current="page"] {
+  border-left-color: #7653a2;
+  background: #eee6f6;
+  color: var(--military-purple);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.ocs__military-tabs a.ocs__military-tab {
+  display: block;
+  text-decoration: none;
+}
+
+.ocs__mgb-about {
+  width: 100vw;
+  max-width: none;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  padding: 0;
+}
+
+.ocs__mgb-about > .ocs__program-hub {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  grid-template-columns: minmax(13rem, 16rem) minmax(0, 1fr);
+  overflow-x: clip;
+}
+
+.ocs__mgb-about > .ocs__program-hub > .ocs__military-sidebar {
+  grid-column: 1;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.ocs__mgb-about > .ocs__program-hub > .ocs__military-content {
+  grid-column: 2;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+@media (max-width: 760px) {
+  .ocs__mgb-about {
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .ocs__mgb-about > .ocs__program-hub {
+    grid-template-columns: 1fr;
+  }
+
+  .ocs__mgb-about > .ocs__program-hub > .ocs__military-sidebar {
+    grid-column: 1;
+  }
+
+  .ocs__mgb-about > .ocs__program-hub > .ocs__military-content {
+    grid-column: 1;
   }
 }
