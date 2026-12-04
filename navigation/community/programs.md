@@ -7,13 +7,16 @@ show_reading_time: false
 ---
 
 <div class="ocs__container ocs__community-programs">
-  <header class="ocs__community-programs-header">
-    <p class="ocs__community-eyebrow">Creative support for growing minds</p>
-    <h1>Community Programs</h1>
-    <p class="ocs__lead">Explore My Good Brain programs, workshops, and resources that bring art, play, and emotional wellness into community life.</p>
-  </header>
   <figure class="ocs__community-programs-image">
-    <img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1721771575709-74GK5689CXHT255B85JK/unsplash-image-tmJ-5p72vaQ.jpg?format=1600w" alt="Photo from My Good Brain's art and mental wellness workshops" loading="lazy">
+    <div class="ocs__community-programs-photo">
+      <img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1721771575709-74GK5689CXHT255B85JK/unsplash-image-tmJ-5p72vaQ.jpg?format=1600w" alt="Photo from My Good Brain's art and mental wellness workshops" loading="lazy">
+      <div class="ocs__community-programs-copy">
+        <h1>Community Programs</h1>
+        <p class="ocs__community-eyebrow">Creative support for growing minds</p>
+        <p class="ocs__lead">Explore My Good Brain programs, workshops, and resources that bring art, play, and emotional wellness into community life.</p>
+      </div>
+    </div>
+    <figcaption>Creative moments can help make room for connection and conversation.</figcaption>
   </figure>
 
   <section class="ocs__card ocs__community-program-controls" aria-label="Find a program">
