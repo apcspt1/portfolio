@@ -145,12 +145,10 @@
 
 .ocs__community-hub-hero h1 {
   display: block !important;
-  position: absolute;
-  top: 68%;
-  left: clamp(1.25rem, 5vw, 3.5rem);
-  z-index: 10;
-  margin: 0;
-  transform: translateY(-50%);
+  position: static;
+  z-index: auto;
+  margin: 0 0 1rem;
+  transform: none;
   color: #42334f !important;
   font-family: 'Lora', Georgia, serif;
   font-size: clamp(1.9rem, 3.5vw, 2.7rem);
