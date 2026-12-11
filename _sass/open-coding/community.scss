@@ -1996,3 +1996,20 @@
     grid-column: 1;
   }
 }
+
+.ocs__mgb-blog .ocs__community-filters {
+  margin-top: 1.25rem !important;
+}
+
+.ocs__mgb-blog-readings > .ocs__card {
+  border: 1px solid #604184;
+  border-radius: 0.85rem;
+  background: #2b2038 !important;
+  color: #fff !important;
+  box-shadow: 0 10px 24px rgba(60, 38, 82, 0.18);
+}
+
+.ocs__mgb-blog-readings > .ocs__card .ocs__label,
+.ocs__mgb-blog-readings > .ocs__card #mgbBlogSearchStatus {
+  color: #fff !important;
+}
