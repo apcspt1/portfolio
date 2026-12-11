@@ -32,7 +32,3 @@ resources:
   - title: Workshops & enrichment
     url: /resources/workshops/
 blog:
-  - title: General blogs
-    url: /blogs/general/
-  - title: Teen blogs
-    url: /blogs/teens/
