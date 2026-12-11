@@ -8,18 +8,6 @@ show_reading_time: false
 ---
 
 <div class="ocs__container ocs__mgb-blog">
-  <header class="ocs__mgb-blog-hero">
-    <div class="ocs__mgb-blog-hero-copy">
-      <p class="ocs__mgb-home-eyebrow">Ideas for everyday wellbeing</p>
-      <h1>Stories, skills, and small ways to grow</h1>
-    </div>
-    <img
-      class="ocs__mgb-blog-hero-image"
-      src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1623801144079-HJ8KARHZ4NPZ97EVI4A8/unsplash-image-1HHvdXH6rqY.jpg?format=1000w"
-      alt="Children smiling together during a My Good Brain program"
-      loading="eager">
-  </header>
-
   <section class="ocs__mgb-blog-readings" aria-labelledby="blog-readings-title">
     <div class="ocs__mgb-blog-section-heading">
       <p class="ocs__mgb-home-eyebrow">Read and reflect</p>
