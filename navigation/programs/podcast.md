@@ -23,9 +23,9 @@ program_hub:
         - title: Listen now on Spotify
           text: Follow the My Good Mind Podcast and play available episodes.
           url: https://open.spotify.com/show/5t78FE7uNZBHjr1MiCio9H?si=8d4cc49c5e264047
-        - title: Visit the official podcast page
+        - title: Read the local podcast overview
           text: Read episode notes and current show information.
-          url: https://www.mygoodbrain.org/podcast
+          url: /programs/podcast/
     - id: latest
       nav: Latest episode
       eyebrow: Episode 12
@@ -60,7 +60,7 @@ program_hub:
       links:
         - title: Explore episodes and guest details
           text: Find current show notes and podcast information.
-          url: https://www.mygoodbrain.org/podcast
+          url: /programs/podcast/
     - id: episodes
       nav: Episode List
       eyebrow: Choose a conversation
@@ -103,9 +103,9 @@ program_hub:
         - title: "Episode 1: Discussions on Bay Area Youth Mental Health"
           text: The first episode explores the youth mental health crisis in the Bay Area.
           url: https://open.spotify.com/episode/2C14vVIrV9zQCbaIUnSEkh?si=02c7f3b500bc4085
-        - title: Browse the official episode page
+        - title: Review podcast information on this site
           text: Check show notes and updates.
-          url: https://www.mygoodbrain.org/podcast
+          url: /programs/podcast/
     - id: contact
       nav: Contact us
       eyebrow: Share a thought or guest idea
@@ -114,7 +114,7 @@ program_hub:
       links:
         - title: Email My Good Brain
           text: Share a question, guest idea, or note with the team.
-          url: mailto:hello@mygoodbrain.org
+          url: /about/contact/
         - title: Community programs
           text: Explore other ways to connect and participate.
           url: /community/programs/
@@ -122,7 +122,7 @@ program_hub:
       nav: Subscribe to podcast
       eyebrow: Keep listening
       title: Subscribe to podcast
-      lead: Follow the official podcast page to listen to available episodes and check for new conversations.
+      lead: Learn about the My Good Brain podcast and the topics covered in its conversations.
       image: https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/c1f3c107-8979-4d4d-be9e-e82378e2183a/Logo-2.png?format=1000w
       image_alt: My Good Mind podcast logo
       caption: Follow the show to keep new conversations in your listening queue.
@@ -131,7 +131,7 @@ program_hub:
           text: Subscribe to the show on Spotify.
           url: https://open.spotify.com/show/5t78FE7uNZBHjr1MiCio9H?si=e31a032ccf224571
         - title: My Good Mind Podcast
-          text: Visit the official podcast page.
-          url: https://www.mygoodbrain.org/podcast
+          text: Read the local program overview.
+          url: /programs/podcast/
 ---
 {% include program-hub.html %}

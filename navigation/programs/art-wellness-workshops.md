@@ -22,7 +22,7 @@ program_hub:
       links:
         - title: Official workshop information
           text: Check the current schedule, locations, and participation details.
-          url: https://www.mygoodbrain.org/library-workshops
+          url: /programs/art-wellness-workshops/
     - id: hosts
       nav: Meet the co-hosts
       eyebrow: Volunteers make it welcoming
@@ -54,8 +54,8 @@ program_hub:
           caption: Library workshop co-host.
       links:
         - title: Meet the current workshop team
-          text: Visit the official workshop page for current host details.
-          url: https://www.mygoodbrain.org/library-workshops
+          text: Read this site's workshop overview and local program information.
+          url: /programs/art-wellness-workshops/
         - title: Volunteer with My Good Brain
           text: Learn about ways to support community programs.
           url: /community/volunteer/
@@ -75,10 +75,10 @@ program_hub:
           url: https://www.ridwell.com/join
         - title: Current sponsors and partners
           text: See the latest acknowledgements from My Good Brain.
-          url: https://www.mygoodbrain.org/library-workshops
+          url: /programs/art-wellness-workshops/
         - title: Support My Good Brain
           text: Explore ways to help sustain community programs.
-          url: https://www.mygoodbrain.org/donate
+          url: /about/donate/
     - id: experience
       nav: What to expect
       eyebrow: One hour, one creative activity
@@ -104,12 +104,12 @@ program_hub:
       links:
         - title: Current workshop information
           text: See the latest dates and event details.
-          url: https://www.mygoodbrain.org/library-workshops
+          url: /programs/art-wellness-workshops/
         - title: Community events
           text: Browse events and creative opportunities on this site.
           url: /community/events/
         - title: Contact My Good Brain
           text: Ask a question about workshops or accessibility.
-          url: mailto:hello@mygoodbrain.org
+          url: /about/contact/
 ---
 {% include program-hub.html %}

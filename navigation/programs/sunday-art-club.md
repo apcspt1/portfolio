@@ -22,7 +22,7 @@ program_hub:
       links:
         - title: Explore Sunday Art Club
           text: Find current videos and program updates.
-          url: https://www.mygoodbrain.org/sunday-art-club
+          url: /programs/sunday-art-club/
     - id: san-diego
       nav: Join us in San Diego
       eyebrow: Create together in person
@@ -37,10 +37,10 @@ program_hub:
       links:
         - title: Find a San Diego event
           text: Check event dates and registration.
-          url: https://www.mygoodbrain.org/events
-        - title: Official Sunday Art Club information
+          url: /community/events/
+        - title: Sunday Art Club program overview
           text: Check for program updates.
-          url: https://www.mygoodbrain.org/sunday-art-club
+          url: /programs/sunday-art-club/
     - id: online
       nav: Watch Online
       eyebrow: Create at your own pace
@@ -56,8 +56,8 @@ program_hub:
           text: Follow the channel for videos and new activity releases.
           url: https://youtube.com/@mygoodbrain
         - title: Sunday Art Club videos
-          text: Visit the official program page.
-          url: https://www.mygoodbrain.org/sunday-art-club
+          text: Read the local Sunday Art Club overview.
+          url: /programs/sunday-art-club/
     - id: gallery
       nav: Creative results
       eyebrow: Small projects, meaningful moments
@@ -91,16 +91,16 @@ program_hub:
       image_alt: Art resources prepared for a My Good Brain program
       caption: Reuse and community partnerships can help creative materials go further.
       paragraphs:
-        - My Good Brain recognizes Ridwell as a partner. Check the official page for current partnership information.
+        - My Good Brain recognizes Ridwell as a partner. Partnership details may change and are not maintained on this site.
       links:
         - title: Learn more about Ridwell
           text: Explore the community partner.
           url: https://www.ridwell.com/join
         - title: Support My Good Brain
           text: Learn about giving and community partnership opportunities.
-          url: https://www.mygoodbrain.org/donate
-        - title: Official Sunday Art Club page
+          url: /about/donate/
+        - title: Sunday Art Club program overview
           text: Read current program updates.
-          url: https://www.mygoodbrain.org/sunday-art-club
+          url: /programs/sunday-art-club/
 ---
 {% include program-hub.html %}

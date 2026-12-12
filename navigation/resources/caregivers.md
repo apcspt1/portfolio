@@ -15,10 +15,10 @@ hide_title: true
     <h2>Connection can begin with one calm moment.</h2>
     <p>Try offering a quiet activity, naming what you notice without judgment, or giving a child time to respond. Choose an approach that feels comfortable and appropriate for your family.</p>
     <div class="ocs__resource-topic-links">
-      <a href="https://www.mygoodbrain.org/s/MGB-Caregiver-Calming-Tips-Little-Sound-Minds-1.pdf" target="_blank" rel="noopener noreferrer"><strong>Caregiver calming tips: Big Feelings, Little Voices</strong><span>A My Good Brain guide with caregiver strategies for young children.</span></a>
-      <a href="https://www.mygoodbrain.org/military-families" target="_blank" rel="noopener noreferrer"><strong>Military families &amp; family support</strong><span>Explore caregiver and family resources shared by My Good Brain.</span></a>
+      <a href="/resources/handouts/#resource-library"><strong>Caregiver calming tips: Big Feelings, Little Voices</strong><span>A My Good Brain guide with caregiver strategies for young children.</span></a>
+      <a href="/programs/veteran-families/"><strong>Military families &amp; family support</strong><span>Explore caregiver and family resources shared by My Good Brain.</span></a>
     </div>
     <p class="ocs__resource-topic-note">If you are worried about a child’s safety or wellbeing, contact a qualified professional or an appropriate local support service.</p>
-    <a class="ocs__resource-topic-back" href="{{ '/resources' | relative_url }}">Back to all resources <span aria-hidden="true">&rarr;</span></a>
+    <a class="ocs__resource-topic-back" href="{{ '/resources' | relative_url }}"><span aria-hidden="true">&larr;</span> Go back to Resources</a>
   </section>
 </div>

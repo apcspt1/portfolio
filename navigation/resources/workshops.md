@@ -15,10 +15,10 @@ hide_title: true
     <h2>Find the right way to take part.</h2>
     <p>My Good Brain shares monthly community workshop information and guidance for homeschool and charter families interested in enrichment services. Confirm the latest schedule and participation details directly with the organization.</p>
     <div class="ocs__resource-topic-links">
-      <a href="https://www.mygoodbrain.org/library-workshops" target="_blank" rel="noopener noreferrer"><strong>Community library workshops</strong><span>See how art and mental wellness topics are brought together.</span></a>
-      <a href="https://www.mygoodbrain.org/enrichment" target="_blank" rel="noopener noreferrer"><strong>Homeschool &amp; enrichment</strong><span>Read about the vendor request process for charter families.</span></a>
-      <a href="https://www.mygoodbrain.org/events" target="_blank" rel="noopener noreferrer"><strong>Official events</strong><span>Check My Good Brain’s announcements for current event information.</span></a>
+      <a href="/programs/art-wellness-workshops/"><strong>Community library workshops</strong><span>See how art and mental wellness topics are brought together.</span></a>
+      <a href="/programs/enrichment/"><strong>Homeschool &amp; enrichment</strong><span>Read about the vendor request process for charter families.</span></a>
+      <a href="{{ '/community/events/' | relative_url }}"><strong>Local events calendar</strong><span>Use this site's calendar for personal planning; official announcements are not displayed here.</span></a>
     </div>
-    <a class="ocs__resource-topic-back" href="{{ '/resources' | relative_url }}">Back to all resources <span aria-hidden="true">&rarr;</span></a>
+    <a class="ocs__resource-topic-back" href="{{ '/resources' | relative_url }}"><span aria-hidden="true">&larr;</span> Go back to Resources</a>
   </section>
 </div>

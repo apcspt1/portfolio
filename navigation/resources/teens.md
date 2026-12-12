@@ -17,22 +17,22 @@ hide_title: true
 
   <section class="ocs__resource-topic-content" aria-labelledby="teen-reading-title">
     <h2 id="teen-reading-title">Stories and ideas for teens</h2>
-    <p>These My Good Brain articles explore common teen experiences. The guides below summarize key ideas; follow the source link to read the complete original article.</p>
+    <p>These local summaries of My Good Brain articles explore common teen experiences and practical ways to seek support.</p>
     <div class="ocs__resource-topic-links">
       <article>
         <strong>From Burnt Out to Back on Track</strong>
         <span>A student shares how real breaks, enjoyable activities, and choosing one manageable next step helped them move through overwhelm.</span>
-        <a href="https://www.mygoodbrain.org/blog/burnt-out-to-back-on-track" target="_blank" rel="noopener noreferrer">Read the original story</a>
+        <a href="{{ '/blogs/teens/#burnout' | relative_url }}">Read the local summary</a>
       </article>
       <article>
         <strong>The “Fitting In” Trap vs. True Belonging</strong>
         <span>Reflect on the difference between changing yourself to be accepted and finding people and spaces where you can be yourself.</span>
-        <a href="https://www.mygoodbrain.org/blog/teen-blog-fitting-in-true-belonging" target="_blank" rel="noopener noreferrer">Read the original article</a>
+        <a href="{{ '/blogs/teens/#belonging' | relative_url }}">Read the local summary</a>
       </article>
       <article>
         <strong>How to Speak Kindly to Yourself</strong>
         <span>Try noticing a harsh thought and asking what you would say to a friend in the same situation.</span>
-        <a href="https://www.mygoodbrain.org/blog/teen-blog-speak-kindly-to-yourself" target="_blank" rel="noopener noreferrer">Read the original article</a>
+        <a href="{{ '/blogs/teens/#self-kindness' | relative_url }}">Read the local summary</a>
       </article>
     </div>
   </section>
@@ -45,6 +45,6 @@ hide_title: true
       <a href="https://www.crisistextline.org/" target="_blank" rel="noopener noreferrer"><strong>Crisis Text Line</strong><span>Text HOME to 741741 to connect with a trained crisis counselor.</span></a>
     </div>
     <p class="ocs__resource-topic-note">If you or someone else is in immediate danger, call 911 or go to the nearest emergency department. These links do not replace professional care.</p>
-    <a class="ocs__resource-topic-back" href="{{ '/resources' | relative_url }}">Back to all resources <span aria-hidden="true">&rarr;</span></a>
+    <a class="ocs__resource-topic-back" href="{{ '/resources' | relative_url }}"><span aria-hidden="true">&larr;</span> Go back to Resources</a>
   </section>
 </div>

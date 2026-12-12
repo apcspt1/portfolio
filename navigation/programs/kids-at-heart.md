@@ -19,7 +19,7 @@ program_hub:
       caption: The contest invited young people to show how hobbies can support mental wellbeing.
       paragraphs:
         - Chloe L. received first place for a video about filmmaking as a source of self-expression and wellbeing. Olivia M. received second place for sharing how drawing helps her feel calm and centered.
-        - This is an announcement of the first contest's winners, not an open call for entries. Check the official page for any new contest news.
+        - This is an announcement of the first contest's winners, not an open call for entries. This site may not include later contest news.
       links:
         - title: Watch Chloe's first-place film
           text: See how filmmaking can become a creative outlet.
@@ -28,8 +28,8 @@ program_hub:
           text: Hear how drawing supports calm and self-care.
           url: https://www.youtube.com/watch?v=2JVh1QHJy8E
         - title: Contest and campaign updates
-          text: Visit the official Kids at Heart page for current announcements.
-          url: https://www.mygoodbrain.org/kidsatheart
+          text: Read the local Kids at Heart program overview.
+          url: /programs/kids-at-heart/
     - id: series
       nav: About the Kids at Heart Video Series
       eyebrow: Stories and positive examples
@@ -43,7 +43,7 @@ program_hub:
       links:
         - title: Explore the Kids at Heart campaign
           text: Find the latest series information and featured stories.
-          url: https://www.mygoodbrain.org/kidsatheart
+          url: /programs/kids-at-heart/
     - id: videos
       nav: Videos
       eyebrow: Watch and share
@@ -53,7 +53,7 @@ program_hub:
       image_alt: A family art activity from My Good Brain
       caption: Use a shared creative activity as a low-pressure way to connect.
       paragraphs:
-        - Video availability and featured stories may change; use the official page to find the current collection.
+        - Video availability and featured stories may change; this page may not show the current collection.
       links:
         - title: Watch the Kids at Heart playlist
           text: Browse the full set of campaign videos on YouTube.
@@ -88,6 +88,6 @@ program_hub:
       links:
         - title: Share the campaign
           text: Visit the official campaign and use #KidsAtHeart to keep exploring.
-          url: https://www.mygoodbrain.org/kidsatheart
+          url: /programs/kids-at-heart/
 ---
 {% include program-hub.html %}

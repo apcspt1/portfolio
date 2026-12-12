@@ -79,7 +79,7 @@ show_reading_time: false
         <article><span aria-hidden="true">03</span><div><h2>Connect the service to learning</h2><p>Services need to align with your child’s course of study. My Good Brain can help document that connection.</p></div></article>
         <article><span aria-hidden="true">04</span><div><h2>Complete sessions and invoicing</h2><p>After sessions, My Good Brain invoices the charter with the student’s name, Enrichment Certificate number, and service dates.</p></div></article>
       </div>
-      <p class="ocs__military-contact">Questions? <a href="mailto:hello@mygoodbrain.org">Email hello@mygoodbrain.org</a>.</p>
+      <p class="ocs__military-contact">Questions? <a href="{{ '/about/contact/' | relative_url }}">View contact information</a>.</p>
     </section>
 
     <section id="enrichment-panel-start" class="ocs__military-panel" role="tabpanel" aria-labelledby="enrichment-tab-start" tabindex="0" data-program-panel="start" hidden>
@@ -95,7 +95,7 @@ show_reading_time: false
           <li>Programs you are interested in</li>
           <li>Any scheduling questions or other helpful context</li>
         </ul>
-        <a class="ocs__military-cta" href="mailto:hello@mygoodbrain.org?subject=Charter%20school%20vendor%20request">Email My Good Brain <span aria-hidden="true">&rarr;</span></a>
+        <a class="ocs__military-cta" href="{{ '/about/contact/' | relative_url }}">View contact information <span aria-hidden="true">&rarr;</span></a>
       </div>
       <p class="ocs__program-hub-copy">Before enrolling, confirm with your charter that the program, schedule, and vendor process fit your student’s enrichment plan.</p>
     </section>
@@ -109,7 +109,7 @@ show_reading_time: false
         <details><summary>Is parking free?</summary><p>Parking is free at Lot S, the closest parking lot to the studio. Nearby lots and street parking may also be available.</p></details>
         <details><summary>Does my child have to stay for the whole class?</summary><p>Staying for the full class is recommended. If your schedule means arriving late or leaving early, let the instructors know so they can plan for your child.</p></details>
         <details><summary>What’s your pricing model?</summary><p>Classes may be priced per session or per hour. Memberships and other options may be available; email My Good Brain for current details.</p></details>
-        <details><summary>Who can I contact for more questions?</summary><p>Email <a href="mailto:hello@mygoodbrain.org">hello@mygoodbrain.org</a>. The team can help with program availability and vendor paperwork.</p></details>
+        <details><summary>Where can I find more information?</summary><p>Review the local program details for information about availability and vendor paperwork.</p></details>
       </div>
     </section>
   </div>

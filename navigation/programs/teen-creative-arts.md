@@ -22,10 +22,10 @@ program_hub:
       links:
         - title: Browse and register for events
           text: See current drop-in sessions, passes, and program updates.
-          url: https://www.mygoodbrain.org/events
+          url: /community/events/
         - title: Teen Creative Arts details
           text: Read the full program overview.
-          url: https://www.mygoodbrain.org/teen-creative-arts
+          url: /programs/teen-creative-arts/
     - id: afterschool
       nav: Afterschool drop-in
       eyebrow: Weekly open studio in San Diego
@@ -40,7 +40,7 @@ program_hub:
       links:
         - title: RSVP for a drop-in day
           text: See current dates and registration details.
-          url: https://www.mygoodbrain.org/events
+          url: /community/events/
     - id: summer
       nav: Summer workshops
       eyebrow: Seasonal creative sessions
@@ -54,10 +54,10 @@ program_hub:
       links:
         - title: Explore summer workshops
           text: Read more about the workshop series.
-          url: https://www.mygoodbrain.org/teen-creative-arts/summer
+          url: /programs/teen-creative-arts/#summer
         - title: Check current program dates
           text: View upcoming events and registration options.
-          url: https://www.mygoodbrain.org/events
+          url: /community/events/
     - id: location
       nav: Location
       eyebrow: Liberty Station, San Diego
@@ -71,10 +71,10 @@ program_hub:
       links:
         - title: View location and current events
           text: Check My Good Brain's event listings.
-          url: https://www.mygoodbrain.org/events
+          url: /community/events/
         - title: Contact My Good Brain
           text: Ask about directions or accessibility.
-          url: mailto:hello@mygoodbrain.org
+          url: /about/contact/
     - id: what-happens
       nav: What happens
       eyebrow: Flexible, process-focused, teen-led
@@ -120,8 +120,8 @@ program_hub:
         - The listing notes that art materials are included and there is no long-term commitment. Rates and offers can change; confirm current pricing before registering.
       links:
         - title: Confirm current pricing
-          text: Review registration details on the official events page.
-          url: https://www.mygoodbrain.org/events
+          text: Use the local events calendar for planning; registration is not available on this site.
+          url: /community/events/
     - id: approach
       nav: Our approach
       eyebrow: Creativity as a wellness practice
@@ -155,7 +155,7 @@ program_hub:
       links:
         - title: Ask a question
           text: Contact My Good Brain for current participant and access details.
-          url: mailto:hello@mygoodbrain.org
+          url: /about/contact/
     - id: past-workshops
       nav: Past workshops
       eyebrow: Artists, ideas, and experimentation
@@ -180,8 +180,8 @@ program_hub:
           text: Workshop with Jacqueline Chen (Chibird).
       links:
         - title: See program updates
-          text: Visit the official page for current and past workshop information.
-          url: https://www.mygoodbrain.org/teen-creative-arts
+          text: Read the local program overview and past workshop summaries.
+          url: /programs/teen-creative-arts/
     - id: ready
       nav: Ready to join?
       eyebrow: Make something your own
@@ -190,13 +190,13 @@ program_hub:
       links:
         - title: Register for a drop-in session
           text: View available dates and reserve a spot.
-          url: https://www.mygoodbrain.org/events
+          url: /community/events/
         - title: Ask about a monthly pass
           text: Check membership availability and pricing.
-          url: https://www.mygoodbrain.org/events
+          url: /community/events/
         - title: Contact My Good Brain
           text: Get help with registration questions.
-          url: mailto:hello@mygoodbrain.org
+          url: /about/contact/
     - id: gallery
       nav: Gallery
       eyebrow: A peek inside the creative space
@@ -220,6 +220,6 @@ program_hub:
       links:
         - title: View the official Teen Creative Arts page
           text: Browse the source gallery and current program information.
-          url: https://www.mygoodbrain.org/teen-creative-arts
+          url: /programs/teen-creative-arts/
 ---
 {% include program-hub.html %}

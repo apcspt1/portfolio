@@ -22,11 +22,11 @@ program_hub:
         - The series is structured as six monthly sessions, with a coping skill for toddlers and a simple way to continue practicing at home. Confirm current dates and enrollment before planning a visit.
       links:
         - title: Explore Little Sound Minds
-          text: Check the official page and events list for current registration.
-          url: https://www.mygoodbrain.org/little-sound-minds
+          text: Review local program information and the events calendar; registration details may change.
+          url: /programs/little-sound-minds/
         - title: Sign up
           text: Browse current sessions and availability.
-          url: https://www.mygoodbrain.org/events
+          url: /community/events/
     - id: sessions
       nav: Every Session
       eyebrow: A warm, predictable 45-minute arc
@@ -80,9 +80,9 @@ program_hub:
       links:
         - title: Little Sound Minds details
           text: Find current schedule and participation information.
-          url: https://www.mygoodbrain.org/little-sound-minds
+          url: /programs/little-sound-minds/
         - title: Contact My Good Brain
           text: Ask about upcoming sessions.
-          url: mailto:hello@mygoodbrain.org
+          url: /about/contact/
 ---
 {% include program-hub.html %}

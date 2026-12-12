@@ -10,25 +10,25 @@ show_reading_time: false
   <header class="ocs__resource-topic-hero">
     <p class="ocs__resources-eyebrow">My Good Brain teen blog corner</p>
     <h1>Teen blogs</h1>
-    <p>Read My Good Brain stories and perspectives for teens on school, belonging, burnout, and self-kindness. These short descriptions are summaries; the source links open the original articles.</p>
+    <p>Read local summaries of My Good Brain stories and perspectives for teens on school, belonging, burnout, and self-kindness.</p>
   </header>
-  <section class="ocs__resource-topic-content" aria-label="Teen blog articles">
+  <section class="ocs__resource-topic-content" id="teen-articles" aria-label="Teen blog articles">
     <div class="ocs__resource-topic-links">
-      <a href="https://www.mygoodbrain.org/blog/burnt-out-to-back-on-track" target="_blank" rel="noopener noreferrer">
+      <a id="burnout" href="/blogs/teens/#burnout">
         <strong>From Burnt Out to Back on Track</strong>
         <span>A student perspective on taking restorative breaks and making a difficult task easier to start.</span>
       </a>
-      <a href="https://www.mygoodbrain.org/blog/teen-blog-fitting-in-true-belonging" target="_blank" rel="noopener noreferrer">
+      <a id="belonging" href="/blogs/teens/#belonging">
         <strong>The “Fitting In” Trap vs. True Belonging</strong>
         <span>Explore the difference between changing yourself to gain acceptance and finding relationships where you can be yourself.</span>
       </a>
-      <a href="https://www.mygoodbrain.org/blog/teen-blog-speak-kindly-to-yourself" target="_blank" rel="noopener noreferrer">
+      <a id="self-kindness" href="/blogs/teens/#self-kindness">
         <strong>How to Speak Kindly to Yourself</strong>
         <span>Consider how noticing self-critical thoughts and choosing a fairer response can support self-kindness.</span>
       </a>
-      <a href="https://www.mygoodbrain.org/blog/category/teen%20blog%20corner" target="_blank" rel="noopener noreferrer">
+      <a href="{{ '/blogs/teens/#teen-articles' | relative_url }}">
         <strong>Browse the teen blog corner</strong>
-        <span>Visit My Good Brain’s official teen category for its complete collection and newest posts.</span>
+        <span>Explore the teen stories and summaries available on this site.</span>
       </a>
     </div>
     <a class="ocs__resource-topic-back" href="{{ '/blogs/' | relative_url }}">Back to the blog overview <span aria-hidden="true">&rarr;</span></a>

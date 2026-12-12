@@ -24,12 +24,12 @@ show_reading_time: false
     <article><span aria-hidden="true">03</span><h2>Use trusted guidance</h2><p>For immigration-specific advice, connect with qualified, current services.</p></article>
   </section>
   <section class="ocs__resource-topic-content">
-    <h2>Start with connection and trusted information</h2>
+    <h2 id="supportive-neighbors">Start with connection and trusted information</h2>
     <p>My Good Brain’s community-support article discusses practical ways to build supportive neighborhood connections, check in with others, and stay aware of local resources during challenging situations. It references immigration-related issues among the wider concerns affecting communities. For current immigration-specific legal or safety guidance, use qualified, up-to-date services; this summary is not legal advice.</p>
     <div class="ocs__resource-topic-links">
-      <a href="https://www.mygoodbrain.org/blog/how-to-be-a-supportive-neighbor-during-uncertain-times" target="_blank" rel="noopener noreferrer">
+      <a href="/programs/family-support/#supportive-neighbors">
         <strong>Read My Good Brain’s community-support article</strong>
-        <span>Open the original post for its full discussion and resource links.</span>
+        <span>Read this site's summary about practical neighborly support and local connection.</span>
       </a>
       <a href="{{ '/resources/caregivers/' | relative_url }}">
         <strong>Caregiver &amp; family resources</strong>

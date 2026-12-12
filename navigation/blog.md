@@ -32,7 +32,7 @@ show_reading_time: false
           <time datetime="2026-09-11">September 11, 2026</time>
           <span class="ocs__badge mgb-blog-category">General</span>
           <h3>Why Comfort Objects Help Kids Through Transitions</h3>
-          <a href="https://www.mygoodbrain.org/blog/why-comfort-objects-help-kids-through-transitions" target="_blank" rel="noopener noreferrer">Read the article <span aria-hidden="true">&rarr;</span></a>
+          <a href="/blogs/general/#comfort-objects">Read the article <span aria-hidden="true">&rarr;</span></a>
         </div>
       </article>
 
@@ -42,7 +42,7 @@ show_reading_time: false
           <time datetime="2026-07-08">July 8, 2026</time>
           <span class="ocs__badge mgb-blog-category">Teen</span>
           <h3>From Burnt Out to Back on Track</h3>
-          <a href="https://www.mygoodbrain.org/blog/burnt-out-to-back-on-track" target="_blank" rel="noopener noreferrer">Read the article <span aria-hidden="true">&rarr;</span></a>
+          <a href="/blogs/teens/#burnout">Read the article <span aria-hidden="true">&rarr;</span></a>
         </div>
       </article>
 
@@ -52,7 +52,7 @@ show_reading_time: false
           <time datetime="2026-04-27">April 27, 2026</time>
           <span class="ocs__badge mgb-blog-category">Teen</span>
           <h3>The “Fitting In” Trap vs. True Belonging</h3>
-          <a href="https://www.mygoodbrain.org/blog/teen-blog-fitting-in-true-belonging" target="_blank" rel="noopener noreferrer">Read the article <span aria-hidden="true">&rarr;</span></a>
+          <a href="/blogs/teens/#belonging">Read the article <span aria-hidden="true">&rarr;</span></a>
         </div>
       </article>
 
@@ -62,7 +62,7 @@ show_reading_time: false
           <time datetime="2025-11-12">November 12, 2025</time>
           <span class="ocs__badge mgb-blog-category">Teen</span>
           <h3>How to Speak Kindly to Yourself</h3>
-          <a href="https://www.mygoodbrain.org/blog/teen-blog-speak-kindly-to-yourself" target="_blank" rel="noopener noreferrer">Read the article <span aria-hidden="true">&rarr;</span></a>
+          <a href="/blogs/teens/#self-kindness">Read the article <span aria-hidden="true">&rarr;</span></a>
         </div>
       </article>
     </div>
@@ -77,6 +77,14 @@ show_reading_time: false
       <article><span>01</span><h3>Growing through change</h3><p>Support children through transitions with connection, familiarity, and care.</p></article>
       <article><span>02</span><h3>Making room for feelings</h3><p>Encourage emotional awareness and creative ways to express what is going on inside.</p></article>
       <article><span>03</span><h3>Finding a sense of belonging</h3><p>Explore what helps young people feel accepted, connected, and more like themselves.</p></article>
+    </div>
+  </section>
+  <section class="ocs__mgb-blog-topics" aria-labelledby="program-stories-title">
+    <div>
+      <p class="ocs__mgb-home-eyebrow">From the archive</p>
+      <h2 id="program-stories-title">Program stories and milestones</h2>
+      <p>Browse local summaries of Tool Kit program updates, community milestones, and student art stories.</p>
+      <a class="ocs__mgb-home-link" href="{{ '/blogs/program-updates/' | relative_url }}">Explore program stories <span aria-hidden="true">&rarr;</span></a>
     </div>
   </section>
 </div>

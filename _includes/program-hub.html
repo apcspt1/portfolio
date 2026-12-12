@@ -1,9 +1,9 @@
 {% assign hub = page.program_hub %}
 <div class="ocs__program-hub" data-program-hub>
-  <aside class="ocs__military-sidebar" aria-label="Program sections">
+  <aside class="ocs__military-sidebar" aria-label="{{ hub.sidebar_aria_label | default: 'Program sections' }}">
     <a class="ocs__military-sidebar-brand" href="{{ '/' | relative_url }}">My Good Brain</a>
     <p class="ocs__military-sidebar-label">{{ hub.sidebar_label }}</p>
-    <a class="ocs__program-hub-back" href="{{ hub.back_url | default: '/community/programs/' | relative_url }}" aria-label="{{ hub.back_aria_label | default: 'Go back to the Programs page' }}"><span aria-hidden="true">&larr;</span> {{ hub.back_label | default: 'Go back' }}</a>
+    {% unless hub.hide_back %}<a class="ocs__program-hub-back" href="{{ hub.back_url | default: '/community/programs/' | relative_url }}" aria-label="{{ hub.back_aria_label | default: 'Go back to the Programs page' }}"><span aria-hidden="true">&larr;</span> {{ hub.back_label | default: 'Go back' }}</a>{% endunless %}
     <div class="ocs__military-tabs" role="tablist" aria-label="{{ hub.aria_label }}" aria-orientation="vertical">
       {% for section in hub.sections %}
       <button id="program-tab-{{ hub.slug }}-{{ section.id }}" class="ocs__military-tab" type="button" role="tab" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="program-panel-{{ hub.slug }}-{{ section.id }}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}" data-program-tab="{{ section.id }}">{{ section.nav }}</button>

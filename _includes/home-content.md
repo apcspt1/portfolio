@@ -9,7 +9,7 @@
     <p>My Good Brain is an arts-based nonprofit focused on promoting mental wellness among school-aged youth.</p>
     <p>Through the vehicle of art and play, we aim to teach children from a young age through adolescence how to practice healthy coping strategies for mental and emotional wellness.</p>
     <blockquote class="ocs__callout">“Art is as natural as sunshine and as vital as nourishment.” — MaryAnn F. Kohl</blockquote>
-    <p><a class="ocs__btn accent fill" href="https://www.mygoodbrain.org/our-mission">Our Mission</a></p>
+    <p><a class="ocs__btn accent fill" href="/about/our-mission/">Our Mission</a></p>
   </section>
 
   <section>
@@ -83,6 +83,6 @@
   <section class="ocs__card ocs__container--center">
     <h2 class="ocs__container--center">Make a donation.</h2>
     <p class="ocs__description">Change happens when people and communities work together. Donate generously to help us reach more children in California who need better resources for mental health.</p>
-    <a class="ocs__btn accent fill" href="https://givebutter.com/my-good-brain">Donate</a>
+    <a class="ocs__btn accent fill" href="{{ '/about/donate/' | relative_url }}">Learn how to support us</a>
   </section>
 </div>

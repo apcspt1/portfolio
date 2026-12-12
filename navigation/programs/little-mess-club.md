@@ -29,12 +29,12 @@ program_hub:
       links:
         - title: Little Mess Club details
           text: Check current dates, registration, and session information.
-          url: https://www.mygoodbrain.org/little-mess-club
+          url: /programs/little-mess-club/
     - id: upcoming
       nav: Upcoming Workshop Details
       eyebrow: Make a little room for mess
       title: Upcoming Workshop Details
-      lead: Little Mess Club meets monthly at My Good Brain's Liberty Station creative space. The official page says RSVP opens two weeks before each date; confirm current dates and registration before attending.
+      lead: Little Mess Club meets monthly at My Good Brain's Liberty Station creative space. Program listings have described RSVP opening two weeks before each date; confirm current dates and registration before attending.
       image: https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/710b0a92-868f-46fb-bfd3-cf6e68ba0c3e/AdobeStock_248122994.jpeg?format=1000w
       image_alt: Little Mess Club workshop image
       caption: The themed activity changes, so each session brings a new way to explore.
@@ -44,7 +44,7 @@ program_hub:
         - title: Session length
           text: A 45-minute workshop gives young children time to explore without making the activity feel too long.
         - title: When and where
-          text: The official page lists Monday and Friday sessions at 10–10:45 a.m. and 11–11:45 a.m. at My Good Brain, Liberty Station, Barracks 2, Suite 202, San Diego. Confirm dates and times before travelling.
+          text: Program information lists Monday and Friday sessions at 10–10:45 a.m. and 11–11:45 a.m. at My Good Brain, Liberty Station, Barracks 2, Suite 202, San Diego. Confirm dates and times before travelling.
         - title: What to bring
           text: Wear clothes that can get messy and bring a willingness to play; see the registration page for any updated guidance.
         - title: Example projects
@@ -52,7 +52,7 @@ program_hub:
       links:
         - title: See upcoming workshops
           text: View the current schedule and sign-up details.
-          url: https://www.mygoodbrain.org/little-mess-club
+          url: /programs/little-mess-club/
       gallery_label: Little Mess Club workshop gallery
       gallery_carousel: true
       gallery:
@@ -87,8 +87,8 @@ program_hub:
           text: Check the current event details for materials, clothing, and any session-specific guidance.
       links:
         - title: More Little Mess Club FAQs
-          text: Open the official program page for current answers and policies.
-          url: https://www.mygoodbrain.org/little-mess-club
+          text: Read the local program overview; current answers and policies may change.
+          url: /programs/little-mess-club/
     - id: join
       nav: Join the Club!
       eyebrow: Explore together
@@ -100,9 +100,9 @@ program_hub:
       links:
         - title: Register or check availability
           text: Find current workshop dates and participation details.
-          url: https://www.mygoodbrain.org/little-mess-club
+          url: /programs/little-mess-club/
         - title: Contact My Good Brain
           text: Ask a question about the next session.
-          url: mailto:hello@mygoodbrain.org
+          url: /about/contact/
 ---
 {% include program-hub.html %}

@@ -31,7 +31,7 @@ show_reading_time: false
           <p class="ocs__military-eyebrow">Community partnership</p>
           <h2>We’re recipients of The Health Trust Community Grant!</h2>
           <p>Read about a community grant supporting My Good Brain’s work and the people who help bring creative mental wellness resources to young people.</p>
-          <a class="ocs__military-cta" href="https://www.mygoodbrain.org/blog/the-health-trust-community-grant-24" target="_blank" rel="noopener noreferrer">Read the article <span aria-hidden="true">&rarr;</span></a>
+          <a class="ocs__military-cta" href="/blogs/program-updates/">Read the article <span aria-hidden="true">&rarr;</span></a>
         </div>
       </article>
     </section>
@@ -40,17 +40,17 @@ show_reading_time: false
       <p class="ocs__military-eyebrow">Stories from the program</p>
       <h1>Related Blog Posts</h1>
       <div class="ocs__program-hub-gallery">
-        <a href="https://www.mygoodbrain.org/blog/spring-2024-tool-kit" target="_blank" rel="noopener noreferrer"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1713043146556-X6WIW8W7Z0U976EH9H89/IMG_5733.jpg?format=500w" alt="My Good Brain’s Spring 2024 Tool Kit Program" loading="lazy"><strong>My Good Brain’s Spring 2024 Tool Kit Program!</strong><span>April 13, 2024</span></a>
-        <a href="https://www.mygoodbrain.org/blog/winter-2024-tool-kit-program" target="_blank" rel="noopener noreferrer"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1705815763647-XE2B4DZZTDB8CV50HZQJ/IMG_4155.jpg?format=500w" alt="My Good Brain’s Winter 2024 Tool Kit Program" loading="lazy"><strong>My Good Brain’s Winter 2024 Tool Kit Program!</strong><span>January 20, 2024</span></a>
-        <a href="https://www.mygoodbrain.org/blog/2023-fall-tool-kit-program" target="_blank" rel="noopener noreferrer"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1695191759158-711M6ZJQDBRZN8Y9UTGQ/IMG_2405.jpg?format=500w" alt="My Good Brain’s 2023 Fall Tool Kit Program" loading="lazy"><strong>Our 2023 Fall Tool Kit Program</strong><span>September 19, 2023</span></a>
-        <a href="https://www.mygoodbrain.org/blog/spring-toolkit-delivery" target="_blank" rel="noopener noreferrer"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1687032627212-PZCECY1687ZE2S42M8XJ/IMG_8787.jpg?format=500w" alt="Spring Tool Kit delivery" loading="lazy"><strong>Spring Toolkit Delivery</strong><span>June 17, 2023</span></a>
-        <a href="https://www.mygoodbrain.org/blog/thats-a-wrap-winter-2023-toolkit-program" target="_blank" rel="noopener noreferrer"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1680206485500-1LLB0HLD1I9MHE3X9T1A/IMG_7267.jpg?format=500w" alt="Winter 2023 Tool Kit Program" loading="lazy"><strong>That’s a Wrap! Winter 2023 Toolkit Program</strong><span>March 31, 2023</span></a>
-        <a href="https://www.mygoodbrain.org/blog/youth-art-month-2023" target="_blank" rel="noopener noreferrer"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1680157614430-2PJMR497UY2CXZJ5B6BJ/YAM+Background.jpg?format=500w" alt="Youth Art Month fundraiser" loading="lazy"><strong>Our 2023 Youth Art Month Fundraiser</strong><span>March 29, 2023</span></a>
-        <a href="https://www.mygoodbrain.org/blog/givingtuesday2022" target="_blank" rel="noopener noreferrer"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/c34f3d29-0699-42a9-9cd4-6f6694d59122/1.png?format=500w" alt="My Good Brain Giving Tuesday campaign" loading="lazy"><strong>Our 2022 #GivingTuesday Campaign</strong><span>November 6, 2022</span></a>
-        <a href="https://www.mygoodbrain.org/blog/fall-2022-tool-kit-program" target="_blank" rel="noopener noreferrer"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1666223438390-GLS0B445G5S4K4B9PRRE/IMG_7229.jpg?format=500w" alt="Fall 2022 Tool Kit Program" loading="lazy"><strong>Celebrating a successful Fall 2022 Tool Kit Program</strong><span>October 19, 2022</span></a>
-        <a href="https://www.mygoodbrain.org/blog/may-2022-recap" target="_blank" rel="noopener noreferrer"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1653630366685-ZANQBIL5CRR77LF0VD3Z/AdobeStock_133871536.jpeg?format=500w" alt="My Good Brain May 2022 recap" loading="lazy"><strong>May 2022 Recap</strong><span>May 30, 2022</span></a>
-        <a href="https://www.mygoodbrain.org/blog/bridging-the-mental-health-gap-for-children" target="_blank" rel="noopener noreferrer"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1617317810056-PIFA0FX1PJF7N2ZZ9X7K/My+Post-49.jpg?format=500w" alt="Article about bridging the mental health gap for children" loading="lazy"><strong>Bridging the Gap Between Children &amp; Mental Health in 2021</strong><span>April 2, 2021</span></a>
-        <a href="https://www.mygoodbrain.org/blog/tool-kits-for-elementary-school-students" target="_blank" rel="noopener noreferrer"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1616460502333-MW9TNNUB6DZESN6DCZHN/IMG_2131.jpg?format=500w" alt="Tool Kit materials for elementary school students" loading="lazy"><strong>Tool Kits for Elementary School Students</strong><span>March 23, 2021</span></a>
+        <a href="/blogs/program-updates/"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1713043146556-X6WIW8W7Z0U976EH9H89/IMG_5733.jpg?format=500w" alt="My Good Brain’s Spring 2024 Tool Kit Program" loading="lazy"><strong>My Good Brain’s Spring 2024 Tool Kit Program!</strong><span>April 13, 2024</span></a>
+        <a href="/blogs/program-updates/"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1705815763647-XE2B4DZZTDB8CV50HZQJ/IMG_4155.jpg?format=500w" alt="My Good Brain’s Winter 2024 Tool Kit Program" loading="lazy"><strong>My Good Brain’s Winter 2024 Tool Kit Program!</strong><span>January 20, 2024</span></a>
+        <a href="/blogs/program-updates/"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1695191759158-711M6ZJQDBRZN8Y9UTGQ/IMG_2405.jpg?format=500w" alt="My Good Brain’s 2023 Fall Tool Kit Program" loading="lazy"><strong>Our 2023 Fall Tool Kit Program</strong><span>September 19, 2023</span></a>
+        <a href="/blogs/program-updates/"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1687032627212-PZCECY1687ZE2S42M8XJ/IMG_8787.jpg?format=500w" alt="Spring Tool Kit delivery" loading="lazy"><strong>Spring Toolkit Delivery</strong><span>June 17, 2023</span></a>
+        <a href="/blogs/program-updates/"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1680206485500-1LLB0HLD1I9MHE3X9T1A/IMG_7267.jpg?format=500w" alt="Winter 2023 Tool Kit Program" loading="lazy"><strong>That’s a Wrap! Winter 2023 Toolkit Program</strong><span>March 31, 2023</span></a>
+        <a href="/blogs/program-updates/"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1680157614430-2PJMR497UY2CXZJ5B6BJ/YAM+Background.jpg?format=500w" alt="Youth Art Month fundraiser" loading="lazy"><strong>Our 2023 Youth Art Month Fundraiser</strong><span>March 29, 2023</span></a>
+        <a href="/blogs/program-updates/"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/c34f3d29-0699-42a9-9cd4-6f6694d59122/1.png?format=500w" alt="My Good Brain Giving Tuesday campaign" loading="lazy"><strong>Our 2022 #GivingTuesday Campaign</strong><span>November 6, 2022</span></a>
+        <a href="/blogs/program-updates/"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1666223438390-GLS0B445G5S4K4B9PRRE/IMG_7229.jpg?format=500w" alt="Fall 2022 Tool Kit Program" loading="lazy"><strong>Celebrating a successful Fall 2022 Tool Kit Program</strong><span>October 19, 2022</span></a>
+        <a href="/blogs/program-updates/"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1653630366685-ZANQBIL5CRR77LF0VD3Z/AdobeStock_133871536.jpeg?format=500w" alt="My Good Brain May 2022 recap" loading="lazy"><strong>May 2022 Recap</strong><span>May 30, 2022</span></a>
+        <a href="/blogs/program-updates/"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1617317810056-PIFA0FX1PJF7N2ZZ9X7K/My+Post-49.jpg?format=500w" alt="Article about bridging the mental health gap for children" loading="lazy"><strong>Bridging the Gap Between Children &amp; Mental Health in 2021</strong><span>April 2, 2021</span></a>
+        <a href="/blogs/program-updates/"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1616460502333-MW9TNNUB6DZESN6DCZHN/IMG_2131.jpg?format=500w" alt="Tool Kit materials for elementary school students" loading="lazy"><strong>Tool Kits for Elementary School Students</strong><span>March 23, 2021</span></a>
       </div>
     </section>
 
@@ -82,7 +82,7 @@ show_reading_time: false
         <figcaption>Art-based self-help tools support learning and creative expression.</figcaption>
       </figure>
       <div class="ocs__military-resource-list">
-        <a href="https://www.mygoodbrain.org/videos" target="_blank" rel="noopener noreferrer"><strong>Tool Kit Activity Videos</strong><span>Find videos that accompany some of the art activities.</span></a>
+        <a href="/resources/videos/"><strong>Tool Kit Activity Videos</strong><span>Find videos that accompany some of the art activities.</span></a>
       </div>
       <figure class="ocs__program-hub-figure">
         <img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/10dadc7a-8f8b-41ab-b913-7b6e7a2febfe/MGB+Tool+Kit+2023-one.png?format=750w" alt="My Good Brain Tool Kit bag surrounded by colorful markers and papers" loading="lazy">
@@ -111,8 +111,8 @@ show_reading_time: false
         <a href="https://www.youtube.com/watch?v=tpSN4oaifjw" target="_blank" rel="noopener noreferrer"><strong>Fremont Student Art Contest Winners</strong><span>Watch a video about the student art contest and Tool Kit recipients.</span></a>
         <a href="https://www.youtube.com/watch?v=i9ycNVYQw-c" target="_blank" rel="noopener noreferrer"><strong>Tool Kit Delivery Day</strong><span>See a day of Tool Kit delivery.</span></a>
         <a href="https://www.youtube.com/watch?v=kjK6ZWTSKRM" target="_blank" rel="noopener noreferrer"><strong>Fall 2021 Tool Kit Delivery Day</strong><span>View another Tool Kit delivery story.</span></a>
-        <a href="https://www.mygoodbrain.org/videos" target="_blank" rel="noopener noreferrer"><strong>More activity videos</strong><span>Explore videos that accompany Tool Kit art activities.</span></a>
-        <a href="https://www.mygoodbrain.org/blog/virtual-student-art-contest-winners" target="_blank" rel="noopener noreferrer"><strong>Read about the student art contest</strong><span>Visit the related blog post.</span></a>
+        <a href="/resources/videos/"><strong>More activity videos</strong><span>Explore videos that accompany Tool Kit art activities.</span></a>
+        <a href="/blogs/program-updates/"><strong>Read about the student art contest</strong><span>Visit the related blog post.</span></a>
       </div>
       <div class="ocs__program-hub-gallery ocs__toolkit-gallery" aria-label="Tool Kit program photographs">
         <figure><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1614234918135-CAR7P8BST8IU9CCLCJ7R/AdobeStock_389482359.jpeg" alt="Students taking part in a Tool Kit art activity" loading="lazy"></figure>
@@ -144,7 +144,7 @@ show_reading_time: false
         <p>Use the school interest form to tell My Good Brain about your school and students. The team can follow up with current availability and next steps.</p>
         <a class="ocs__military-cta" href="https://docs.google.com/forms/d/e/1FAIpQLSezphn5-bH8eOsnrbvX1tMEhqy1TRT9X01H2nHHmMdoB8SP3g/viewform?usp=sharing&amp;ouid=118142567525380100073" target="_blank" rel="noopener noreferrer">Open the MGB Tool Kit Program Interest List <span aria-hidden="true">&rarr;</span></a>
       </div>
-      <p class="ocs__military-contact">Questions? <a href="mailto:hello@mygoodbrain.org">Email hello@mygoodbrain.org</a>.</p>
+      <p class="ocs__military-contact">Questions? <a href="{{ '/about/contact/' | relative_url }}">View contact information</a>.</p>
     </section>
   </div>
 </div>

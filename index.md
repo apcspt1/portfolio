@@ -19,7 +19,7 @@ permalink: /
       </p>
       <a class="ocs__mgb-home-link ocs__mgb-home-link--light" href="#programs">Explore our programs <span aria-hidden="true">&rarr;</span></a>
     </div>
-    <a class="ocs__mgb-home-banner-credit" href="https://www.mygoodbrain.org/" target="_blank" rel="noopener noreferrer">A little more good, together <span aria-hidden="true">&nearr;</span></a>
+    <a class="ocs__mgb-home-banner-credit" href="/about/">A little more good, together <span aria-hidden="true">&nearr;</span></a>
   </section>
 
   <section class="ocs__mgb-home-section" id="programs" aria-labelledby="mgb-programs-title">
@@ -82,7 +82,7 @@ permalink: /
         <p class="ocs__mgb-home-eyebrow">From the community</p>
         <h2 id="mgb-news-title">Stories &amp; ideas to take with you</h2>
       </div>
-      <a class="ocs__mgb-home-link" href="https://www.mygoodbrain.org/blog" target="_blank" rel="noopener noreferrer">Visit the blog <span aria-hidden="true">&rarr;</span></a>
+      <a class="ocs__mgb-home-link" href="{{ '/blogs/' | relative_url }}">Visit the blog <span aria-hidden="true">&rarr;</span></a>
     </div>
 
     <div class="ocs__mgb-home-news">
@@ -90,28 +90,28 @@ permalink: /
         <figure class="ocs__mgb-home-news-image"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1789183497705-H88YY7UDSZ3JZURSZQ56/unsplash-image-QJ3g4T8Cxu4.jpg?format=750w" alt="Photo accompanying My Good Brain's article about comfort objects" loading="lazy"></figure>
         <time datetime="2026-09-11">September 11, 2026</time>
         <h3>Why Comfort Objects Help Kids Through Transitions</h3>
-        <a class="ocs__mgb-home-link" href="https://www.mygoodbrain.org/blog/why-comfort-objects-help-kids-through-transitions" target="_blank" rel="noopener noreferrer">Read the story <span aria-hidden="true">&rarr;</span></a>
+        <a class="ocs__mgb-home-link" href="/blogs/general/#comfort-objects">Read the story <span aria-hidden="true">&rarr;</span></a>
       </article>
 
       <article class="ocs__mgb-home-news-card">
         <figure class="ocs__mgb-home-news-image"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1721771575709-74GK5689CXHT255B85JK/unsplash-image-tmJ-5p72vaQ.jpg?format=750w" alt="Photo from My Good Brain's community workshop page" loading="lazy"></figure>
         <time datetime="2026-07-14">July 14, 2026</time>
         <h3>How Perfect is Perfect?</h3>
-        <a class="ocs__mgb-home-link" href="https://www.mygoodbrain.org/blog/how-perfect-is-perfect" target="_blank" rel="noopener noreferrer">Read the story <span aria-hidden="true">&rarr;</span></a>
+        <a class="ocs__mgb-home-link" href="/blogs/general/#how-perfect-is-perfect">Read the story <span aria-hidden="true">&rarr;</span></a>
       </article>
 
       <article class="ocs__mgb-home-news-card">
         <figure class="ocs__mgb-home-news-image"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1713043146556-X6WIW8W7Z0U976EH9H89/IMG_5733.jpg?format=750w" alt="My Good Brain's Spring 2024 Tool Kit Program" loading="lazy"></figure>
         <time datetime="2026-07-08">July 8, 2026</time>
         <h3>From Burnt Out to Back on Track</h3>
-        <a class="ocs__mgb-home-link" href="https://www.mygoodbrain.org/blog/burnt-out-to-back-on-track" target="_blank" rel="noopener noreferrer">Read the story <span aria-hidden="true">&rarr;</span></a>
+        <a class="ocs__mgb-home-link" href="/blogs/teens/#burnout">Read the story <span aria-hidden="true">&rarr;</span></a>
       </article>
 
       <article class="ocs__mgb-home-news-card">
         <figure class="ocs__mgb-home-news-image"><img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1695191759158-711M6ZJQDBRZN8Y9UTGQ/IMG_2405.jpg?format=750w" alt="My Good Brain's 2023 Fall Tool Kit Program" loading="lazy"></figure>
         <time datetime="2026-04-27">April 27, 2026</time>
         <h3>The “Fitting In” Trap vs. True Belonging</h3>
-        <a class="ocs__mgb-home-link" href="https://www.mygoodbrain.org/blog/teen-blog-fitting-in-true-belonging" target="_blank" rel="noopener noreferrer">Read the story <span aria-hidden="true">&rarr;</span></a>
+        <a class="ocs__mgb-home-link" href="/blogs/teens/#belonging">Read the story <span aria-hidden="true">&rarr;</span></a>
       </article>
     </div>
   </section>
@@ -124,9 +124,9 @@ permalink: /
       <p><strong>Follow our journey</strong> through stories, ideas, and updates from the My Good Brain community.</p>
     </div>
     <div class="ocs__mgb-home-cta-links">
-      <a class="ocs__mgb-home-link ocs__mgb-home-link--warm" href="https://www.mygoodbrain.org/donate" target="_blank" rel="noopener noreferrer">Make a donation <span aria-hidden="true">&rarr;</span></a>
-      <a class="ocs__mgb-home-link ocs__mgb-home-link--light" href="https://www.mygoodbrain.org/blog" target="_blank" rel="noopener noreferrer">Follow our journey</a>
-      <a class="ocs__mgb-home-link ocs__mgb-home-link--light" href="https://www.mygoodbrain.org/events" target="_blank" rel="noopener noreferrer">Events <span aria-hidden="true">&rarr;</span></a>
+      <a class="ocs__mgb-home-link ocs__mgb-home-link--warm" href="{{ '/about/donate/' | relative_url }}">Learn how to support us <span aria-hidden="true">&rarr;</span></a>
+      <a class="ocs__mgb-home-link ocs__mgb-home-link--light" href="{{ '/blogs/' | relative_url }}">Follow our journey</a>
+      <a class="ocs__mgb-home-link ocs__mgb-home-link--light" href="/community/events/">Events <span aria-hidden="true">&rarr;</span></a>
     </div>
   </section>
 </div>

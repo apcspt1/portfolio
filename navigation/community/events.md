@@ -17,9 +17,9 @@ hide_title: true
 		<div>
 			<p class="ocs__community-eyebrow">Make something together</p>
 			<h2 id="events-note-title">Art can bring a community closer.</h2>
-			<p>My Good Brain describes free, one-hour library workshops that pair mental wellness topics with art and crafts. Visit the organization’s official event page for current announcements and details.</p>
+			<p>My Good Brain describes free, one-hour library workshops that pair mental wellness topics with art and crafts. Use this local calendar to plan events; it does not display official announcements.</p>
 		</div>
-		<a class="ocs__community-link" href="https://www.mygoodbrain.org/events" target="_blank" rel="noopener noreferrer">Visit official event updates <span aria-hidden="true">&rarr;</span></a>
+		<a class="ocs__community-link" href="{{ '/programs/art-wellness-workshops/' | relative_url }}">Learn about library workshops <span aria-hidden="true">&rarr;</span></a>
 	</section>
 
 	<section class="ocs__card" aria-label="Community events calendar">

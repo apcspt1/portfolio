@@ -88,7 +88,7 @@ show_reading_time: false
         <a href="https://www.veteranscrisisline.net/" target="_blank" rel="noopener noreferrer"><strong>Veterans Crisis Line</strong><span>Confidential support for Veterans and people who care about them.</span></a>
         <a href="https://www.militaryonesource.mil/" target="_blank" rel="noopener noreferrer"><strong>Military OneSource</strong><span>Information and support resources for service members and their families.</span></a>
         <a href="https://childmind.org/" target="_blank" rel="noopener noreferrer"><strong>Child Mind Institute</strong><span>Guidance on children's mental health, learning, and development.</span></a>
-        <a href="https://www.mygoodbrain.org/" target="_blank" rel="noopener noreferrer"><strong>My Good Brain</strong><span>Learn more about arts-based programs and family resources.</span></a>
+        <a href="/about/"><strong>My Good Brain</strong><span>Learn more about arts-based programs and family resources.</span></a>
       </div>
     </section>
 
@@ -103,7 +103,7 @@ show_reading_time: false
         <details><summary>Are take-home kits still available?</summary><p>The program page describes a limited offer for the first 100 families. Kit availability may change, so check the registration form.</p></details>
         <details><summary>Is this workshop a replacement for professional care?</summary><p>No. It offers general educational activities, not diagnosis or treatment. Contact a qualified health professional for care tailored to your family.</p></details>
       </div>
-      <p class="ocs__military-contact">Need help? <a href="mailto:hello@mygoodbrain.org">Email hello@mygoodbrain.org</a>.</p>
+      <p class="ocs__military-contact">Need help? <a href="{{ '/about/contact/' | relative_url }}">View contact information</a>.</p>
     </section>
   </div>
 </div>

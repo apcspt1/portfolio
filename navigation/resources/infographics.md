@@ -7,9 +7,10 @@ show_reading_time: false
 program_hub:
   slug: infographics
   sidebar_label: Browse resources
+  sidebar_aria_label: Resource sections
   aria_label: Infographic topics
   back_url: /resources
-  back_label: Back to Resources
+  back_label: Go back to Resources
   back_aria_label: Go back to all resources
   sections:
     - id: art-wellness
@@ -23,28 +24,28 @@ program_hub:
       links:
         - title: The State of Youth Mental Health and the Role of Art
           text: Youth mental wellness infographic.
-          url: https://www.mygoodbrain.org/s/YMHA-MGB-Infographics-Week-3-BTS-Anxiety-Art-Youth-MH.pdf
+          url: /resources/handouts/#resource-library
         - title: Using Art to Understand Emotions
           text: A family-friendly guide to emotional expression.
-          url: https://www.mygoodbrain.org/s/Using-Art-to-Understand-Emotions-Children.pdf
+          url: /resources/handouts/#resource-library
         - title: Benefits of Art & Self-Expression
           text: How creative practice can support self-expression.
-          url: https://www.mygoodbrain.org/s/cART-SELF-EXPRESSION-1-tte6.pdf
+          url: /resources/handouts/#resource-library
         - title: Music and Mental Health
           text: A visual resource about music and wellbeing.
-          url: https://www.mygoodbrain.org/s/Music-and-Mental-Health.png
+          url: /resources/handouts/#resource-library
         - title: Dance and Self-Esteem
           text: Explore movement and confidence.
-          url: https://www.mygoodbrain.org/s/how-Dancing-boosts-our-self-esteem-rm77.png
+          url: /resources/handouts/#resource-library
         - title: Yoga for Reducing Anxiety in Kids
           text: A youth-focused resource about yoga and anxiety.
-          url: https://www.mygoodbrain.org/s/Yoga-and-Anxiety.pdf
+          url: /resources/handouts/#resource-library
         - title: Sports and Mental Health
           text: How activity and wellbeing can connect.
-          url: https://www.mygoodbrain.org/s/cOriginal-size-Benefits-of-sports-in-Mental-Health-for-kids-4a7h.pdf
+          url: /resources/handouts/#resource-library
         - title: Sports and Self-Esteem
           text: Explore confidence and participation.
-          url: https://www.mygoodbrain.org/s/cSports-Self-esteem-2.pdf
+          url: /resources/handouts/#resource-library
     - id: general-health
       nav: General Health & help-seeking
       eyebrow: Learn, notice, and find support
@@ -53,43 +54,43 @@ program_hub:
       links:
         - title: What is depression?
           text: An introductory mental health infographic.
-          url: https://www.mygoodbrain.org/s/What-is-depression.pdf
+          url: /resources/handouts/#resource-library
         - title: Stress Awareness
           text: A visual introduction to stress.
-          url: https://www.mygoodbrain.org/s/Green-and-Yellow-Playful-Illustrative-Stress-Management-Strategies-Infographic-1-1.pdf
+          url: /resources/handouts/#resource-library
         - title: Seasons
           text: A resource about seasonal changes and wellbeing.
-          url: https://www.mygoodbrain.org/s/Seasons-2.pdf
+          url: /resources/handouts/#resource-library
         - title: How Stress Disrupts Sleep & How to Overcome It
           text: Stress and sleep resource.
-          url: https://www.mygoodbrain.org/s/Stress-Sleep.pdf
+          url: /resources/handouts/#resource-library
         - title: How Stress Impacts Eating Habits & Ways to Cope
           text: Information about stress and eating habits.
-          url: https://www.mygoodbrain.org/s/Stress-Eating-Disorders.pdf
+          url: /resources/handouts/#resource-library
         - title: Suicide Prevention
           text: Prevention-focused information.
-          url: https://www.mygoodbrain.org/s/cSuicide-Prevention.pdf
+          url: /resources/handouts/#resource-library
         - title: Back to School Anxiety
           text: A school-transition resource.
-          url: https://www.mygoodbrain.org/s/BTS-ANXIETY.png
+          url: /resources/handouts/#resource-library
         - title: Men's Mental Health
           text: Awareness resource for men's mental health.
-          url: https://www.mygoodbrain.org/s/Mens-Mental-Health-Awareness-Month-Infographic.pdf
+          url: /resources/handouts/#resource-library
         - title: Minority Mental Health Awareness
           text: A resource on minority mental health awareness.
-          url: https://www.mygoodbrain.org/s/What-is-Minority-Mental-Health-Awareness-Month.jpg
+          url: /resources/handouts/#resource-library
         - title: Mental Health Awareness for Youth
           text: A youth-centered awareness infographic.
-          url: https://www.mygoodbrain.org/s/Mental-Health-Awareness.pdf
+          url: /resources/handouts/#resource-library
         - title: Seeking Help for Mental Health
           text: Information about recognizing when to reach out.
-          url: https://www.mygoodbrain.org/s/Seeking-Help-Infographic
+          url: /resources/handouts/#resource-library
         - title: Mental Health Screening
           text: Learn about mental health screening.
-          url: https://www.mygoodbrain.org/s/cMental-Health-screening-1.pdf
+          url: /resources/handouts/#resource-library
         - title: Virtual Playdate Guide
           text: Ideas for connection through play.
-          url: https://www.mygoodbrain.org/s/Virtual-Playdate-Guide
+          url: /resources/handouts/#resource-library
     - id: anti-bullying
       nav: Anti-bullying
       eyebrow: Kindness and safer communities
@@ -98,10 +99,10 @@ program_hub:
       links:
         - title: Bullying Prevention
           text: A visual guide to bullying prevention.
-          url: https://www.mygoodbrain.org/s/cBullying-prevention.pdf
+          url: /resources/handouts/#resource-library
         - title: How to Practice Kindness
           text: Ideas for building caring everyday interactions.
-          url: https://www.mygoodbrain.org/s/kindness.pdf
+          url: /resources/handouts/#resource-library
     - id: developmental-disorders
       nav: Mental Health & Developmental disorders
       eyebrow: Understanding different needs
@@ -110,13 +111,13 @@ program_hub:
       links:
         - title: All About Developmental Disabilities
           text: An introductory infographic.
-          url: https://www.mygoodbrain.org/s/Developmental-Disabilities-Infographic.pdf
+          url: /resources/handouts/#resource-library
         - title: Autism Spectrum Disorders
           text: A visual resource about autism spectrum disorders.
-          url: https://www.mygoodbrain.org/s/Autism-Infographic-8mpr.pdf
+          url: /resources/handouts/#resource-library
         - title: Borderline Personality Disorder
           text: An introductory mental health infographic.
-          url: https://www.mygoodbrain.org/s/BPD.png
+          url: /resources/handouts/#resource-library
       paragraphs:
         - These materials provide general information only. They are not a diagnosis or substitute for individualized guidance from a qualified professional.
     - id: caregivers
@@ -127,13 +128,13 @@ program_hub:
       links:
         - title: Caregiver Calming Tips — Big Feelings, Little Voices
           text: Practical prompts for supporting a young child through big feelings.
-          url: https://www.mygoodbrain.org/s/MGB-Caregiver-Calming-Tips-Little-Sound-Minds-1.pdf
+          url: /resources/handouts/#resource-library
         - title: My Feelings Thermometer
           text: A visual worksheet for noticing and naming feelings.
-          url: https://www.mygoodbrain.org/s/MGB-Feelings-Thermometer-Worksheet.pdf
+          url: /resources/handouts/#resource-library
         - title: My Worry Weather Map
           text: An anxiety worksheet for children and families.
-          url: https://www.mygoodbrain.org/s/Anxiety-Worksheet-My-Worry-Weather-Map
+          url: /resources/handouts/#resource-library
         - title: Caregiver and family resources
           text: Browse more resources on this site.
           url: /resources/caregivers/
@@ -154,15 +155,15 @@ program_hub:
       links:
         - title: Daily Affirmations from My Good Brain
           text: See the current affirmation collection.
-          url: https://www.mygoodbrain.org/resources
+          url: /resources
     - id: motivation-monday
       nav: Motivation Monday
       eyebrow: A little positive motivation
       title: Motivation Monday
-      lead: My Good Brain shares positive Monday messages on Instagram, with a collection on its official resources page.
+      lead: Use these locally written positive reminders as conversation starters or prompts for journaling and art.
       links:
         - title: Browse Motivation Monday
-          text: Visit My Good Brain's current collection.
-          url: https://www.mygoodbrain.org/resources
+          text: Browse the local resource collections on this site.
+          url: /resources
 ---
 {% include program-hub.html %}
