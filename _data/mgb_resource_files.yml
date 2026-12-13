@@ -1,0 +1,309 @@
+- id: youth-mental-health-art
+  title: The State of Youth Mental Health and the Role of Art
+  category: Art & Mental Wellness
+  format: PDF
+  description: Youth mental wellness and creative expression.
+  file: /assets/mgb-resources/youth-mental-health-art.pdf
+- id: using-art-emotions
+  title: Using Art to Understand Emotions
+  category: Art & Mental Wellness
+  format: PDF
+  description: A family-friendly guide to emotional expression.
+  file: /assets/mgb-resources/using-art-emotions.pdf
+- id: art-self-expression
+  title: Benefits of Art & Self-Expression
+  category: Art & Mental Wellness
+  format: PDF
+  description: How creative practice can support self-expression.
+  file: /assets/mgb-resources/art-self-expression.pdf
+- id: music-mental-health
+  title: Music and Mental Health
+  category: Art & Mental Wellness
+  format: Image
+  description: A visual resource about music and wellbeing.
+  file: /assets/mgb-resources/music-mental-health.png
+- id: dance-self-esteem
+  title: Dance and Self-Esteem
+  category: Art & Mental Wellness
+  format: Image
+  description: Explore movement and confidence.
+  file: /assets/mgb-resources/dance-self-esteem.png
+- id: yoga-anxiety-kids
+  title: Yoga for Reducing Anxiety in Kids
+  category: Art & Mental Wellness
+  format: PDF
+  description: A youth-focused resource about yoga and anxiety.
+  file: /assets/mgb-resources/yoga-anxiety-kids.pdf
+- id: sports-mental-health
+  title: Sports and Mental Health
+  category: Art & Mental Wellness
+  format: PDF
+  description: How activity and wellbeing can connect.
+  file: /assets/mgb-resources/sports-mental-health.pdf
+- id: sports-self-esteem
+  title: Sports and Self-Esteem
+  category: Art & Mental Wellness
+  format: PDF
+  description: Explore confidence and participation.
+  file: /assets/mgb-resources/sports-self-esteem.pdf
+- id: depression
+  title: What is depression?
+  category: General Health & Help-Seeking
+  format: PDF
+  description: An introductory mental health infographic.
+  file: /assets/mgb-resources/depression.pdf
+- id: more-than-what-i-do
+  title: I Am More Than What I Do
+  category: General Health & Help-Seeking
+  format: PDF
+  description: Explore perfectionism and healthier thinking.
+  file: /assets/mgb-resources/more-than-what-i-do.pdf
+- id: stress-awareness
+  title: Stress Awareness
+  category: General Health & Help-Seeking
+  format: PDF
+  description: A visual introduction to stress and coping.
+  file: /assets/mgb-resources/stress-awareness.pdf
+- id: stress-sleep
+  title: How Stress Disrupts Sleep & How to Overcome It
+  category: General Health & Help-Seeking
+  format: PDF
+  description: Information about stress and sleep.
+  file: /assets/mgb-resources/stress-sleep.pdf
+- id: stress-eating
+  title: How Stress Impacts Eating Habits & Ways to Cope
+  category: General Health & Help-Seeking
+  format: PDF
+  description: Information about stress and eating habits.
+  file: /assets/mgb-resources/stress-eating.pdf
+- id: suicide-prevention
+  title: Suicide Prevention
+  category: General Health & Help-Seeking
+  format: PDF
+  description: Prevention-focused information.
+  file: /assets/mgb-resources/suicide-prevention.pdf
+- id: back-to-school-anxiety
+  title: Back to School Anxiety
+  category: General Health & Help-Seeking
+  format: Image
+  description: Support for school transitions.
+  file: /assets/mgb-resources/back-to-school-anxiety.png
+- id: mens-mental-health
+  title: Men's Mental Health
+  category: General Health & Help-Seeking
+  format: PDF
+  description: A mental health awareness resource.
+  file: /assets/mgb-resources/mens-mental-health.pdf
+- id: minority-mental-health
+  title: Minority Mental Health Awareness
+  category: General Health & Help-Seeking
+  format: Image
+  description: Information about minority mental health awareness.
+  file: /assets/mgb-resources/minority-mental-health.jpg
+- id: mental-health-awareness-youth
+  title: Mental Health Awareness for Youth
+  category: General Health & Help-Seeking
+  format: PDF
+  description: A youth-centered awareness infographic.
+  file: /assets/mgb-resources/mental-health-awareness-youth.pdf
+- id: seeking-help-mental-health
+  title: Seeking Help for Mental Health
+  category: General Health & Help-Seeking
+  format: PDF
+  description: Recognizing when to reach out.
+  file: /assets/mgb-resources/seeking-help-mental-health.pdf
+- id: mental-health-screening
+  title: Mental Health Screening
+  category: General Health & Help-Seeking
+  format: PDF
+  description: Learn about mental health screening.
+  file: /assets/mgb-resources/mental-health-screening.pdf
+- id: virtual-playdate-guide
+  title: Virtual Playdate Guide
+  category: General Health & Help-Seeking
+  format: PDF
+  description: Ideas for connection through play.
+  file: /assets/mgb-resources/virtual-playdate-guide.pdf
+- id: bullying-prevention
+  title: Bullying Prevention
+  category: Anti-Bullying
+  format: PDF
+  description: A visual guide to bullying prevention.
+  file: /assets/mgb-resources/bullying-prevention.pdf
+- id: kindness
+  title: How to Practice Kindness
+  category: Anti-Bullying
+  format: PDF
+  description: Ideas for caring everyday interactions.
+  file: /assets/mgb-resources/kindness.pdf
+- id: developmental-disabilities
+  title: All About Developmental Disabilities
+  category: Mental Health & Developmental Disorders
+  format: PDF
+  description: An introductory infographic.
+  file: /assets/mgb-resources/developmental-disabilities.pdf
+- id: autism-spectrum-disorders
+  title: Autism Spectrum Disorders
+  category: Mental Health & Developmental Disorders
+  format: PDF
+  description: A visual resource about autism spectrum disorders.
+  file: /assets/mgb-resources/autism-spectrum-disorders.pdf
+- id: borderline-personality-disorder
+  title: Borderline Personality Disorder
+  category: Mental Health & Developmental Disorders
+  format: Image
+  description: An introductory mental health infographic.
+  file: /assets/mgb-resources/borderline-personality-disorder.png
+- id: caregiver-calming-tips
+  title: Caregiver Calming Tips - Big Feelings, Little Voices
+  category: Parent & Caregiver Resources
+  format: PDF
+  description: Prompts for supporting a young child through big feelings.
+  file: /assets/mgb-resources/caregiver-calming-tips.pdf
+- id: feelings-thermometer
+  title: My Feelings Thermometer
+  category: Parent & Caregiver Resources
+  format: PDF
+  description: A visual worksheet for noticing and naming feelings.
+  file: /assets/mgb-resources/feelings-thermometer.pdf
+- id: worry-weather-map
+  title: Anxiety Worksheet - My Worry Weather Map
+  category: Parent & Caregiver Resources
+  format: PDF
+  description: An anxiety worksheet for children and families.
+  file: /assets/mgb-resources/worry-weather-map.pdf
+- id: affirmation-1
+  title: Daily affirmation 1
+  category: Daily Affirmations
+  gallery: daily-affirmations
+  format: Image
+  description: A downloadable reminder for kids.
+  image: /assets/mgb-resources/affirmation-1.png
+  file: /assets/mgb-resources/affirmation-1.png
+- id: affirmation-2
+  title: Daily affirmation 2
+  category: Daily Affirmations
+  gallery: daily-affirmations
+  format: Image
+  description: A downloadable reminder for kids.
+  image: /assets/mgb-resources/affirmation-2.png
+  file: /assets/mgb-resources/affirmation-2.png
+- id: affirmation-3
+  title: Daily affirmation 3
+  category: Daily Affirmations
+  gallery: daily-affirmations
+  format: Image
+  description: A downloadable reminder for kids.
+  image: /assets/mgb-resources/affirmation-3.png
+  file: /assets/mgb-resources/affirmation-3.png
+- id: affirmation-4
+  title: Daily affirmation 4
+  category: Daily Affirmations
+  gallery: daily-affirmations
+  format: Image
+  description: A downloadable reminder for kids.
+  image: /assets/mgb-resources/affirmation-4.png
+  file: /assets/mgb-resources/affirmation-4.png
+- id: affirmation-5
+  title: Daily affirmation 5
+  category: Daily Affirmations
+  gallery: daily-affirmations
+  format: Image
+  description: A downloadable reminder for kids.
+  image: /assets/mgb-resources/affirmation-5.png
+  file: /assets/mgb-resources/affirmation-5.png
+- id: affirmation-6
+  title: Daily affirmation 6
+  category: Daily Affirmations
+  gallery: daily-affirmations
+  format: Image
+  description: A downloadable reminder for kids.
+  image: /assets/mgb-resources/affirmation-6.png
+  file: /assets/mgb-resources/affirmation-6.png
+- id: motivation-monday-1
+  title: Motivation Monday 1
+  category: Motivation Monday
+  gallery: motivation-monday
+  format: Image
+  description: A positive prompt from My Good Brain's Motivation Monday collection.
+  image: /assets/mgb-resources/motivation-monday-1.png
+  file: /assets/mgb-resources/motivation-monday-1.png
+- id: motivation-monday-2
+  title: Motivation Monday 2
+  category: Motivation Monday
+  gallery: motivation-monday
+  format: Image
+  description: A positive prompt from My Good Brain's Motivation Monday collection.
+  image: /assets/mgb-resources/motivation-monday-2.png
+  file: /assets/mgb-resources/motivation-monday-2.png
+- id: motivation-monday-3
+  title: Motivation Monday 3
+  category: Motivation Monday
+  gallery: motivation-monday
+  format: Image
+  description: A positive prompt from My Good Brain's Motivation Monday collection.
+  image: /assets/mgb-resources/motivation-monday-3.png
+  file: /assets/mgb-resources/motivation-monday-3.png
+- id: motivation-monday-4
+  title: Motivation Monday 4
+  category: Motivation Monday
+  gallery: motivation-monday
+  format: Image
+  description: A positive prompt from My Good Brain's Motivation Monday collection.
+  image: /assets/mgb-resources/motivation-monday-4.jpg
+  file: /assets/mgb-resources/motivation-monday-4.jpg
+- id: motivation-monday-5
+  title: Motivation Monday 5
+  category: Motivation Monday
+  gallery: motivation-monday
+  format: Image
+  description: A positive prompt from My Good Brain's Motivation Monday collection.
+  image: /assets/mgb-resources/motivation-monday-5.png
+  file: /assets/mgb-resources/motivation-monday-5.png
+- id: motivation-monday-6
+  title: Motivation Monday 6
+  category: Motivation Monday
+  gallery: motivation-monday
+  format: Image
+  description: A positive prompt from My Good Brain's Motivation Monday collection.
+  image: /assets/mgb-resources/motivation-monday-6.png
+  file: /assets/mgb-resources/motivation-monday-6.png
+- id: motivation-monday-7
+  title: Motivation Monday 7
+  category: Motivation Monday
+  gallery: motivation-monday
+  format: Image
+  description: A positive prompt from My Good Brain's Motivation Monday collection.
+  image: /assets/mgb-resources/motivation-monday-7.png
+  file: /assets/mgb-resources/motivation-monday-7.png
+- id: motivation-monday-8
+  title: Motivation Monday 8
+  category: Motivation Monday
+  gallery: motivation-monday
+  format: Image
+  description: A positive prompt from My Good Brain's Motivation Monday collection.
+  image: /assets/mgb-resources/motivation-monday-8.jpg
+  file: /assets/mgb-resources/motivation-monday-8.jpg
+- id: motivation-monday-9
+  title: Motivation Monday 9
+  category: Motivation Monday
+  gallery: motivation-monday
+  format: Image
+  description: A positive prompt from My Good Brain's Motivation Monday collection.
+  image: /assets/mgb-resources/motivation-monday-9.jpg
+  file: /assets/mgb-resources/motivation-monday-9.jpg
+- id: motivation-monday-10
+  title: Motivation Monday 10
+  category: Motivation Monday
+  gallery: motivation-monday
+  format: Image
+  description: The original source image is no longer available.
+  available: false
+- id: motivation-monday-11
+  title: Motivation Monday 11
+  category: Motivation Monday
+  gallery: motivation-monday
+  format: Image
+  description: A positive prompt from My Good Brain's Motivation Monday collection.
+  image: /assets/mgb-resources/motivation-monday-11.jpg
+  file: /assets/mgb-resources/motivation-monday-11.jpg

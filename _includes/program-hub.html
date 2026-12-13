@@ -37,10 +37,23 @@
       {% if section.links %}
       <div class="ocs__military-resource-list">
         {% for link in section.links %}
+        {% if link.resource_id %}
+        {% assign resource_file = site.data.mgb_resource_files | where: "id", link.resource_id | first %}
+        {% if resource_file and resource_file.available != false %}
+        <a href="{{ resource_file.file | relative_url }}" target="_blank" rel="noopener noreferrer">
+        {% else %}
+        <span>
+        {% endif %}
+        {% else %}
         <a href="{% if link.url contains ':' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}"{% if link.url contains '://' %} target="_blank" rel="noopener noreferrer"{% endif %}>
+        {% endif %}
           <strong>{{ link.title }}</strong>
           {% if link.text %}<span>{{ link.text }}</span>{% endif %}
+        {% if link.resource_id %}
+        {% if resource_file and resource_file.available != false %}</a>{% else %}</span>{% endif %}
+        {% else %}
         </a>
+        {% endif %}
         {% endfor %}
       </div>
       {% endif %}
@@ -51,6 +64,26 @@
           <img src="{{ image.src }}" alt="{{ image.alt }}" loading="lazy">
           {% if image.caption %}<figcaption><strong>{{ image.title }}</strong><span>{{ image.caption }}</span></figcaption>{% endif %}
         </figure>
+        {% endfor %}
+      </div>
+      {% endif %}
+      {% if section.resource_gallery %}
+      {% assign resource_gallery_items = site.data.mgb_resource_files | where: 'gallery', section.resource_gallery %}
+      <div class="ocs__program-hub-gallery ocs__program-hub-resource-gallery" aria-label="{{ section.gallery_label | default: section.title }}">
+        {% for resource in resource_gallery_items %}
+      {% if resource.available == false %}
+      <article class="ocs__program-hub-resource-unavailable">
+        <span class="ocs__program-hub-resource-placeholder" aria-hidden="true">Unavailable</span>
+        <strong>{{ resource.title }}</strong>
+        <span>{{ resource.description }}</span>
+      </article>
+      {% else %}
+      <a href="{{ resource.file | relative_url }}" target="_blank" rel="noopener noreferrer">
+        <img src="{{ resource.image | relative_url }}" alt="{{ resource.title }}" loading="lazy">
+          <strong>{{ resource.title }}</strong>
+        <span>Open in a new tab</span>
+        </a>
+      {% endif %}
         {% endfor %}
       </div>
       {% endif %}

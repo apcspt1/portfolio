@@ -10,7 +10,6 @@ hide_title: true
     <aside class="ocs__military-sidebar" aria-label="About My Good Brain">
       <a class="ocs__military-sidebar-brand" href="{{ '/' | relative_url }}">My Good Brain</a>
       <p class="ocs__military-sidebar-label">About</p>
-      <a class="ocs__program-hub-back" href="{{ '/about/' | relative_url }}" aria-label="Go back to About"><span aria-hidden="true">&larr;</span> Go back</a>
       <nav class="ocs__military-tabs" aria-label="About My Good Brain">
         <a class="ocs__military-tab" href="{{ '/about/our-mission/' | relative_url }}">Our mission</a>
         <a class="ocs__military-tab" href="{{ '/about/our-team/' | relative_url }}">Our team</a>

@@ -39,10 +39,10 @@ program_hub:
       links:
         - title: Motivation Monday
           text: Browse My Good Brain's latest positive prompts and resources.
-          url: /resources
+          url: /resources/infographics/?section=motivation-monday
         - title: Daily affirmations
           text: Find short reminders for reflection, journaling, or art.
-          url: /resources
+          url: /resources/infographics/?section=affirmations
     - id: feelings
       nav: Feelings & emotional awareness
       eyebrow: Notice, name, and express
@@ -51,10 +51,10 @@ program_hub:
       links:
         - title: My Feelings Thermometer
           text: A printable worksheet for exploring feelings and intensity.
-          url: /resources/handouts/#resource-library
+          resource_id: feelings-thermometer
         - title: Using Art to Understand Emotions
           text: A family-friendly infographic about art and emotional expression.
-          url: /resources/handouts/#resource-library
+          resource_id: using-art-emotions
         - title: Explore feelings and emotional awareness
           text: Creative prompts and guidance for caregivers.
           url: /resources/feelings/
@@ -66,7 +66,7 @@ program_hub:
       links:
         - title: Youth mental health and the role of art
           text: A My Good Brain infographic about youth mental health and creative expression.
-          url: /resources/handouts/#resource-library
+          resource_id: youth-mental-health-art
         - title: Sunday Art Club
           text: Free on-demand arts and crafts activities for creating at your own pace.
           url: /programs/sunday-art-club/
@@ -81,7 +81,7 @@ program_hub:
       links:
         - title: "Caregiver calming tips: Big Feelings, Little Voices"
           text: A My Good Brain guide with strategies for supporting young children.
-          url: /resources/handouts/#resource-library
+          resource_id: caregiver-calming-tips
         - title: San Diego Military Families
           text: Explore My Good Brain's family and caregiver program.
           url: /programs/veteran-families/

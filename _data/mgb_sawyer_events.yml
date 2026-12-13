@@ -1,0 +1,394 @@
+- id: teen-open-studio-spring
+  title: "Teen Creative Arts: After-School Open Studio (Grades 6–12)"
+  ages: "6th–12th grade"
+  age_group: Teens
+  grade_label: "6th–12th grade"
+  grades: ["6-8", "9-12"]
+  days: [3]
+  days_label: Wed
+  start_date: "2026-04-15"
+  end_date: "2026-12-16"
+  time: "13:00"
+  end_time: "17:00"
+  time_label: "1:00pm - 5:00pm PDT"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$20/class"
+  session_type: Drop-in
+  category: Class or camp
+- id: paper-craft-fall-early
+  title: Paper Craft Club
+  ages: "pre-k–12th grade"
+  age_group: All ages
+  grade_label: "pre-k–12th grade"
+  grades: ["Pre-K", "K-2", "3-5", "6-8", "9-12"]
+  days: [1]
+  days_label: Mon
+  start_date: "2026-07-27"
+  end_date: "2026-12-14"
+  time: "13:00"
+  end_time: "15:00"
+  time_label: "1:00pm - 3:00pm PDT"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$28/class"
+  session_type: Drop-in
+  category: Class or camp
+- id: paper-craft-fall-late
+  title: Paper Craft Club
+  ages: "pre-k–12th grade"
+  age_group: All ages
+  grade_label: "pre-k–12th grade"
+  grades: ["Pre-K", "K-2", "3-5", "6-8", "9-12"]
+  days: [1]
+  days_label: Mon
+  start_date: "2026-07-27"
+  end_date: "2026-12-14"
+  time: "15:00"
+  end_time: "17:00"
+  time_label: "3:00pm - 5:00pm PDT"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$28/class"
+  session_type: Drop-in
+  category: Class or camp
+- id: scrap-lab-fall-morning
+  title: Scrap Lab
+  ages: "2–12 yrs"
+  age_group: Kids
+  days: [2]
+  days_label: Tue
+  start_date: "2026-07-28"
+  end_date: "2026-12-29"
+  time: "10:00"
+  end_time: "12:00"
+  time_label: "10:00am - 12:00pm PDT"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$28/class"
+  session_type: Drop-in
+  category: Class or camp
+- id: scrap-lab-fall-early
+  title: Scrap Lab
+  ages: "2–12 yrs"
+  age_group: Kids
+  days: [2]
+  days_label: Tue
+  start_date: "2026-07-28"
+  end_date: "2026-12-15"
+  time: "13:00"
+  end_time: "15:00"
+  time_label: "1:00pm - 3:00pm PDT"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$28/class"
+  session_type: Drop-in
+  category: Class or camp
+- id: scrap-lab-fall-late
+  title: Scrap Lab
+  ages: "2–12 yrs"
+  age_group: Kids
+  days: [2]
+  days_label: Tue
+  start_date: "2026-07-28"
+  end_date: "2026-12-15"
+  time: "15:00"
+  end_time: "17:00"
+  time_label: "3:00pm - 5:00pm PDT"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$28/class"
+  session_type: Drop-in
+  category: Class or camp
+- id: sew-stitch-fall
+  title: Sew + Stitch
+  ages: "5–12 yrs"
+  age_group: Kids
+  days: [3]
+  days_label: Wed
+  start_date: "2026-07-29"
+  end_date: "2026-12-30"
+  time: "10:00"
+  end_time: "12:00"
+  time_label: "10:00am - 12:00pm PDT"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$28/class"
+  session_type: Drop-in
+  category: Class or camp
+- id: teen-open-studio-summer
+  title: "Teen Creative Arts: After-School Open Studio (Grades 6–12)"
+  ages: "6th–12th grade"
+  age_group: Teens
+  grade_label: "6th–12th grade"
+  grades: ["6-8", "9-12"]
+  days: [3]
+  days_label: Wed
+  start_date: "2026-07-29"
+  end_date: "2026-12-16"
+  time: "13:00"
+  end_time: "17:00"
+  time_label: "1:00pm - 5:00pm PDT"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$20/class"
+  session_type: "Semester, Drop-in"
+  category: Class or camp
+- id: wild-paintbrush-tots-fall
+  title: Wild Paintbrush Tots
+  ages: "1–4 yrs"
+  age_group: Early childhood
+  days: [4]
+  days_label: Thu
+  start_date: "2026-07-30"
+  end_date: "2026-12-17"
+  time: "10:00"
+  end_time: "10:45"
+  time_label: "10:00am - 10:45am PDT"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$75/month or $20/class"
+  session_type: "Semester, Drop-in"
+  category: Class or camp
+- id: kawaii-clay-fall-early
+  title: Kawaii Clay Art
+  ages: "pre-k–12th grade"
+  age_group: All ages
+  grade_label: "pre-k–12th grade"
+  grades: ["Pre-K", "K-2", "3-5", "6-8", "9-12"]
+  days: [4]
+  days_label: Thu
+  start_date: "2026-07-30"
+  end_date: "2026-12-17"
+  time: "13:00"
+  end_time: "15:00"
+  time_label: "1:00pm - 3:00pm PDT"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "*Prorated $27.50 or $28/class"
+  session_type: Drop-in
+  category: Class or camp
+- id: kawaii-clay-fall-late
+  title: Kawaii Clay Art
+  ages: "pre-k–12th grade"
+  age_group: All ages
+  grade_label: "pre-k–12th grade"
+  grades: ["Pre-K", "K-2", "3-5", "6-8", "9-12"]
+  days: [4]
+  days_label: Thu
+  start_date: "2026-07-30"
+  end_date: "2026-12-17"
+  time: "15:00"
+  end_time: "17:00"
+  time_label: "3:00pm - 5:00pm PDT"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$28/class"
+  session_type: "Semester, Drop-in"
+  category: Class or camp
+- id: little-mess-club-friday-fall
+  title: Little Mess Club
+  ages: "1–4 yrs"
+  age_group: Early childhood
+  days: [5]
+  days_label: Fri
+  start_date: "2026-07-31"
+  end_date: "2027-01-01"
+  time: "10:00"
+  end_time: "10:45"
+  time_label: "10:00am - 10:45am PDT"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$75/month or $20/class"
+  session_type: "Semester, Drop-in"
+  category: Class or camp
+- id: little-mess-club-monday-fall
+  title: Little Mess Club
+  ages: "1–4 yrs"
+  age_group: Early childhood
+  days: [1]
+  days_label: Mon
+  start_date: "2026-08-10"
+  end_date: "2026-12-28"
+  time: "10:00"
+  end_time: "10:45"
+  time_label: "10:00am - 10:45am PDT"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$75/month or $20/class"
+  session_type: Drop-in
+  category: Class or camp
+- id: little-sound-minds-fall
+  title: Little Sound Minds
+  ages: "1–4 yrs"
+  age_group: Early childhood
+  days: [4]
+  days_label: Thu
+  start_date: "2026-08-13"
+  end_date: "2026-12-17"
+  time: "11:00"
+  end_time: "11:45"
+  time_label: "11:00am - 11:45am PDT"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$20/class"
+  session_type: "Semester, Drop-in"
+  category: Class or camp
+- id: soothing-sculptors-fall
+  title: Soothing Sculptors
+  ages: "1–4 yrs"
+  age_group: Early childhood
+  days: [1, 5]
+  days_label: "Mon, Fri"
+  start_date: "2026-11-02"
+  end_date: "2026-12-28"
+  time: "11:00"
+  end_time: "11:45"
+  time_label: "11:00am - 11:45am PST"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$75/month or $20/class"
+  session_type: "Semester, Drop-in"
+  min_attendance: "Min. attendance: 1 days/week"
+  category: Class or camp
+- id: weekend-art-workshop-fall
+  title: Weekend Art Workshop with Ms. Kat
+  ages: "1–18+ yrs"
+  age_group: All ages
+  days: [0]
+  days_label: Sun
+  start_date: "2026-11-22"
+  end_date: "2026-12-20"
+  time: "10:00"
+  end_time: "11:00"
+  time_label: "10:00am - 11:00am PST"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$25/class"
+  session_type: Drop-in
+  category: Class or camp
+- id: color-feelings-winter-camp
+  title: "The Color Feelings Studio: Winter Break Art Camp (Ages 4-12)"
+  ages: "4–12 yrs"
+  age_group: Kids
+  days: [1, 2, 3]
+  days_label: "Mon, Tue, Wed"
+  start_date: "2026-12-21"
+  end_date: "2026-12-23"
+  time: "09:00"
+  end_time: "12:00"
+  time_label: "9:00am - 12:00pm PST"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "From $75/semester"
+  session_type: "Starting soon, Semester"
+  category: Class or camp
+- id: sunday-art-club-winter
+  title: Sunday Art Club
+  ages: "1–18+ yrs"
+  age_group: All ages
+  days: [0]
+  days_label: Sun
+  start_date: "2026-12-27"
+  end_date: "2026-12-27"
+  time: "10:00"
+  end_time: "12:00"
+  time_label: "10:00am - 12:00pm PST"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$28/class"
+  session_type: Drop-in
+  category: Class or camp
+- id: little-mess-club-spring
+  title: Little Mess Club
+  ages: "1–4 yrs"
+  age_group: Early childhood
+  days: [1, 5]
+  days_label: "Mon, Fri"
+  start_date: "2027-01-04"
+  end_date: "2027-06-04"
+  time: "10:00"
+  end_time: "10:45"
+  time_label: "10:00am - 10:45am PST"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$30/class"
+  session_type: Drop-in
+  min_attendance: "Min. attendance: 1 days/week"
+  category: Class or camp
+- id: soothing-sculptors-spring
+  title: Soothing Sculptors
+  ages: "1–4 yrs"
+  age_group: Early childhood
+  days: [1, 5]
+  days_label: "Mon, Fri"
+  start_date: "2027-01-04"
+  end_date: "2027-06-04"
+  time: "11:00"
+  end_time: "11:45"
+  time_label: "11:00am - 11:45am PST"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$30/class"
+  session_type: Drop-in
+  min_attendance: "Min. attendance: 1 days/week"
+  category: Class or camp
+- id: paper-craft-spring-early
+  title: Paper Craft Club
+  ages: "pre-k–12th grade"
+  age_group: All ages
+  grade_label: "pre-k–12th grade"
+  grades: ["Pre-K", "K-2", "3-5", "6-8", "9-12"]
+  days: [1]
+  days_label: Mon
+  start_date: "2027-01-04"
+  end_date: "2027-05-24"
+  time: "13:00"
+  end_time: "15:00"
+  time_label: "1:00pm - 3:00pm PST"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$550 or $30/class"
+  session_type: "Semester, Drop-in"
+  category: Class or camp
+- id: paper-craft-spring-late
+  title: Paper Craft Club
+  ages: "pre-k–12th grade"
+  age_group: All ages
+  grade_label: "pre-k–12th grade"
+  grades: ["Pre-K", "K-2", "3-5", "6-8", "9-12"]
+  days: [1]
+  days_label: Mon
+  start_date: "2027-01-04"
+  end_date: "2027-05-24"
+  time: "15:00"
+  end_time: "17:00"
+  time_label: "3:00pm - 5:00pm PST"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$550 or $30/class"
+  session_type: "Semester, Drop-in"
+  category: Class or camp
+- id: scrap-lab-spring-morning
+  title: Scrap Lab
+  ages: "2–12 yrs"
+  age_group: Kids
+  days: [2]
+  days_label: Tue
+  start_date: "2027-01-05"
+  end_date: "2027-06-01"
+  time: "10:00"
+  end_time: "12:00"
+  time_label: "10:00am - 12:00pm PST"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$550 or $30/class"
+  session_type: "Semester, Drop-in"
+  category: Class or camp
+- id: scrap-lab-spring-early
+  title: Scrap Lab
+  ages: "2–12 yrs"
+  age_group: Kids
+  days: [2]
+  days_label: Tue
+  start_date: "2027-01-05"
+  end_date: "2027-06-01"
+  time: "13:00"
+  end_time: "15:00"
+  time_label: "1:00pm - 3:00pm PST"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$550 or $30/class"
+  session_type: "Semester, Drop-in"
+  category: Class or camp
+- id: scrap-lab-spring-late
+  title: Scrap Lab
+  ages: "2–12 yrs"
+  age_group: Kids
+  days: [2]
+  days_label: Tue
+  start_date: "2027-01-05"
+  end_date: "2027-06-01"
+  time: "15:00"
+  end_time: "17:00"
+  time_label: "3:00pm - 5:00pm PST"
+  location: "My Good Brain - San Diego, 2785 Truxtun Rd, Point Loma"
+  price: "$550 or $30/class"
+  session_type: "Semester, Drop-in"
+  category: Class or camp

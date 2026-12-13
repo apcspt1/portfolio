@@ -1,8 +1,10 @@
 # Profile
 
 Profile is the student's settings page at `/profile`: who they are, their account
-details, classes, persona, skill check-in, optional wellbeing reflection, Face ID and GitHub Gist connection. It
-is built only from the OCS grammar (`_sass/open-coding/elements/`, documented in
+details, optional wellbeing reflection, Face ID and GitHub Gist connection. Classes,
+persona selections, and skill check-ins are not currently shown on this page; their
+existing backend data and APIs are unchanged. The page is built only from the OCS
+grammar (`_sass/open-coding/elements/`, documented in
 `_sass/open-coding/README.md`) and has no page stylesheet.
 
 See [Profile architecture](docs/ARCHITECTURE.md) for how the page fits together,
@@ -21,12 +23,12 @@ What Profile does in each:
 |---|---|---|
 | Login | single: Flask | dual: Flask and Spring |
 | Account Save | each changed field to Flask (`PUT /api/user`) | to Flask and to Spring (`POST /api/person/update`) |
-| Classes | saved in Flask | saved in Flask, then Spring's course groups updated |
-| Persona and Skill check-in | saved in Flask | saved in Flask |
+| Classes | existing Flask API, no profile-page UI | existing Flask API and Spring group sync, no profile-page UI |
+| Persona and Skill check-in | existing Flask APIs, no profile-page UI | existing Flask APIs, no profile-page UI |
 | Wellbeing reflection | stays in the browser | stays in the browser |
 | Face ID and GitHub Gist cards | left out | shown; both save in Spring |
 | Optional AI connections (grading and AI themes) | left out | Gemini/Groq keys save independently in Spring |
-| Setup list | Classes, Persona | Classes, Persona, Face ID, GitHub |
+| Setup list | not shown | not shown |
 
 ### Try it
 

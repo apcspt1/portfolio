@@ -9,7 +9,7 @@ hide_title: true
 	<header class="ocs-community-calendar__header">
 		<span class="ocs__badge">My Good Brain · Community Calendar</span>
 		<h1>Community Events</h1>
-		<p class="ocs__description">Make space for creative connection. Browse My Good Brain event updates, or use this personal calendar to plan a gathering of your own.</p>
+		<p class="ocs__description">Browse the supplied My Good Brain class schedule or use this personal calendar to plan gatherings. The class listings are read-only; events you add are saved only in this browser.</p>
 	</header>
 
 	<section class="ocs__events-note" aria-labelledby="events-note-title">
@@ -17,9 +17,74 @@ hide_title: true
 		<div>
 			<p class="ocs__community-eyebrow">Make something together</p>
 			<h2 id="events-note-title">Art can bring a community closer.</h2>
-			<p>My Good Brain describes free, one-hour library workshops that pair mental wellness topics with art and crafts. Use this local calendar to plan events; it does not display official announcements.</p>
+			<p>Explore creative programs for children and families. The official class listings below are based on the schedule provided for this site and are shown here without sending you to an external booking website.</p>
 		</div>
 		<a class="ocs__community-link" href="{{ '/programs/art-wellness-workshops/' | relative_url }}">Learn about library workshops <span aria-hidden="true">&rarr;</span></a>
+	</section>
+
+	<section class="ocs-calendar-filters" aria-labelledby="calendar-filters-title">
+		<div class="ocs-calendar-filters__heading">
+			<div>
+				<p class="ocs__community-eyebrow">Make it easy to find</p>
+				<h2 id="calendar-filters-title">Filter events</h2>
+			</div>
+			<button class="ocs__btn pill" type="button" id="calendar-clear-filters">Clear filters</button>
+		</div>
+		<div class="ocs-calendar-filters__row">
+			<label for="calendar-filter-age">Age group
+				<select id="calendar-filter-age">
+					<option value="">Any age</option>
+					<option value="Early childhood">Early childhood</option>
+					<option value="Kids">Kids</option>
+					<option value="Teens">Teens</option>
+					<option value="Families">Families</option>
+					<option value="All ages">All ages</option>
+				</select>
+			</label>
+			<label for="calendar-filter-time">Time of day
+				<select id="calendar-filter-time">
+					<option value="">Any time</option>
+					<option value="morning">Morning</option>
+					<option value="afternoon">Afternoon</option>
+					<option value="evening">Evening</option>
+				</select>
+			</label>
+			<label for="calendar-filter-from">Date from
+				<input id="calendar-filter-from" type="date">
+			</label>
+			<label for="calendar-filter-to">Date to
+				<input id="calendar-filter-to" type="date">
+			</label>
+		</div>
+		<details class="ocs-calendar-filters__more">
+			<summary>More filters</summary>
+			<div class="ocs-calendar-filters__row">
+				<label for="calendar-filter-grade">Grade
+					<select id="calendar-filter-grade">
+						<option value="">Any grade</option>
+						<option value="Pre-K">Pre-K</option>
+						<option value="K-2">K-2</option>
+						<option value="3-5">3-5</option>
+						<option value="6-8">6-8</option>
+						<option value="9-12">9-12</option>
+					</select>
+				</label>
+				<label for="calendar-filter-category">Event type
+					<select id="calendar-filter-category">
+						<option value="">Any type</option>
+						<option value="Art workshop">Art workshop</option>
+						<option value="Wellness workshop">Wellness workshop</option>
+						<option value="Community event">Community event</option>
+						<option value="Class or camp">Class or camp</option>
+						<option value="Other">Other</option>
+					</select>
+				</label>
+				<label for="calendar-filter-location">Location
+					<input id="calendar-filter-location" type="search" placeholder="Search location">
+				</label>
+			</div>
+		</details>
+		<p class="ocs-calendar-filters__status" id="calendar-filter-status" role="status" aria-live="polite"></p>
 	</section>
 
 	<section class="ocs__card" aria-label="Community events calendar">
@@ -37,12 +102,22 @@ hide_title: true
 			<span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
 		</div>
 		<div class="ocs-calendar-grid" id="calendar-grid" role="grid" aria-label="Events calendar"></div>
-		<p class="ocs-calendar-note">Events are saved in this browser on this device.</p>
+		<p class="ocs-calendar-note">Use Previous to browse completed sessions. My Good Brain's supplied class schedule is read-only; events you add are saved in this browser on this device.</p>
 	</section>
 
 	<section class="ocs__card ocs-calendar-upcoming" aria-labelledby="calendar-upcoming-title">
 		<h2 class="ocs__section-title" id="calendar-upcoming-title">Upcoming events</h2>
 		<ul class="ocs-calendar-upcoming__list" id="calendar-upcoming-list"></ul>
+	</section>
+
+	<section class="ocs__card ocs-calendar-upcoming" aria-labelledby="calendar-schedule-title">
+		<h2 class="ocs__section-title" id="calendar-schedule-title">My Good Brain class schedule</h2>
+		<p class="ocs__text">Each recurring class is listed once here; every scheduled date appears on the calendar above. Age, grade, time, date range, location, and price reflect the supplied schedule.</p>
+		<ul class="ocs-calendar-upcoming__list" id="calendar-sawyer-list"></ul>
+		<details class="ocs-calendar-completed">
+			<summary>Completed class listings</summary>
+			<ul class="ocs-calendar-upcoming__list" id="calendar-sawyer-completed-list"></ul>
+		</details>
 	</section>
 </div>
 
@@ -56,6 +131,38 @@ hide_title: true
 			<div><label for="calendar-event-date">Date</label><input id="calendar-event-date" name="date" type="date" required></div>
 			<div><label for="calendar-event-time">Time (optional)</label><input id="calendar-event-time" name="time" type="time"></div>
 		</div>
+		<div class="ocs-calendar-dialog__row">
+			<div>
+				<label for="calendar-event-age">Age group (optional)</label>
+				<select id="calendar-event-age" name="ageGroup">
+					<option value="">Not specified</option>
+					<option value="All ages">All ages</option>
+					<option value="Early childhood">Early childhood</option>
+					<option value="Kids">Kids</option>
+					<option value="Teens">Teens</option>
+					<option value="Families">Families</option>
+				</select>
+			</div>
+			<div>
+				<label for="calendar-event-grade">Grade (optional)</label>
+				<select id="calendar-event-grade" name="grade">
+					<option value="">Not specified</option>
+					<option value="Pre-K">Pre-K</option>
+					<option value="K-2">K-2</option>
+					<option value="3-5">3-5</option>
+					<option value="6-8">6-8</option>
+					<option value="9-12">9-12</option>
+				</select>
+			</div>
+		</div>
+		<label for="calendar-event-category">Event type (optional)</label>
+		<select id="calendar-event-category" name="category">
+			<option value="">Not specified</option>
+			<option value="Art workshop">Art workshop</option>
+			<option value="Wellness workshop">Wellness workshop</option>
+			<option value="Community event">Community event</option>
+			<option value="Other">Other</option>
+		</select>
 		<label for="calendar-event-location">Location (optional)</label>
 		<input id="calendar-event-location" name="location" type="text" maxlength="160">
 		<label for="calendar-event-description">Description (optional)</label>
@@ -69,4 +176,5 @@ hide_title: true
 	</form>
 </dialog>
 
+<script type="application/json" id="mgb-official-schedule">{{ site.data.mgb_sawyer_events | jsonify }}</script>
 <script src="{{ '/assets/js/community-events-calendar.js' | relative_url }}" defer></script>

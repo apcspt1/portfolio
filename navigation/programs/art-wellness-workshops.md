@@ -21,8 +21,8 @@ program_hub:
         - Since 2023, My Good Brain has brought these workshops to community rooms and libraries, including locations in the San Francisco Bay Area and San Diego. Sessions introduce accessible topics such as mindfulness, gratitude, and emotional awareness, then invite children to explore the ideas through art.
       links:
         - title: Official workshop information
-          text: Check the current schedule, locations, and participation details.
-          url: /programs/art-wellness-workshops/
+          text: Contact My Good Brain for current schedule and participation details.
+          url: /about/contact/
     - id: hosts
       nav: Meet the co-hosts
       eyebrow: Volunteers make it welcoming
@@ -54,8 +54,8 @@ program_hub:
           caption: Library workshop co-host.
       links:
         - title: Meet the current workshop team
-          text: Read this site's workshop overview and local program information.
-          url: /programs/art-wellness-workshops/
+          text: Meet My Good Brain's leadership and volunteer team.
+          url: /about/our-team/
         - title: Volunteer with My Good Brain
           text: Learn about ways to support community programs.
           url: /community/volunteer/
@@ -75,7 +75,7 @@ program_hub:
           url: https://www.ridwell.com/join
         - title: Current sponsors and partners
           text: See the latest acknowledgements from My Good Brain.
-          url: /programs/art-wellness-workshops/
+          url: /about/partnerships/
         - title: Support My Good Brain
           text: Explore ways to help sustain community programs.
           url: /about/donate/
@@ -103,8 +103,8 @@ program_hub:
       lead: Check the official schedule for upcoming dates, locations, registration, and any access details.
       links:
         - title: Current workshop information
-          text: See the latest dates and event details.
-          url: /programs/art-wellness-workshops/
+          text: Contact My Good Brain for upcoming dates and event details.
+          url: /about/contact/
         - title: Community events
           text: Browse events and creative opportunities on this site.
           url: /community/events/

@@ -10,7 +10,6 @@ hide_title: true
     <aside class="ocs__military-sidebar" aria-label="About My Good Brain">
       <a class="ocs__military-sidebar-brand" href="{{ '/' | relative_url }}">My Good Brain</a>
       <p class="ocs__military-sidebar-label">About</p>
-      <a class="ocs__program-hub-back" href="{{ '/about/' | relative_url }}" aria-label="Go back to About"><span aria-hidden="true">&larr;</span> Go back</a>
       <nav class="ocs__military-tabs" aria-label="About My Good Brain">
         <a class="ocs__military-tab" href="{{ '/about/our-mission/' | relative_url }}">Our mission</a>
         <a class="ocs__military-tab" href="{{ '/about/our-team/' | relative_url }}">Our team</a>
@@ -32,17 +31,17 @@ hide_title: true
             <figcaption>If no school is named or a school cannot receive the donation, the contribution supports Tool Kits for Title 1 schools.</figcaption>
           </figure>
           <div>
-            <h2>How the give-back works</h2>
+            <h2 id="give-back-terms">How the give-back works</h2>
             <ul>
               <li>Applies to new MGB Memberships purchased December 1–31, 2026.</li>
               <li>My Good Brain donates 10% of the first month's membership fee actually paid, after discounts, to the named preschool or K–12 public, charter, or private school, PTA/PTO, or foundation.</li>
               <li>Memberships cancelled or refunded before January 5, 2027 are not included. Donations are scheduled to be sent by January 30, 2027.</li>
               <li>If no school is named or a school cannot accept the donation, the amount supports the MGB Tool Kit Program for Title 1 schools.</li>
             </ul>
-            <a class="ocs__mgb-home-link" href="https://www.mygoodbrain.org/mgb-give-back-program" target="_blank" rel="noopener noreferrer">Read full terms and FAQs <span aria-hidden="true">&rarr;</span></a>
+            <a class="ocs__mgb-home-link" href="#give-back-terms">Read program details <span aria-hidden="true">&rarr;</span></a>
           </div>
         </section>
-        <p class="ocs__about-detail-note">The offer is not valid on Flex Packs, drop-ins, Teen Creative Arts sessions, workshops, or camps. Referral discounts may still apply; the 10% is calculated on the amount actually paid. Review the <a href="https://www.mygoodbrain.org/mgb-give-back-program" target="_blank" rel="noopener noreferrer">official offer terms</a> before enrolling.</p>
+        <p class="ocs__about-detail-note">The offer is not valid on Flex Packs, drop-ins, Teen Creative Arts sessions, workshops, or camps. Referral discounts may still apply; the 10% is calculated on the amount actually paid. Review the program details above before enrolling.</p>
       </div>
     </div>
   </div>

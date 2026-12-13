@@ -24,28 +24,28 @@ program_hub:
       links:
         - title: The State of Youth Mental Health and the Role of Art
           text: Youth mental wellness infographic.
-          url: /resources/handouts/#resource-library
+          resource_id: youth-mental-health-art
         - title: Using Art to Understand Emotions
           text: A family-friendly guide to emotional expression.
-          url: /resources/handouts/#resource-library
+          resource_id: using-art-emotions
         - title: Benefits of Art & Self-Expression
           text: How creative practice can support self-expression.
-          url: /resources/handouts/#resource-library
+          resource_id: art-self-expression
         - title: Music and Mental Health
           text: A visual resource about music and wellbeing.
-          url: /resources/handouts/#resource-library
+          resource_id: music-mental-health
         - title: Dance and Self-Esteem
           text: Explore movement and confidence.
-          url: /resources/handouts/#resource-library
+          resource_id: dance-self-esteem
         - title: Yoga for Reducing Anxiety in Kids
           text: A youth-focused resource about yoga and anxiety.
-          url: /resources/handouts/#resource-library
+          resource_id: yoga-anxiety-kids
         - title: Sports and Mental Health
           text: How activity and wellbeing can connect.
-          url: /resources/handouts/#resource-library
+          resource_id: sports-mental-health
         - title: Sports and Self-Esteem
           text: Explore confidence and participation.
-          url: /resources/handouts/#resource-library
+          resource_id: sports-self-esteem
     - id: general-health
       nav: General Health & help-seeking
       eyebrow: Learn, notice, and find support
@@ -54,43 +54,43 @@ program_hub:
       links:
         - title: What is depression?
           text: An introductory mental health infographic.
-          url: /resources/handouts/#resource-library
+          resource_id: depression
         - title: Stress Awareness
           text: A visual introduction to stress.
-          url: /resources/handouts/#resource-library
-        - title: Seasons
-          text: A resource about seasonal changes and wellbeing.
-          url: /resources/handouts/#resource-library
+          resource_id: stress-awareness
+        - title: I Am More Than What I Do
+          text: Explore perfectionism and healthier thinking.
+          resource_id: more-than-what-i-do
         - title: How Stress Disrupts Sleep & How to Overcome It
           text: Stress and sleep resource.
-          url: /resources/handouts/#resource-library
+          resource_id: stress-sleep
         - title: How Stress Impacts Eating Habits & Ways to Cope
           text: Information about stress and eating habits.
-          url: /resources/handouts/#resource-library
+          resource_id: stress-eating
         - title: Suicide Prevention
           text: Prevention-focused information.
-          url: /resources/handouts/#resource-library
+          resource_id: suicide-prevention
         - title: Back to School Anxiety
           text: A school-transition resource.
-          url: /resources/handouts/#resource-library
+          resource_id: back-to-school-anxiety
         - title: Men's Mental Health
           text: Awareness resource for men's mental health.
-          url: /resources/handouts/#resource-library
+          resource_id: mens-mental-health
         - title: Minority Mental Health Awareness
           text: A resource on minority mental health awareness.
-          url: /resources/handouts/#resource-library
+          resource_id: minority-mental-health
         - title: Mental Health Awareness for Youth
           text: A youth-centered awareness infographic.
-          url: /resources/handouts/#resource-library
+          resource_id: mental-health-awareness-youth
         - title: Seeking Help for Mental Health
           text: Information about recognizing when to reach out.
-          url: /resources/handouts/#resource-library
+          resource_id: seeking-help-mental-health
         - title: Mental Health Screening
           text: Learn about mental health screening.
-          url: /resources/handouts/#resource-library
+          resource_id: mental-health-screening
         - title: Virtual Playdate Guide
           text: Ideas for connection through play.
-          url: /resources/handouts/#resource-library
+          resource_id: virtual-playdate-guide
     - id: anti-bullying
       nav: Anti-bullying
       eyebrow: Kindness and safer communities
@@ -99,10 +99,10 @@ program_hub:
       links:
         - title: Bullying Prevention
           text: A visual guide to bullying prevention.
-          url: /resources/handouts/#resource-library
+          resource_id: bullying-prevention
         - title: How to Practice Kindness
           text: Ideas for building caring everyday interactions.
-          url: /resources/handouts/#resource-library
+          resource_id: kindness
     - id: developmental-disorders
       nav: Mental Health & Developmental disorders
       eyebrow: Understanding different needs
@@ -111,13 +111,13 @@ program_hub:
       links:
         - title: All About Developmental Disabilities
           text: An introductory infographic.
-          url: /resources/handouts/#resource-library
+          resource_id: developmental-disabilities
         - title: Autism Spectrum Disorders
           text: A visual resource about autism spectrum disorders.
-          url: /resources/handouts/#resource-library
+          resource_id: autism-spectrum-disorders
         - title: Borderline Personality Disorder
           text: An introductory mental health infographic.
-          url: /resources/handouts/#resource-library
+          resource_id: borderline-personality-disorder
       paragraphs:
         - These materials provide general information only. They are not a diagnosis or substitute for individualized guidance from a qualified professional.
     - id: caregivers
@@ -128,13 +128,13 @@ program_hub:
       links:
         - title: Caregiver Calming Tips — Big Feelings, Little Voices
           text: Practical prompts for supporting a young child through big feelings.
-          url: /resources/handouts/#resource-library
+          resource_id: caregiver-calming-tips
         - title: My Feelings Thermometer
           text: A visual worksheet for noticing and naming feelings.
-          url: /resources/handouts/#resource-library
+          resource_id: feelings-thermometer
         - title: My Worry Weather Map
           text: An anxiety worksheet for children and families.
-          url: /resources/handouts/#resource-library
+          resource_id: worry-weather-map
         - title: Caregiver and family resources
           text: Browse more resources on this site.
           url: /resources/caregivers/
@@ -152,18 +152,14 @@ program_hub:
           text: Progress does not have to happen all at once.
         - title: I can make room for what I enjoy.
           text: Creative time and play matter.
-      links:
-        - title: Daily Affirmations from My Good Brain
-          text: See the current affirmation collection.
-          url: /resources
+      gallery_label: Daily affirmations
+      resource_gallery: daily-affirmations
     - id: motivation-monday
       nav: Motivation Monday
       eyebrow: A little positive motivation
       title: Motivation Monday
       lead: Use these locally written positive reminders as conversation starters or prompts for journaling and art.
-      links:
-        - title: Browse Motivation Monday
-          text: Browse the local resource collections on this site.
-          url: /resources
+      gallery_label: Motivation Monday prompts
+      resource_gallery: motivation-monday
 ---
 {% include program-hub.html %}

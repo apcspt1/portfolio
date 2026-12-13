@@ -39,5 +39,10 @@
         });
     });
 
-    activate(tabs.find((tab) => tab.getAttribute('aria-selected') === 'true') || tabs[0]);
+    const requestedSection = new URLSearchParams(window.location.search).get('section');
+    activate(
+        tabs.find((tab) => tab.dataset.programTab === requestedSection) ||
+        tabs.find((tab) => tab.getAttribute('aria-selected') === 'true') ||
+        tabs[0]
+    );
 })();

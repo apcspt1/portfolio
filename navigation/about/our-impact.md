@@ -10,7 +10,6 @@ hide_title: true
     <aside class="ocs__military-sidebar" aria-label="About My Good Brain">
       <a class="ocs__military-sidebar-brand" href="{{ '/' | relative_url }}">My Good Brain</a>
       <p class="ocs__military-sidebar-label">About</p>
-      <a class="ocs__program-hub-back" href="{{ '/about/' | relative_url }}" aria-label="Go back to About"><span aria-hidden="true">&larr;</span> Go back</a>
       <nav class="ocs__military-tabs" aria-label="About My Good Brain">
         <a class="ocs__military-tab" href="{{ '/about/our-mission/' | relative_url }}">Our mission</a>
         <a class="ocs__military-tab" href="{{ '/about/our-team/' | relative_url }}">Our team</a>
@@ -31,7 +30,7 @@ hide_title: true
           <article><strong>1,300+</strong><span>Tool Kits delivered since the program began, as reported in 2024</span></article>
           <article><strong>More ways to create</strong><span>Library workshops, teen creative programs, and the My Good Mind podcast</span></article>
         </section>
-        <p class="ocs__about-detail-note">These are milestones from My Good Brain's 2024 impact update, not live totals. Read the <a href="https://www.mygoodbrain.org/our-impact" target="_blank" rel="noopener noreferrer">full impact update</a> for its report and context.</p>
+        <p class="ocs__about-detail-note">These are milestones from My Good Brain's 2024 impact update, not live totals.</p>
         <a class="ocs__mgb-home-link" href="{{ '/community/programs/' | relative_url }}">Explore current programs <span aria-hidden="true">&rarr;</span></a>
       </div>
     </div>

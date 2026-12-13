@@ -6,34 +6,20 @@ active_tab: profile
 {%- comment -%}
 /profile: profile settings built only from the ocs__ grammar
 (_sass/open-coding/README.md), with no page stylesheet. Source: _projects/systems/profile
-(see its README). profile-page.js starts the account form, classes, personas, skill
-check-in and Face ID, and keeps the setup checklist at the top current. Face ID and the
-Gist card need Spring, so a Flask-only site (spring: false in _config.yml) leaves them out.
+(see its README). profile-page.js starts the account form and wellbeing reflection.
+Face ID and the Gist card need Spring, so a Flask-only site (spring: false in _config.yml)
+leaves them out.
 {%- endcomment -%}
-{%- assign profile_course_codes = "csse,csp,csa,csh" | split: "," -%}
-<script type="application/json" id="profileCourses">
-[{%- for code in profile_course_codes -%}
-  {%- assign course_title = site.data[code].course.title | default: code -%}
-  {"code": {{ code | upcase | jsonify }}, "name": {{ course_title | split: " - " | last | jsonify }}}{% unless forloop.last %},{% endunless %}
-{%- endfor -%}]
-</script>
-
 <div class="ocs__container ocs__container--fill ocs__profile-page">
 
-    <!-- Who the student is, and what is left to set up -->
+    <!-- Who the student is -->
     <section class="ocs__card" aria-labelledby="profileName">
-        <div class="ocs__grid--col2">
-            <div class="ocs__keypoint">
-                <abbr class="ocs__avatar" id="profileAvatar">?</abbr>
-                <div>
-                    <h2 class="ocs__hub-card-title" id="profileName">Your profile</h2>
-                    <p class="ocs__text" id="profileHandle">Loading your account…</p>
-                    <p class="ocs__text" id="profileSchool"></p>
-                </div>
-            </div>
+        <div class="ocs__keypoint">
+            <abbr class="ocs__avatar" id="profileAvatar">?</abbr>
             <div>
-                <h3 class="ocs__section-title">Setup</h3>
-                <ul class="ocs__checklist" id="profileSetup"></ul>
+                <h2 class="ocs__hub-card-title" id="profileName">Your profile</h2>
+                <p class="ocs__text" id="profileHandle">Loading your account…</p>
+                <p class="ocs__text" id="profileSchool"></p>
             </div>
         </div>
     </section>
@@ -89,66 +75,6 @@ Gist card need Spring, so a Flask-only site (spring: false in _config.yml) leave
             </div>
         </div>
     </form>
-
-    <!-- Classes: adding or removing one saves right away -->
-    <section class="ocs__card" aria-labelledby="classes">
-        <div class="ocs__card-header">
-            <h2 class="ocs__section-title" id="classes">Classes</h2>
-            <form class="ocs__links" id="addClassForm">
-                <select class="ocs__input" id="addClassSelect" aria-label="Class to add"></select>
-                <button type="submit" class="ocs__btn accent fill" id="addClassBtn">Add class</button>
-            </form>
-        </div>
-        <div class="ocs__stack">
-            <ul class="ocs__entity-list" id="classesContainer">
-                <li>Loading your classes…</li>
-            </ul>
-            <p class="ocs__text">Adding or removing a class saves right away.{% if site.spring != false %} Your classes decide which course calendars you see.{% endif %}</p>
-            <p class="ocs__text" id="classesStatus" role="status" hidden></p>
-        </div>
-    </section>
-
-    <!-- Persona: one choice per group, each saved when it is clicked -->
-    <section class="ocs__card" aria-labelledby="persona">
-        <div class="ocs__card-header">
-            <h2 class="ocs__section-title" id="persona">Persona</h2>
-            <div class="ocs__links">
-                <span class="ocs__status-pill ocs__status-pill--neutral" id="personaProgress">Loading…</span>
-                <button type="button" class="ocs__btn" id="personaEditBtn" hidden>Change</button>
-            </div>
-        </div>
-        <div class="ocs__stack ocs__stack--wide" id="personaSelectionContainer">
-            <p class="ocs__text">Loading personas…</p>
-        </div>
-    </section>
-
-    <!-- Skill check-in: shown once all four persona groups are chosen -->
-    <section class="ocs__card" id="skillsCard" aria-labelledby="skills" hidden>
-        <div class="ocs__card-header">
-            <h2 class="ocs__section-title" id="skills">Skill check-in</h2>
-        </div>
-        <form class="ocs__stack" id="skillSnapshotForm" novalidate>
-            <p class="ocs__text">Rate yourself on one project. Each check-in is saved to your profile.</p>
-            <div class="ocs__field">
-                <label class="ocs__label" for="snapshotProjectName">Project</label>
-                <input class="ocs__input" type="text" id="snapshotProjectName" name="project_name" placeholder="Web App Sprint 1…" autocomplete="off">
-            </div>
-            <div class="ocs__grid--col2">
-                {%- assign profile_skills = "codingAbility:Coding ability,collaboration:Collaboration,problemSolving:Problem solving,initiative:Initiative" | split: "," -%}
-                {%- for skill in profile_skills -%}
-                {%- assign skill_parts = skill | split: ":" %}
-                <div class="ocs__field">
-                    <label class="ocs__label" for="{{ skill_parts[0] }}">{{ skill_parts[1] }}: <output id="{{ skill_parts[0] }}Val" for="{{ skill_parts[0] }}">3</output> of 6</label>
-                    <input type="range" id="{{ skill_parts[0] }}" min="1" max="6" step="1" value="3">
-                </div>
-                {%- endfor %}
-            </div>
-            <div class="ocs__links">
-                <button type="submit" class="ocs__btn accent fill">Save check-in</button>
-                <p class="ocs__text" id="snapshotStatus" role="status"></p>
-            </div>
-        </form>
-    </section>
 
     <section class="ocs__card ocs__profile-wellbeing" aria-labelledby="wellbeingCheckinTitle">
         <div class="ocs__card-header">
