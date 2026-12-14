@@ -12,7 +12,11 @@ hide_title: true
     <p class="ocs__lead">Help make art, emotional wellness, and supportive community experiences more accessible to young people and families.</p>
   </header>
   <figure class="ocs__community-volunteer-image">
-    <img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1727764703335-582FIYP32FH3MINZSYV9/IMG_8361.jpeg?format=1200w" alt="Six young women gathered around a table with folders and paper bags" loading="lazy">
+    <div class="ocs__community-volunteer-gallery" role="group" aria-label="My Good Brain volunteer and family activities">
+      <img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1727764703335-582FIYP32FH3MINZSYV9/IMG_8361.jpeg?format=750w" alt="Six young women gathered around a table preparing program materials" loading="lazy">
+      <img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/ab267415-4074-4f70-9c17-9ff3b8d82f0e/AdobeStock_494897619.jpeg?format=750w" alt="A service member embracing a child outdoors" loading="lazy">
+      <img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1666223438390-GLS0B445G5S4K4B9PRRE/IMG_7229.jpg?format=750w" alt="My Good Brain resource bags prepared for a Tool Kit program" loading="lazy">
+    </div>
     <figcaption>My Good Brain volunteers prepare materials for community programs.</figcaption>
   </figure>
 

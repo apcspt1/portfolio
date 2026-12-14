@@ -234,6 +234,25 @@
   line-height: 1.12;
 }
 
+.ocs__mgb-home-disclosure > summary {
+  padding: 0.85rem 1rem;
+  border: 1px solid #e8e0e8;
+  border-radius: 0.4rem;
+  background: #ffffff;
+  color: #57406c;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.ocs__mgb-home-disclosure > summary::marker {
+  color: #a75473;
+}
+
+.ocs__mgb-home-disclosure[open] > summary {
+  margin-bottom: 1.25rem;
+  border-color: #d8cbdc;
+}
+
 .ocs__mgb-home-programs {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
