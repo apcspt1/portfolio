@@ -103,6 +103,7 @@ hide_title: true
   <section class="ocs__card ocs__volunteer-signup" aria-labelledby="volunteer-signup-title">
     <h2 id="volunteer-signup-title">Interested in volunteering?</h2>
     <p class="ocs__text">Tell us a little about yourself and the role you are interested in. Submitting this application sends your information to My Good Brain for follow-up.</p>
+    <p class="ocs__text">You can also apply using our <a href="https://docs.google.com/forms/d/e/1FAIpQLSdUUx3he62ieo4vLCMAnf5UpWVpMYtIrvQ5iB7haIWnZ_oKDg/viewform" target="_blank" rel="noopener noreferrer">volunteer application form</a>.</p>
 
     <form id="ocs-volunteer-signup" class="ocs__volunteer-form" aria-busy="false">
       <div class="ocs__volunteer-form-grid">
