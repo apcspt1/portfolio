@@ -147,6 +147,45 @@ hide_title: true
       <noscript><p>JavaScript is required to submit this application.</p></noscript>
     </form>
   </section>
+
+  <section class="ocs__card ocs__volunteer-signup" aria-labelledby="volunteer-event-signup-title">
+    <h2 id="volunteer-event-signup-title">Volunteer at an upcoming event</h2>
+    <p class="ocs__text">Choose one or more upcoming events from the Community Events calendar. Events disappear from this list after they end.</p>
+    <form id="ocs-volunteer-event-signup" class="ocs__volunteer-form" aria-busy="false">
+      <div class="ocs__volunteer-form-grid">
+        <div class="ocs__volunteer-field">
+          <label for="volunteer-event-name">Name <span aria-hidden="true">*</span></label>
+          <input id="volunteer-event-name" name="name" type="text" autocomplete="name" maxlength="255" required>
+        </div>
+
+        <div class="ocs__volunteer-field">
+          <label for="volunteer-event-email">Email <span aria-hidden="true">*</span></label>
+          <input id="volunteer-event-email" name="email" type="email" autocomplete="email" maxlength="320" required>
+        </div>
+
+        <fieldset class="ocs__volunteer-field ocs__volunteer-event-fieldset ocs__volunteer-field--wide">
+          <legend>Choose one or more upcoming events <span aria-hidden="true">*</span></legend>
+          <p class="ocs__text">You can select up to 50 events in one signup.</p>
+          <div class="ocs__volunteer-event-options" id="volunteer-event-options" aria-live="polite">
+            Loading upcoming events…
+          </div>
+        </fieldset>
+
+        <div class="ocs__volunteer-field ocs__volunteer-field--wide">
+          <label for="volunteer-event-note">Note for the volunteer team <span class="ocs__volunteer-optional">(optional)</span></label>
+          <textarea id="volunteer-event-note" name="message" rows="3" maxlength="2000"></textarea>
+        </div>
+      </div>
+
+      <button class="ocs__btn accent fill" id="volunteer-event-submit-button" type="submit" disabled>Sign up for selected events</button>
+      <p class="ocs__volunteer-status" id="volunteer-event-submit-status" role="status" aria-live="polite">
+        Your event signup will be sent securely to the volunteer team.
+      </p>
+      <noscript><p>JavaScript is required to submit an event signup.</p></noscript>
+    </form>
+  </section>
 </div>
 
+<script type="application/json" id="mgb-official-schedule">{{ site.data.mgb_sawyer_events | jsonify }}</script>
+<script type="module" src="{{ site.baseurl }}/assets/js/volunteer-event-signup.js"></script>
 <script type="module" src="{{ site.baseurl }}/assets/js/volunteer-signup.js"></script>

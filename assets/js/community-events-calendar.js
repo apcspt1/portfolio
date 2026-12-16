@@ -1,3 +1,5 @@
+import { expandSchedule, formatEventDate, isFutureEvent } from './community-event-schedule.js';
+
 (() => {
   'use strict';
 
@@ -18,10 +20,25 @@
   const descriptionInput = document.getElementById('calendar-event-description');
   const deleteButton = document.getElementById('calendar-event-delete');
   const errorMessage = document.getElementById('calendar-event-error');
+  const scheduleElement = document.getElementById('mgb-official-schedule');
 
   const today = new Date();
   let visibleMonth = new Date(today.getFullYear(), today.getMonth(), 1);
   let events = loadEvents();
+  let officialEvents = [];
+
+  try {
+    if (!(scheduleElement instanceof HTMLScriptElement)) {
+      throw new Error('The official event schedule is not available on this page.');
+    }
+    officialEvents = expandSchedule(JSON.parse(scheduleElement.textContent || '')).map(event => ({
+      ...event,
+      displayTime: event.timeLabel || event.time,
+      official: true,
+    }));
+  } catch (error) {
+    console.error('Could not load the official community event schedule:', error);
+  }
 
   function loadEvents() {
     try {
@@ -82,7 +99,7 @@
       const cellDate = new Date(gridStart);
       cellDate.setDate(gridStart.getDate() + index);
       const key = dateKey(cellDate);
-      const dayEvents = events
+      const dayEvents = [...events, ...officialEvents]
         .filter(event => event.date === key)
         .sort((a, b) => (a.time || '').localeCompare(b.time || ''));
       const cell = createElement('div', 'ocs-calendar-day');
@@ -98,10 +115,13 @@
 
       const eventContainer = createElement('div', 'ocs-calendar-day__events');
       dayEvents.slice(0, 3).forEach(event => {
-        const eventButton = createElement('button', 'ocs-calendar-event', `${event.time ? `${event.time} ` : ''}${event.title}`);
+        const displayTime = event.displayTime || event.time;
+        const eventButton = createElement('button', 'ocs-calendar-event', `${displayTime ? `${displayTime} ` : ''}${event.title}`);
         eventButton.type = 'button';
-        eventButton.title = 'Edit event';
-        eventButton.addEventListener('click', () => openDialog(key, event));
+        eventButton.title = event.official ? 'Official event' : 'Edit event';
+        if (!event.official) {
+          eventButton.addEventListener('click', () => openDialog(key, event));
+        }
         eventContainer.append(eventButton);
       });
       if (dayEvents.length > 3) {
@@ -116,9 +136,11 @@
 
   function renderUpcomingEvents() {
     upcomingList.replaceChildren();
-    const todayKey = dateKey(today);
-    const upcoming = events
-      .filter(event => event.date >= todayKey)
+    const todayKey = dateKey(new Date());
+    const upcoming = [
+      ...events.filter(event => event.date >= todayKey),
+      ...officialEvents.filter(event => isFutureEvent(event)),
+    ]
       .sort((a, b) => `${a.date} ${a.time || ''}`.localeCompare(`${b.date} ${b.time || ''}`));
 
     if (upcoming.length === 0) {
@@ -128,15 +150,20 @@
 
     upcoming.forEach(event => {
       const item = createElement('li', 'ocs-calendar-upcoming__item');
-      const dateText = formatDate(parseDate(event.date), { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' });
-      item.append(createElement('time', 'ocs-calendar-upcoming__date', `${dateText}${event.time ? ` · ${event.time}` : ''}`));
+      const dateText = event.official
+        ? formatEventDate(event.date)
+        : formatDate(parseDate(event.date), { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' });
+      const displayTime = event.displayTime || event.time;
+      item.append(createElement('time', 'ocs-calendar-upcoming__date', `${dateText}${displayTime ? ` · ${displayTime}` : ''}`));
       item.append(createElement('strong', 'ocs-calendar-upcoming__title', event.title));
       if (event.location) item.append(createElement('span', 'ocs-calendar-upcoming__location', event.location));
       if (event.description) item.append(createElement('p', 'ocs-calendar-upcoming__description', event.description));
-      const editButton = createElement('button', 'ocs-calendar-upcoming__edit', 'Edit');
-      editButton.type = 'button';
-      editButton.addEventListener('click', () => openDialog(event.date, event));
-      item.append(editButton);
+      if (!event.official) {
+        const editButton = createElement('button', 'ocs-calendar-upcoming__edit', 'Edit');
+        editButton.type = 'button';
+        editButton.addEventListener('click', () => openDialog(event.date, event));
+        item.append(editButton);
+      }
       upcomingList.append(item);
     });
   }
