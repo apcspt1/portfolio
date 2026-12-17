@@ -127,31 +127,49 @@ button {
     display: flex;
     width: calc(100% - 2rem);
     max-width: 1280px !important;
+    min-height: 94px;
     align-items: center;
     justify-content: space-between;
     margin: 0 auto;
 }
 
-.site-header #site-logo {
-    width: 48px;
-    height: 48px;
-    margin-right: 0;
-    object-fit: contain;
+.site-header .site-title.site-brand {
+    position: relative;
+    display: block;
+    width: 100px;
+    height: 82px;
+    flex: 0 0 100px;
+    margin: 0 1rem 0 0;
+    padding: 0;
 }
 
-.site-header .site-title {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.65rem;
-    margin: 0;
-    line-height: 1;
-    white-space: nowrap;
+.site-header #site-logo {
+    position: absolute;
+    top: 17px;
+    left: 50%;
+    width: 58px;
+    height: 58px;
+    margin-right: 0;
+    object-fit: contain;
+    transform: translateX(-50%);
 }
 
 .site-header .site-brand-name {
-    color: #503774;
-    font-size: 1.05rem;
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: block;
+    width: 100px;
+    height: 72px;
+    overflow: visible;
+}
+
+.site-header .site-brand-name text {
+    fill: #e58b58;
+    font-family: 'DM Sans', Inter, system-ui, sans-serif;
+    font-size: 8px;
     font-weight: 700;
+    letter-spacing: 0.11em;
 }
 
 .site-nav .trigger {
@@ -166,6 +184,71 @@ button {
     fill: #503774;
 }
 
+.page-content > .wrapper.ocs__page-with-outline {
+    display: grid;
+    width: calc(100% - 3rem);
+    max-width: 1440px;
+    grid-template-columns: minmax(10rem, 13rem) minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(1.25rem, 3vw, 2.5rem);
+}
+
+.ocs__page-outline {
+    position: sticky;
+    top: 7rem;
+    max-height: calc(100vh - 8rem);
+    overflow-y: auto;
+    padding: 1rem 0.9rem 1rem 0;
+    border-right: 1px solid #e8def0;
+}
+
+.ocs__page-outline-title {
+    margin: 0 0 0.7rem;
+    color: #604184;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.ocs__page-outline ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.ocs__page-outline li + li {
+    margin-top: 0.25rem;
+}
+
+.ocs__page-outline a {
+    display: block;
+    padding: 0.38rem 0.55rem;
+    border-left: 2px solid transparent;
+    border-radius: 0 0.35rem 0.35rem 0;
+    color: #51435f;
+    font-size: 0.86rem;
+    line-height: 1.4;
+    text-decoration: none;
+}
+
+.ocs__page-outline a[data-level="3"] {
+    padding-left: 1rem;
+    font-size: 0.8rem;
+}
+
+.ocs__page-outline a:hover,
+.ocs__page-outline a:focus-visible,
+.ocs__page-outline a[aria-current="location"] {
+    border-left-color: #7653a2;
+    background: #f3edf9;
+    color: #503774;
+}
+
+.page-content > .wrapper.ocs__page-with-outline > .opencs_root {
+    min-width: 0;
+}
+
 .nav-dropdown__menu {
     background: #ffffff;
     border-color: #e8def0;
@@ -178,6 +261,23 @@ button {
 }
 
 @media (max-width: 599px) {
+    .site-header .site-title.site-brand {
+        width: 92px;
+        height: 76px;
+        flex-basis: 92px;
+    }
+
+    .site-header #site-logo {
+        top: 16px;
+        width: 54px;
+        height: 54px;
+    }
+
+    .site-header .site-brand-name {
+        width: 92px;
+        height: 66px;
+    }
+
     .site-header .wrapper {
         width: calc(100% - 1.25rem);
     }
@@ -195,6 +295,30 @@ button {
         .ocs__login-page
     ) {
         width: calc(100% - 1rem);
+    }
+
+    .page-content > .wrapper.ocs__page-with-outline {
+        width: calc(100% - 1rem);
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+    }
+
+    .ocs__page-outline {
+        position: static;
+        max-height: none;
+        padding: 0 0 0.75rem;
+        border-right: 0;
+        border-bottom: 1px solid #e8def0;
+    }
+
+    .ocs__page-outline ol {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.25rem;
+    }
+
+    .ocs__page-outline li + li {
+        margin-top: 0;
     }
 
     .site-nav .trigger {

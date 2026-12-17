@@ -36,7 +36,18 @@ export function expandSchedule(schedule) {
         time: typeof series.time === 'string' ? series.time : '',
         endTime: typeof series.end_time === 'string' ? series.end_time : '',
         timeLabel: typeof series.time_label === 'string' ? series.time_label : '',
+        ageGroup: series.age_group || '',
+        grade: series.grade_label || '',
+        grades: Array.isArray(series.grades) ? series.grades : [],
+        category: series.category || '',
         location: typeof series.location === 'string' ? series.location : '',
+        price: series.price || '',
+        sessionType: series.session_type || '',
+        daysLabel: series.days_label || '',
+        minAttendance: series.min_attendance || '',
+        startDate: series.start_date,
+        endDate: series.end_date,
+        official: true,
       });
     }
 

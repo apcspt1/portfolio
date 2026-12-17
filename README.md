@@ -117,6 +117,28 @@ git merge upstream/main --allow-unrelated-histories -X theirs # destructive reso
 # resolve conflicts, for instance VSCode will have them in Version Control secton with Continue button 
 ```
 
+#### Sync this template from Pages (maintainers)
+
+Portfolio is a selective downstream of `Open-Coding-Society/pages`, not a mirror.
+The [project registry](_projects/.makeprojects) defines what Portfolio publishes:
+its three existing games and the Blogs, Calendar, Login, Messages, Profile,
+Scraper, and Topics systems. The November 2026 sync used Pages revision
+`8b965e58a`. For the next update, review changes since that revision and bring
+over only registered systems and their shared converter, Sass, JavaScript,
+include, and layout dependencies.
+The shared page viewer, Topics browser, OCS grammar, Profile backend, Calendar,
+Login session and Messages were selectively updated from Pages after that
+revision; this is not a full systems sync. UI Builder stays in Pages.
+
+Edit system sources under [`_projects/systems/`](_projects/systems/), not their
+published copies. Project Makefiles are generated from
+[`_projects/_template/Makefile`](_projects/_template/Makefile). Portfolio keeps
+its existing course document player and splitter, without the Pages Courses
+system. Topics owns the `/search/` and legacy `/topics/view/` redirects.
+
+Run `make build` from the Portfolio root after syncing. Check the rendered site
+under `/portfolio`, including Login, Topics and its redirects, and Messages.
+
 #### Windows WSL and/or Ubuntu or Kali Users
 
 - Execute the script: `./scripts/activate_ubuntu.sh` or `./scripts/activate_kali.sh`
@@ -275,7 +297,9 @@ All pages can be searched for using the built-in search bar. This search bar wil
 
 The top navigation is configured by `minima.nav_pages` in `_config.yml`; the order of the listed page paths is the order shown in the bar. The page's front-matter `title` is used for its navigation label.
 
-Community Hub has a dropdown configured in `_data/navigation.yml`. Its submenu links point to Markdown pages under `navigation/community/`. To add another submenu item, add a title and URL to that data file and create the matching page with Jekyll front matter, including a `title`, `layout: page`, and `permalink`. The dropdown opens on hover or keyboard focus on desktop, and its links are shown underneath Community Hub on mobile.
+About, Community, and Resources have dropdowns configured in `_data/navigation.yml`. About submenu pages live under `navigation/about/`, Community pages under `navigation/community/`, and resource topic pages under `navigation/resources/`. To add a submenu item, add a title and URL to the matching data section and create the corresponding Markdown page with Jekyll front matter, including a `title`, `layout: page`, and `permalink`. Dropdowns open on hover or keyboard focus on desktop, and their links are shown underneath the parent item on mobile.
+
+Pages can opt into the OCS section sidebar by adding `sidebar: true` to their front matter. The sidebar builds from visible H2 and H3 headings and is omitted when a page has fewer than two sections. Program detail pages use the shared tabbed hub in `_includes/program-hub.html` and `assets/js/program-hub.js`; each section has its own sidebar tab, only the selected panel is shown, and arrow/Home/End keys move between tabs. The hub includes a return link to the Programs directory and supports image galleries, including horizontal snap-scrolling galleries. The same hub layout is used for the San Diego military-families, homeschool and charter, Tool Kit, and other program pages. The Resources Infographics page uses the hub for its topic sidebar and provides a configurable return link to Resources.
 
 ### Blog Page
 

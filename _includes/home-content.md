@@ -1,7 +1,7 @@
 <div class="ocs__container">
   <header class="ocs__card ocs__container--center">
     <h1>My Good Brain</h1>
-    <p class="ocs__description">An Arts-Based Nonprofit Organization for Youth Mental Wellness</p>
+    <p class="ocs__description">We are an Arts-Based Nonprofit Organization for Youth Mental Wellness</p>
   </header>
 
   <section class="ocs__card">
@@ -9,7 +9,7 @@
     <p>My Good Brain is an arts-based nonprofit focused on promoting mental wellness among school-aged youth.</p>
     <p>Through the vehicle of art and play, we aim to teach children from a young age through adolescence how to practice healthy coping strategies for mental and emotional wellness.</p>
     <blockquote class="ocs__callout">“Art is as natural as sunshine and as vital as nourishment.” — MaryAnn F. Kohl</blockquote>
-    <p><a class="ocs__btn accent fill" href="https://www.mygoodbrain.org/our-mission">Our Mission</a></p>
+    <p><a class="ocs__btn accent fill" href="/about/our-mission/">Our Mission</a></p>
   </section>
 
   <section>
@@ -19,19 +19,19 @@
         <img class="ocs__image-frame" src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1695191759158-711M6ZJQDBRZN8Y9UTGQ/IMG_2405.jpg?format=300w" alt="My Good Brain's 2023 Fall Tool Kit Program" loading="lazy">
         <h3>Homeschool &amp; Enrichment Families</h3>
         <p class="ocs__card-description">Your enrichment funds can come here.</p>
-        <a class="ocs__btn accent fill" href="{{ '/community/programs/' | relative_url }}">Learn more →</a>
+        <a class="ocs__btn accent fill" href="{{ '/programs/enrichment/' | relative_url }}">Learn more →</a>
       </article>
       <article class="ocs__grid-cell">
         <img class="ocs__image-frame" src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/ab267415-4074-4f70-9c17-9ff3b8d82f0e/AdobeStock_494897619.jpeg?format=300w" alt="A uniformed service member embracing a child" loading="lazy">
         <h3>Building Resilient Families Through Art</h3>
         <p class="ocs__card-description">A free resource for San Diego veterans and parents of young children.</p>
-        <a class="ocs__btn accent fill" href="{{ '/community/programs/' | relative_url }}">Learn more →</a>
+        <a class="ocs__btn accent fill" href="{{ '/programs/veteran-families/' | relative_url }}">Learn more →</a>
       </article>
       <article class="ocs__grid-cell">
         <img class="ocs__image-frame" src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1687032627212-PZCECY1687ZE2S42M8XJ/IMG_8787.jpg?format=300w" alt="Photo from My Good Brain's Spring Tool Kit delivery" loading="lazy">
         <h3>Immigration &amp; Family Support Resources</h3>
         <p class="ocs__card-description">Resources to help youth, families, and communities better understand and support the mental health impacts of immigration-related experiences.</p>
-        <a class="ocs__btn accent fill" href="{{ '/community/programs/' | relative_url }}">Learn more →</a>
+        <a class="ocs__btn accent fill" href="{{ '/programs/family-support/' | relative_url }}">Learn more →</a>
       </article>
     </div>
   </section>
@@ -83,6 +83,6 @@
   <section class="ocs__card ocs__container--center">
     <h2 class="ocs__container--center">Make a donation.</h2>
     <p class="ocs__description">Change happens when people and communities work together. Donate generously to help us reach more children in California who need better resources for mental health.</p>
-    <a class="ocs__btn accent fill" href="https://givebutter.com/my-good-brain">Donate</a>
+    <a class="ocs__btn accent fill" href="{{ '/about/donate/' | relative_url }}">Learn how to support us</a>
   </section>
 </div>

@@ -15,10 +15,10 @@ hide_title: true
     <h2>Creative learning can open a conversation.</h2>
     <p>My Good Brain describes its school-based Tool Kit as a quarterly program with art activities about topics such as mindfulness and stress management. Community library workshops pair mental wellness themes with related art and craft activities.</p>
     <div class="ocs__resource-topic-links">
-      <a href="https://www.mygoodbrain.org/mgbtoolkit" target="_blank" rel="noopener noreferrer"><strong>My Good Brain Tool Kit</strong><span>Learn about the school-based program and its art activities.</span></a>
-      <a href="https://www.mygoodbrain.org/library-workshops" target="_blank" rel="noopener noreferrer"><strong>Library workshops</strong><span>Read about free community arts and mental wellness workshops.</span></a>
+      <a href="/programs/tool-kit/"><strong>My Good Brain Tool Kit</strong><span>Learn about the school-based program and its art activities.</span></a>
+      <a href="/programs/art-wellness-workshops/"><strong>Library workshops</strong><span>Read about free community arts and mental wellness workshops.</span></a>
     </div>
-    <p class="ocs__resource-topic-note">Program availability, eligibility, and locations can change. Check My Good Brain’s official pages for current details.</p>
-    <a class="ocs__resource-topic-back" href="{{ '/resources' | relative_url }}">Back to all resources <span aria-hidden="true">&rarr;</span></a>
+    <p class="ocs__resource-topic-note">Program availability, eligibility, and locations can change. Confirm details using the local program pages before making plans.</p>
+    <a class="ocs__resource-topic-back" href="{{ '/resources' | relative_url }}"><span aria-hidden="true">&larr;</span> Go back to Resources</a>
   </section>
 </div>

@@ -1,0 +1,512 @@
+.mgb-mission-content,
+.mgb-team-page,
+.mgb-partnerships-page {
+  width: min(100% - 2rem, 1120px);
+  margin: 0 auto;
+  padding: clamp(1.25rem, 3vw, 2.5rem) 0 4rem;
+  color: #42334f;
+}
+
+.mgb-mission-quote {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  align-items: stretch;
+  overflow: hidden;
+  border: 1px solid #e8dfec;
+  border-radius: 1.25rem;
+  background: #f7f1f9;
+}
+
+.mgb-mission-quote img {
+  width: 100%;
+  height: 100%;
+  min-height: 19rem;
+  object-fit: cover;
+}
+
+.mgb-mission-quote blockquote {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0;
+  padding: clamp(1.5rem, 4vw, 3.25rem);
+}
+
+.mgb-mission-quote blockquote p {
+  margin: 0 0 1.25rem;
+  color: #42334f;
+  font-family: 'Lora', Georgia, serif;
+  font-size: clamp(1.35rem, 2vw, 2rem);
+  line-height: 1.45;
+}
+
+.mgb-mission-quote cite {
+  color: #a75473;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.mgb-mission-section {
+  margin: 3rem auto;
+}
+
+.mgb-mission-content h1,
+.mgb-mission-content h2,
+.mgb-team-page h1,
+.mgb-team-page h2,
+.mgb-partnerships-page h1,
+.mgb-partnerships-page h2 {
+  color: #604184 !important;
+  font-family: 'Lora', Georgia, serif;
+  text-shadow: none;
+}
+
+.mgb-mission-content h1,
+.mgb-team-page h1,
+.mgb-partnerships-page h1 {
+  display: block !important;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+}
+
+.mgb-mission-content p,
+.mgb-team-page p,
+.mgb-partnerships-page p {
+  color: #51435f;
+  line-height: 1.75;
+}
+
+.mgb-mission-section > p,
+.mgb-mission-essay > p {
+  max-width: 76ch;
+}
+
+.mgb-mission-vision {
+  margin: 3rem 0;
+  padding: clamp(1.5rem, 4vw, 2.75rem);
+  border-radius: 1rem 1rem 3rem 1rem;
+  background: linear-gradient(125deg, #f8eff7, #fffaf1 82%);
+}
+
+.mgb-mission-vision p {
+  max-width: 70ch;
+  margin-bottom: 0;
+  font-family: 'Lora', Georgia, serif;
+  font-size: clamp(1.15rem, 2vw, 1.5rem);
+}
+
+.mgb-aims-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.mgb-aims-grid article {
+  padding: 1.35rem;
+  border: 1px solid #e8dfec;
+  border-top: 4px solid #b78bb0;
+  border-radius: 0.85rem;
+  background: #fff;
+}
+
+.mgb-aims-grid article:nth-child(2) {
+  border-top-color: #e5b65d;
+}
+
+.mgb-aims-grid article:nth-child(3) {
+  border-top-color: #81b9a7;
+}
+
+.mgb-aims-grid article:nth-child(4) {
+  border-top-color: #8eb6e8;
+}
+
+.mgb-aims-grid h3 {
+  margin: 0 0 0.6rem;
+  color: #604184;
+  font-family: 'Lora', Georgia, serif;
+}
+
+.mgb-aims-grid p {
+  margin: 0;
+}
+
+.mgb-mission-image {
+  margin: 3rem 0;
+}
+
+.mgb-mission-image img {
+  display: block;
+  width: 100%;
+  max-height: 34rem;
+  border-radius: 1rem;
+  object-fit: cover;
+}
+
+.mgb-mission-essay {
+  margin: 3rem auto;
+}
+
+.mgb-mission-essay h2 {
+  margin-bottom: 0.35rem;
+}
+
+.mgb-mission-signature {
+  margin-top: 2rem;
+  font-weight: 700;
+}
+
+.mgb-team-hero,
+.mgb-partnerships-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(16rem, 0.9fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  overflow: hidden;
+  margin-bottom: 3rem;
+  border: 1px solid #e8dfec;
+  border-radius: 1rem 1rem 3rem 1rem;
+  background: linear-gradient(125deg, #f8eff7, #fffaf1 82%);
+}
+
+.mgb-team-hero > img,
+.mgb-partnerships-hero > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 18rem;
+  object-fit: cover;
+}
+
+.mgb-team-hero > div,
+.mgb-partnerships-hero > div {
+  padding: clamp(1.25rem, 3vw, 2rem);
+}
+
+.mgb-team-hero h1,
+.mgb-partnerships-hero h1 {
+  margin: 0 0 0.75rem;
+}
+
+.mgb-team-section,
+.mgb-partner-section {
+  margin: 3.5rem 0;
+}
+
+.mgb-team-section > h2,
+.mgb-partner-section > h2,
+.mgb-partnership-intro h2 {
+  margin: 0 0 1.5rem;
+  text-align: center;
+  font-size: clamp(1.75rem, 3vw, 2.4rem);
+}
+
+.mgb-board-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(0.75rem, 2vw, 1.5rem);
+}
+
+.mgb-board-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  text-align: center;
+}
+
+.mgb-board-card > img {
+  display: block;
+  width: min(100%, 16rem);
+  aspect-ratio: 1;
+  height: auto;
+  border-radius: 0 !important;
+  object-fit: contain;
+}
+
+.mgb-board-card details {
+  width: 100%;
+  margin-top: 0.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #eee7f2;
+  text-align: left;
+}
+
+.mgb-board-card summary {
+  color: #604184;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.mgb-board-card details p {
+  margin: 0.7rem 0 0;
+  font-size: 0.88rem;
+  text-align: left;
+}
+
+.mgb-team-intro {
+  max-width: 62ch;
+  margin: -0.5rem auto 1.75rem;
+  text-align: center;
+}
+
+.mgb-volunteer-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.mgb-volunteer-grid figure {
+  margin: 0;
+  text-align: center;
+}
+
+.mgb-volunteer-grid img {
+  display: block;
+  width: min(100%, 9rem);
+  aspect-ratio: 1;
+  margin: 0 auto 0.65rem;
+  border: 4px solid #fff;
+  border-radius: 50%;
+  background: #f3edf7;
+  box-shadow: 0 5px 20px rgba(80, 55, 116, 0.14);
+  object-fit: cover;
+}
+
+.mgb-volunteer-grid figcaption {
+  color: #42334f;
+  font-family: 'Lora', Georgia, serif;
+  font-weight: 700;
+}
+
+.mgb-partnerships-hero {
+  grid-template-columns: minmax(16rem, 0.9fr) minmax(0, 1.1fr);
+}
+
+.mgb-partnerships-hero > img {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.mgb-partnerships-hero > div {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.mgb-partnerships-page .ocs__mgb-home-link {
+  display: inline-flex;
+  margin-top: 0.7rem;
+}
+
+.mgb-partnership-featured {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 2rem;
+  align-items: center;
+  margin: 3rem 0;
+  padding: clamp(1.3rem, 3vw, 2.2rem);
+  border-radius: 1rem;
+  background: #f7f1f9;
+}
+
+.mgb-partnership-intro h2 {
+  text-align: left;
+}
+
+.mgb-featured-partner-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.mgb-featured-partner-grid article {
+  padding: 1.25rem;
+  border: 1px solid #e8dfec;
+  border-radius: 0.85rem;
+  background: #fff;
+  text-align: center;
+}
+
+.mgb-featured-partner-grid img {
+  width: 100%;
+  height: 5rem;
+  margin-bottom: 0.75rem;
+  object-fit: contain;
+}
+
+.mgb-featured-partner-grid span {
+  color: #a75473;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.mgb-featured-partner-grid h3 {
+  margin: 0.4rem 0;
+  color: #604184;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 1rem;
+}
+
+.mgb-featured-partner-grid p {
+  margin: 0;
+  font-size: 0.88rem;
+}
+
+.mgb-partner-marquee {
+  overflow: hidden;
+  padding: 1rem 0;
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+}
+
+.mgb-partner-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: mgb-partner-scroll 48s linear infinite;
+}
+
+.mgb-partner-marquee:hover .mgb-partner-marquee-track {
+  animation-play-state: paused;
+}
+
+.mgb-partner-marquee-group {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.mgb-partner-marquee figure,
+.mgb-partner-logo-grid figure {
+  display: flex;
+  min-width: 10rem;
+  min-height: 9rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid #eee7f2;
+  border-radius: 0.8rem;
+  background: #fff;
+  text-align: center;
+}
+
+.mgb-partner-marquee figure {
+  width: 11rem;
+}
+
+.mgb-partner-marquee img,
+.mgb-partner-logo-grid img {
+  width: 100%;
+  height: 5rem;
+  object-fit: contain;
+}
+
+.mgb-partner-marquee figcaption,
+.mgb-partner-logo-grid figcaption {
+  color: #51435f;
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.mgb-partner-logo-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.mgb-partner-logo-grid figure {
+  min-width: 0;
+}
+
+.mgb-partner-logo-grid--donors {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.ocs__community-program-card-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.18;
+  border-radius: 0.65rem;
+  background: #f3edf7;
+  object-fit: cover;
+}
+
+@keyframes mgb-partner-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 1050px) {
+  .mgb-board-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .mgb-volunteer-grid,
+  .mgb-partner-logo-grid,
+  .mgb-partner-logo-grid--donors {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .mgb-mission-quote,
+  .mgb-team-hero,
+  .mgb-partnerships-hero,
+  .mgb-partnership-featured {
+    grid-template-columns: 1fr;
+  }
+
+  .mgb-mission-quote img,
+  .mgb-team-hero > img,
+  .mgb-partnerships-hero > img {
+    min-height: 14rem;
+    max-height: 24rem;
+  }
+
+  .mgb-partnerships-hero > img,
+  .mgb-partnerships-hero > div {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .mgb-board-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mgb-volunteer-grid,
+  .mgb-partner-logo-grid,
+  .mgb-partner-logo-grid--donors {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .mgb-aims-grid,
+  .mgb-board-grid,
+  .mgb-featured-partner-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mgb-volunteer-grid,
+  .mgb-partner-logo-grid,
+  .mgb-partner-logo-grid--donors {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mgb-partner-marquee-track {
+    animation: none;
+  }
+}

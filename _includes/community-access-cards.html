@@ -1,0 +1,58 @@
+<section class="ocs__community-access-grid ocs__community-hub-grid" aria-label="Ways to get involved">
+  <article class="ocs__card ocs__community-hub-card">
+    {% if include.show_images %}
+    <figure class="ocs__community-card-image">
+      <img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1705815763647-XE2B4DZZTDB8CV50HZQJ/IMG_4155.jpg?format=1000w" alt="My Good Brain's Winter 2024 Tool Kit Program" loading="lazy">
+    </figure>
+    {% endif %}
+    <div>
+      <span class="ocs__community-card-number" aria-hidden="true">01</span>
+      <p class="ocs__community-card-label">Explore</p>
+      <h2>Programs for growing minds</h2>
+      {% if include.show_descriptions %}<p class="ocs__text">
+        Find art-based activities and programs that help young people build healthy ways to care for their mental and emotional wellness.
+      </p>{% endif %}
+    </div>
+    <div class="ocs__links">
+      <a href="{{ '/community/programs/' | relative_url }}" class="ocs__community-link">Explore programs <span aria-hidden="true">&rarr;</span></a>
+    </div>
+  </article>
+
+  <article class="ocs__card ocs__community-hub-card">
+    {% if include.show_images %}
+    <figure class="ocs__community-card-image">
+      <img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1727764703335-582FIYP32FH3MINZSYV9/IMG_8361.jpeg?format=1000w" alt="Young people gathered around a table for a My Good Brain activity" loading="lazy">
+    </figure>
+    {% endif %}
+    <div>
+      <span class="ocs__community-card-number" aria-hidden="true">02</span>
+      <p class="ocs__community-card-label">Gather</p>
+      <h2>Make something together</h2>
+      {% if include.show_descriptions %}<p class="ocs__text">
+        Discover community art events, workshops, and opportunities to connect with young people and families.
+      </p>{% endif %}
+    </div>
+    <div class="ocs__links">
+      <a href="{{ '/community/events/' | relative_url }}" class="ocs__community-link">See events <span aria-hidden="true">&rarr;</span></a>
+    </div>
+  </article>
+
+  <article class="ocs__card ocs__community-hub-card">
+    {% if include.show_images %}
+    <figure class="ocs__community-card-image">
+      <img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1687032627212-PZCECY1687ZE2S42M8XJ/IMG_8787.jpg?format=1000w" alt="My Good Brain's Spring Tool Kit delivery" loading="lazy">
+    </figure>
+    {% endif %}
+    <div>
+      <span class="ocs__community-card-number" aria-hidden="true">03</span>
+      <p class="ocs__community-card-label">Join in</p>
+      <h2>Bring your good ideas</h2>
+      {% if include.show_descriptions %}<p class="ocs__text">
+        Share your time, creativity, or skills to help build a welcoming community around youth mental wellness.
+      </p>{% endif %}
+    </div>
+    <div class="ocs__links">
+      <a href="{{ '/community/volunteer/' | relative_url }}" class="ocs__community-link">Volunteer with us <span aria-hidden="true">&rarr;</span></a>
+    </div>
+  </article>
+</section>
