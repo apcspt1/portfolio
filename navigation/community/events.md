@@ -9,15 +9,11 @@ hide_title: true
 	<header class="ocs-community-calendar__header">
 		<span class="ocs__badge">My Good Brain · Community Calendar</span>
 		<h1>Community Events</h1>
-		<p class="ocs__description">Browse My Good Brain's official recurring class schedule, or use this personal calendar to plan a gathering of your own. Official listings are read-only; personal events stay in this browser.</p>
+		<p class="ocs__description">Browse the supplied My Good Brain class schedule or use this personal calendar to plan gatherings. The class listings are read-only; events you add are saved only in this browser.</p>
 	</header>
 
 	<section class="ocs__events-note" aria-labelledby="events-note-title">
-		<div class="ocs__events-note-gallery" role="group" aria-label="My Good Brain community events">
-			<img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/90ab2abe-a907-4e62-bd39-8c2b770fcd45/AdobeStock_671974002.jpeg?format=750w" alt="Caregiver and child making art together" loading="lazy">
-			<img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1789183497705-H88YY7UDSZ3JZURSZQ56/unsplash-image-QJ3g4T8Cxu4.jpg?format=750w" alt="Photo accompanying a My Good Brain story about comfort objects" loading="lazy">
-			<img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1713043146556-X6WIW8W7Z0U976EH9H89/IMG_5733.jpg?format=750w" alt="Photo from My Good Brain's Spring 2024 Tool Kit Program" loading="lazy">
-		</div>
+		<img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/90ab2abe-a907-4e62-bd39-8c2b770fcd45/AdobeStock_671974002.jpeg?format=900w" alt="Caregiver and child making art together" loading="lazy">
 		<div>
 			<p class="ocs__community-eyebrow">Make something together</p>
 			<h2 id="events-note-title">Art can bring a community closer.</h2>
@@ -106,7 +102,7 @@ hide_title: true
 			<span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
 		</div>
 		<div class="ocs-calendar-grid" id="calendar-grid" role="grid" aria-label="Events calendar"></div>
-		<p class="ocs-calendar-note">Use Previous to browse completed sessions. Official classes come from the shared My Good Brain schedule; personal events are saved in this browser on this device.</p>
+		<p class="ocs-calendar-note">Use Previous to browse completed sessions. My Good Brain's supplied class schedule is read-only; events you add are saved in this browser on this device.</p>
 	</section>
 
 	<section class="ocs__card ocs-calendar-upcoming" aria-labelledby="calendar-upcoming-title">
