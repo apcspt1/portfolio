@@ -12,7 +12,11 @@ hide_title: true
     <p class="ocs__lead">Help make art, emotional wellness, and supportive community experiences more accessible to young people and families.</p>
   </header>
   <figure class="ocs__community-volunteer-image">
-    <img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1727764703335-582FIYP32FH3MINZSYV9/IMG_8361.jpeg?format=1200w" alt="Six young women gathered around a table with folders and paper bags" loading="lazy">
+    <div class="ocs__community-volunteer-gallery" role="group" aria-label="My Good Brain volunteer and family activities">
+      <img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1727764703335-582FIYP32FH3MINZSYV9/IMG_8361.jpeg?format=750w" alt="Six young women gathered around a table preparing program materials" loading="lazy">
+      <img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/ab267415-4074-4f70-9c17-9ff3b8d82f0e/AdobeStock_494897619.jpeg?format=750w" alt="A service member embracing a child outdoors" loading="lazy">
+      <img src="https://images.squarespace-cdn.com/content/v1/5ffdf49e3d30d07ea498ac3b/1666223438390-GLS0B445G5S4K4B9PRRE/IMG_7229.jpg?format=750w" alt="My Good Brain resource bags prepared for a Tool Kit program" loading="lazy">
+    </div>
     <figcaption>My Good Brain volunteers prepare materials for community programs.</figcaption>
   </figure>
 
@@ -147,7 +151,9 @@ hide_title: true
   <section class="ocs__card ocs__volunteer-signup" aria-labelledby="volunteer-event-signup-title">
     <h2 id="volunteer-event-signup-title">Volunteer at an upcoming event</h2>
     <p class="ocs__text">Choose one or more upcoming events from the Community Events calendar. Events disappear from this list after they end.</p>
+    <p class="ocs__text">After you sign up, reminders for your events will appear here in this browser. Email reminders are not available yet.</p>
     <p class="ocs__text">If the event signup form isn’t working, use the <a href="https://docs.google.com/forms/d/e/1FAIpQLScSI2EEaNPwQPwN5c1Nc1e0YXw4OvwcKmPuPfECso4-dRbmGg/viewform" target="_blank" rel="noopener noreferrer">backup volunteer signup form</a>.</p>
+    <div class="ocs__volunteer-reminders" id="volunteer-event-reminders" role="status" aria-live="polite" hidden></div>
     <form id="ocs-volunteer-event-signup" class="ocs__volunteer-form" aria-busy="false">
       <div class="ocs__volunteer-form-grid">
         <div class="ocs__volunteer-field">
