@@ -147,6 +147,7 @@ hide_title: true
   <section class="ocs__card ocs__volunteer-signup" aria-labelledby="volunteer-event-signup-title">
     <h2 id="volunteer-event-signup-title">Volunteer at an upcoming event</h2>
     <p class="ocs__text">Choose one or more upcoming events from the Community Events calendar. Events disappear from this list after they end.</p>
+    <p class="ocs__text">If the event signup form isn’t working, use the <a href="https://docs.google.com/forms/d/e/1FAIpQLScSI2EEaNPwQPwN5c1Nc1e0YXw4OvwcKmPuPfECso4-dRbmGg/viewform" target="_blank" rel="noopener noreferrer">backup volunteer signup form</a>.</p>
     <form id="ocs-volunteer-event-signup" class="ocs__volunteer-form" aria-busy="false">
       <div class="ocs__volunteer-form-grid">
         <div class="ocs__volunteer-field">
