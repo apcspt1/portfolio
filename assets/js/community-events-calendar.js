@@ -1,3 +1,5 @@
+import { expandSchedule, isFutureEvent } from './community-event-schedule.js';
+
 (() => {
   'use strict';
 
@@ -58,42 +60,6 @@
       console.error('Could not load the supplied My Good Brain schedule.', error);
       return [];
     }
-  }
-
-  function expandSchedule(schedule) {
-    return schedule.flatMap(series => {
-      if (!series.id || !series.start_date || !series.end_date || !Array.isArray(series.days)) return [];
-      const start = parseDate(series.start_date);
-      const end = parseDate(series.end_date);
-      if (Number.isNaN(start.getTime()) || Number.isNaN(end.getTime()) || start > end) return [];
-
-      const occurrences = [];
-      for (const date = new Date(start); date <= end; date.setDate(date.getDate() + 1)) {
-        if (!series.days.includes(date.getDay())) continue;
-        const key = dateKey(date);
-        occurrences.push({
-          id: `${series.id}:${key}`,
-          seriesId: series.id,
-          title: series.title,
-          date: key,
-          time: series.time,
-          timeLabel: series.time_label,
-          ageGroup: series.age_group,
-          grade: series.grade_label,
-          grades: series.grades || [],
-          category: series.category,
-          location: series.location,
-          price: series.price,
-          sessionType: series.session_type,
-          daysLabel: series.days_label,
-          minAttendance: series.min_attendance,
-          startDate: series.start_date,
-          endDate: series.end_date,
-          official: true,
-        });
-      }
-      return occurrences;
-    });
   }
 
   function saveEvents() {
@@ -229,7 +195,7 @@
       .map(event => ({ ...event, official: false }));
     const nextBySeries = new Map();
     filteredEvents
-      .filter(event => event.official && event.date >= todayKey)
+      .filter(event => event.official && isFutureEvent(event))
       .forEach(event => {
         const current = nextBySeries.get(event.seriesId);
         if (!current || event.date < current.date) nextBySeries.set(event.seriesId, event);
@@ -289,7 +255,7 @@
 
     const nextBySeries = new Map();
     officialEvents
-      .filter(event => event.date >= todayKey)
+      .filter(event => isFutureEvent(event))
       .forEach(event => {
         const current = nextBySeries.get(event.seriesId);
         if (!current || event.date < current.date) nextBySeries.set(event.seriesId, event);

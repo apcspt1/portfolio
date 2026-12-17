@@ -177,4 +177,4 @@ hide_title: true
 </dialog>
 
 <script type="application/json" id="mgb-official-schedule">{{ site.data.mgb_sawyer_events | jsonify }}</script>
-<script src="{{ '/assets/js/community-events-calendar.js' | relative_url }}" defer></script>
+<script type="module" src="{{ '/assets/js/community-events-calendar.js' | relative_url }}"></script>

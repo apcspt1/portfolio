@@ -1336,6 +1336,89 @@
   color: #604184;
 }
 
+.ocs__volunteer-event-fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.ocs__volunteer-event-fieldset legend {
+  margin-bottom: 0.5rem;
+  color: #503774;
+  font-weight: 700;
+}
+
+.ocs__volunteer-event-options {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.ocs__volunteer-event-month {
+  border-bottom: 1px solid var(--mgb-border);
+}
+
+.ocs__volunteer-event-month > summary {
+  padding: 0.75rem 0;
+  color: #604184;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ocs__volunteer-event-month-options {
+  display: grid;
+  gap: 0.4rem;
+  padding: 0.15rem 0 0.7rem;
+}
+
+.ocs__volunteer-event-option {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #d9cde3;
+  border-radius: 0.55rem;
+  background: #fff;
+  color: #503774;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.ocs__volunteer-event-option:hover {
+  border-color: #bda8d0;
+  background: #fbf8ff;
+}
+
+.ocs__volunteer-event-option:has(input:checked) {
+  border-color: #7653a2;
+  background: #f5eff8;
+}
+
+.ocs__community-volunteer .ocs__volunteer-event-option input {
+  width: 1rem;
+  min-height: 1rem;
+  flex: 0 0 1rem;
+  margin: 0;
+  padding: 0;
+  accent-color: #604184;
+}
+
+.ocs__volunteer-event-option > span {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 0.55rem;
+  row-gap: 0.15rem;
+}
+
+.ocs__volunteer-event-location {
+  color: var(--mgb-muted);
+  font-size: 0.85em;
+}
+
 .ocs-community-calendar {
   max-width: 1160px;
   padding-top: 1rem;
